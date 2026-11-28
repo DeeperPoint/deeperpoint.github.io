@@ -114,7 +114,7 @@ Jonas's data — his customer, his contract value, his timeline pressure — sta
 
 ### 3. The Match Behind Closed Doors
 
-The matching engine evaluates Jonas's requirements against every registered capacity profile. The match against Priya's Makinos is structural: machine capability, documented titanium experience at tighter tolerances than Jonas requires, AS9100D certification, an experienced operator available for second shift, sixty-five kilometres apart, and immediate availability.
+The matching engine evaluates Jonas's requirements against every registered capacity profile. The match against Priya's Makinos is structural: machine capability, documented titanium experience at tighter tolerances than Jonas requires, AS9100D certification, an experienced operator available for second shift, sixty kilometres apart, and immediate availability.
 
 But the platform doesn't send both parties each other's names. It initiates a **structured disclosure protocol**: anonymous match notifications describing capability, not identity. Priya sees a robotics integrator needing 40–50 hours of five-axis titanium machining — scope that fits her idle second shift without affecting primary production. Jonas sees a Hamilton facility with documented Ti-6Al-4V experience exceeding his tolerance requirements. Neither party knows the other's name, company, or specific circumstances.
 

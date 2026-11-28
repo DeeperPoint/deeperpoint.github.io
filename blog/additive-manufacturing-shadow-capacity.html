@@ -6,19 +6,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Market Scenario: The Machine Between Shifts — DeeperPoint</title>
-  <meta name="description" content="A Hamilton DMLS shop has two industrial metal printers running at 40% utilization. A Waterloo medtech startup needs Ti-6Al-4V surgical guides and can't find a Canadian supplier who understands their QMS requirements. The parts could be made three hours from where the need exists — but neither side can see the other.">
+  <meta name="description" content="A Hamilton DMLS shop has two industrial metal printers running at 40% utilization. A Waterloo medtech startup needs Ti-6Al-4V surgical guides and can't find a Canadian supplier who understands their QMS requirements. The parts could be made an hour from where the need exists — but neither side can see the other.">
 
   <!-- Open Graph -->
   <meta property="og:type" content="article">
   <meta property="og:title" content="Market Scenario: The Machine Between Shifts">
-  <meta property="og:description" content="A Hamilton DMLS shop has two industrial metal printers running at 40% utilization. A Waterloo medtech startup needs Ti-6Al-4V surgical guides and can't find a Canadian supplier who understands their QMS requirements. The parts could be made three hours from where the need exists — but neither side can see the other.">
+  <meta property="og:description" content="A Hamilton DMLS shop has two industrial metal printers running at 40% utilization. A Waterloo medtech startup needs Ti-6Al-4V surgical guides and can't find a Canadian supplier who understands their QMS requirements. The parts could be made an hour from where the need exists — but neither side can see the other.">
   <meta property="og:url" content="https://deeperpoint.com/blog/additive-manufacturing-shadow-capacity.html">
   <meta property="og:site_name" content="DeeperPoint">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Market Scenario: The Machine Between Shifts">
-  <meta name="twitter:description" content="A Hamilton DMLS shop has two industrial metal printers running at 40% utilization. A Waterloo medtech startup needs Ti-6Al-4V surgical guides and can't find a Canadian supplier who understands their QMS requirements. The parts could be made three hours from where the need exists — but neither side can see the other.">
+  <meta name="twitter:description" content="A Hamilton DMLS shop has two industrial metal printers running at 40% utilization. A Waterloo medtech startup needs Ti-6Al-4V surgical guides and can't find a Canadian supplier who understands their QMS requirements. The parts could be made an hour from where the need exists — but neither side can see the other.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -191,7 +191,7 @@
 <p>The pipeline did not fill both machines.</p>
 <p>The shop&rsquo;s name is Arcline Manufacturing — a twelve-person operation run by Priya Ramanathan, who has a master&rsquo;s in materials engineering from McMaster and spent seven years at a Tier-1 aerospace supplier in Brampton before leaving to build the company she wished had existed when she was a customer. Arcline holds ISO 9001:2015 certification, a rigorous quality management system. They have the process controls, the metrology equipment, and the engineering depth to produce components that meet demanding specifications.</p>
 <p>What they do not hold is AS9100 — the aerospace-specific quality standard — or ISO 13485, the medical device equivalent. These certifications exist and Priya has thought seriously about pursuing one of them. AS9100 alone would take eighteen months and $60,000 in consulting and audit fees. ISO 13485 would take longer. She cannot justify the investment without a committed customer who needs it. She cannot find that customer without already having the certification. She knows this is a circular problem. She does not know how to break out of it.</p>
-<p>Most weeks, the two M290s run about three builds combined per day. A fully utilized machine can run two to three builds per day depending on part geometry. At their current project load, Arcline&rsquo;s machines are operating at roughly 40% of their theoretical capacity. The powder sits in sealed containers, inert and waiting. The argon cylinders refill on schedule regardless. The overhead clock does not stop.</p>
+<p>Most weeks, the two M290s run about two builds combined per day. A fully utilized machine can run two to three builds per day depending on part geometry. At their current project load, Arcline&rsquo;s machines are operating at roughly 40% of their theoretical capacity. The powder sits in sealed containers, inert and waiting. The argon cylinders refill on schedule regardless. The overhead clock does not stop.</p>
 <hr />
 <h3 id="the-engineers-problem">The Engineer&rsquo;s Problem</h3>
 <p>Mehdi Tavassoli is a senior mechanical engineer at OrthoFlow Medical, a twelve-person medical device startup in Waterloo, Ontario, that is developing patient-matched surgical instruments for minimally invasive knee procedures. OrthoFlow has raised seed funding from two Ontario venture funds, passed its Health Canada pre-submission meeting with encouragement, and is now in the phase of product development that separates startups that ship from startups that don&rsquo;t: manufacturing qualification.</p>
@@ -200,7 +200,7 @@
 <p>The problem is that Mehdi cannot find a Canadian supplier who checks all the boxes simultaneously.</p>
 <p>He has contacted six AM service bureaus. Two have ISO 13485 — but they are in Winnipeg and Montréal, which means establishing a complex logistics protocol for the CT scan data → design → print → inspect → ship sequence, with no easy on-site collaboration for the DfAM (design for additive manufacturing) review that the build geometry clearly requires before anyone starts a $2,400 titanium build. Two more are ISO 9001 only, not ISO 13485. One is ISO 9001 with AS9100 — aerospace-certified, but unfamiliar with the medical device QMS documentation requirements that differ meaningfully from aerospace in their post-market surveillance and complaint handling obligations. One did not respond to his email.</p>
 <p>Mehdi&rsquo;s procurement manager suggested searching for suppliers on the NGen directory. He found eleven Canadian DMLS providers listed. He emailed four of them. Two responses arrived in ten days. Neither had ISO 13485.</p>
-<p>He is now evaluating whether to qualify a US supplier in Minneapolis — which would add Controlled Goods Program complexity to the cross-border data transfer for patient CT scan data — or to pause the component development track and commission a DfAM-for-manufacturability study first, which feels like burning three months before the real work starts.</p>
+<p>He is now evaluating whether to qualify a US supplier in Minneapolis — which would add cross-border complexity to transferring patient CT scan data — or to pause the component development track and commission a DfAM-for-manufacturability study first, which feels like burning three months before the real work starts.</p>
 <p>He has a build-ready CAD model, a Health Canada pre-submission that supports his device class, and a clear specification. He cannot find the factory.</p>
 <hr />
 <h3 id="the-distance-that-isnt-distance">The Distance That Isn&rsquo;t Distance</h3>
@@ -263,7 +263,7 @@
 <p>CommonContext returns a document:</p>
 <p><strong>Health Canada Guidance: ISO 13485 Sub-Supplier Qualification Pathways for Medical Device Manufacturers</strong></p>
 <p>The guidance describes a mechanism that Mehdi has not encountered and Priya does not know applies to her situation: a Class II medical device manufacturer (OrthoFlow) can qualify a manufacturing supplier under their <em>own</em> ISO 13485 quality management system through a documented supplier qualification program. The supplier does not need to independently hold ISO 13485 — they need to operate within OrthoFlow&rsquo;s supplier QMS umbrella, which means accepting OrthoFlow&rsquo;s supplier quality agreement, submitting to an on-site quality audit, participating in the process validation protocol, and maintaining the documentation chain that OrthoFlow&rsquo;s QMS requires.</p>
-<p>This is not a workaround. It is the documented pathway that every medical device contract manufacturer in Canada uses for suppliers of components that are too specialized to find in a fully-certified pool. The supplier has real QMS obligations — they must demonstrate control over their process, maintain batch records, support non-conformance reporting, and accept OrthoFlow&rsquo;s right to audit. But they do not need to spend $60,000 and eighteen months pursuing an independent ISO 13485 certification before any business relationship can begin.</p>
+<p>This is not a workaround. It is the documented pathway that every medical device contract manufacturer in Canada uses for suppliers of components that are too specialized to find in a fully-certified pool. The supplier has real QMS obligations — they must demonstrate control over their process, maintain batch records, support non-conformance reporting, and accept OrthoFlow&rsquo;s right to audit. But they do not need to spend more than eighteen months and $60,000 pursuing an independent ISO 13485 certification before any business relationship can begin.</p>
 <p>Priya didn&rsquo;t know this. Mehdi didn&rsquo;t know this. Their respective Google searches had not surfaced it because neither knew to ask the right question.</p>
 <hr />
 <h3 id="4-the-generative-match-story">4. The Generative Match Story</h3>
