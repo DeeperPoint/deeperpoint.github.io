@@ -14,6 +14,20 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css?v=20261120">
+    <style>
+        .build-step { display: grid; grid-template-columns: 220px 1fr; gap: var(--space-lg); background: var(--glass-bg);
+            border: 1px solid var(--glass-border); border-radius: var(--radius-md); padding: var(--space-lg); margin-bottom: var(--space-md); }
+        .build-step__num { display: block; font-size: 0.6875rem; font-weight: 700; color: var(--dp-amber); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.35rem; }
+        .build-step__title { font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0; }
+        .build-step__text { color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.65; margin: 0 0 0.75rem; }
+        .build-step__tools { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .build-step__tools a, .build-step__tools span { font-size: 0.8125rem; padding: 0.3rem 0.75rem; border-radius: 100px;
+            border: 1px solid var(--glass-border); text-decoration: none; }
+        .build-step__tools a { color: var(--dp-cyan); }
+        .build-step__tools a:hover { border-color: rgba(6, 182, 212, 0.5); }
+        .build-step__tools span { color: var(--dp-silver); }
+        @media (max-width: 768px) { .build-step { grid-template-columns: 1fr; gap: var(--space-sm); } }
+    </style>
 </head>
 
 <body>
@@ -66,6 +80,9 @@
                     to any vertical. Three are built today: matching, the trusted intermediary and input
                     translation. A market sponsor adopts the engine, adds their market&rsquo;s knowledge and its
                     front end, and skips a decade of rediscovering the same problems.
+                </p>
+                <p style="margin: var(--space-md) 0 0;">
+                    <a href="#build" style="color: var(--dp-cyan); font-weight: 600; text-decoration: none;">Want to build a market on it? Start here &darr;</a>
                 </p>
             </div>
 
@@ -215,89 +232,78 @@
                 </p>
             </div>
 
-            <div class="reveal" style="margin: var(--space-2xl) 0 var(--space-lg); padding-bottom: 0.5rem; border-bottom: 1px solid var(--glass-border);">
-                <span style="font-size: 0.875rem; color: var(--dp-emerald); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;">How we&rsquo;re building it</span>
+            <div class="reveal" id="build" style="margin: var(--space-2xl) 0 var(--space-lg); padding-bottom: 0.5rem; border-bottom: 1px solid var(--glass-border); scroll-margin-top: 80px;">
+                <span style="font-size: 0.875rem; color: var(--dp-emerald); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;">How to build a market on it</span>
             </div>
 
-            <!-- The path, compact (full version on marketforge.html) -->
-            <figure class="path-fig path-fig--compact reveal">
-             <div class="path-fig__frame">
-              <svg class="path-svg" width="100%" font-family="Inter, sans-serif" viewBox="0 0 760 216" role="img" aria-label="How a market is built: the wiki, then the twin, then the marketplace, with what a later stage cannot answer going back to the wiki. Asking the wiki is an optional service beside the path."><defs><marker id="g2" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L7,3 L0,6 Z" fill="#8595ac"/></marker><marker id="c2" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L7,3 L0,6 Z" fill="#22d3ee"/></marker><marker id="a2" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L7,3 L0,6 Z" fill="#f59e0b"/></marker></defs><rect x="6" y="40" width="160" height="76" rx="12" fill="rgba(6,182,212,0.09)" stroke="#06b6d4" stroke-width="2"/><text x="86" y="70" text-anchor="middle" font-size="12.5" fill="#67e8f9" font-weight="700" letter-spacing="0.06em">1 &middot; WIKI</text><text x="86" y="95" text-anchor="middle" font-size="12" fill="#f8fafc" font-weight="600">What the market knows</text><rect x="300" y="40" width="160" height="76" rx="12" fill="rgba(139,92,246,0.09)" stroke="#8b5cf6" stroke-width="2"/><text x="380" y="70" text-anchor="middle" font-size="12.5" fill="#c4b5fd" font-weight="700" letter-spacing="0.06em">2 &middot; TWIN</text><text x="380" y="95" text-anchor="middle" font-size="12" fill="#f8fafc" font-weight="600">The engine, configured</text><rect x="594" y="40" width="160" height="76" rx="12" fill="rgba(16,185,129,0.09)" stroke="#10b981" stroke-width="2"/><text x="674" y="70" text-anchor="middle" font-size="12.5" fill="#6ee7b7" font-weight="700" letter-spacing="0.06em">3 &middot; MARKETPLACE</text><text x="674" y="95" text-anchor="middle" font-size="12" fill="#f8fafc" font-weight="600">Real participants</text><path d="M170,78 H294" fill="none" stroke="#8595ac" stroke-width="2.4" marker-end="url(#g2)"/><path d="M464,78 H588" fill="none" stroke="#8595ac" stroke-width="2.4" marker-end="url(#g2)"/><path d="M674,37 V16 H86 V36" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#c2)"/><path d="M380,37 V16" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 4"/><text x="380" y="10" text-anchor="middle" font-size="12" fill="#67e8f9">what a later stage cannot answer goes back to the wiki</text><rect x="6" y="158" width="160" height="50" rx="20" fill="rgba(245,158,11,0.07)" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4"/><text x="86" y="180" text-anchor="middle" font-size="12" fill="#fcd34d" font-weight="700" letter-spacing="0.06em">ASK &middot; OPTIONAL</text><text x="86" y="197" text-anchor="middle" font-size="11.5" fill="#f8fafc" font-weight="600">Questions put to the wiki</text><path d="M86,122 V152" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#a2)" marker-start="url(#a2)"/><path d="M170,183 H380 V121" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#a2)"/><path d="M380,183 H674 V121" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#a2)"/><text x="527" y="175" text-anchor="middle" font-size="12" fill="#fcd34d">also offered inside twin and marketplace</text></svg>
-             </div>
-             <figcaption class="path-fig__cap">How a market is built on the engine: it starts with what the market knows. <a href="marketforge.html">MarketForge: the map and the method &rarr;</a></figcaption>
-            </figure>
-
-            <!-- The parts: one card each -->
+            <!-- MarketForge is the way in: the journey, with each tool at the step that uses it -->
             <div class="reveal" style="margin-bottom: var(--space-xl);">
-                <h2 style="font-family: var(--font-display); margin-bottom: 1rem; color: #fff;">The Parts</h2>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--space-md);">
-                    <!-- MarketForge -->
-                    <a href="marketforge.html" class="card card--match" style="text-decoration: none; padding: var(--space-lg);">
-                        <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">🛠️</div>
-                        <span style="font-size: 0.6875rem; color: var(--dp-cyan); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Map and method</span>
-                        <h3 style="font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">MarketForge</h3>
-                        <p style="color: var(--dp-silver); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                            The map and the method that join the parts: the path from a domain wiki, through a twin, to a marketplace.
-                            <span style="color: var(--dp-cyan);">Now a public repository of guides.</span>
-                        </p>
-                    </a>
+                <h2 style="font-family: var(--font-display); margin-bottom: 1rem; color: #fff;">Start with MarketForge</h2>
+                <p style="margin-bottom: 1rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
+                    MarketForge is the map and the method that put these tools to work: what to do, in what order,
+                    with which tool, and how far each step has got. A market&rsquo;s sponsor supplies two things the
+                    suite cannot: the market&rsquo;s knowledge, which only people in the market can write, and a front
+                    end of its own, with its branding, participant experience, legal templates, payment rails and
+                    services.
+                </p>
+                <p style="margin-bottom: var(--space-lg); color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
+                    With modern AI coding tools &mdash; Claude Code goes a long way &mdash; an adopter can produce a
+                    working <strong style="color:#fff;">digital twin</strong> of their market, and perhaps even a
+                    modest working marketplace site, in a fraction of the traditional effort. There is no template to
+                    copy: an AI coding agent follows the written method, and the result is then checked.
+                </p>
 
-                    <!-- Domain wiki -->
-                    <a href="domain-wiki.html" class="card" style="text-decoration: none; padding: var(--space-lg);">
-                        <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">📝</div>
-                        <span style="font-size: 0.6875rem; color: var(--dp-cyan); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Wiki engine &middot; MIT</span>
-                        <h3 style="font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">The domain wiki</h3>
-                        <p style="color: var(--dp-silver); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                            What the market knows, as sourced pages drafted with an AI model and ruled on by a
-                            person. The sponsor&rsquo;s own: easy to start with an LLM and DeeperPoint&rsquo;s guides,
-                            and continually improving.
-                        </p>
-                    </a>
+                <div class="build-step">
+                    <div><span class="build-step__num">Step 1</span><h3 class="build-step__title">Is this market worth building for?</h3></div>
+                    <div>
+                        <p class="build-step__text">Diagnose it before you build: which frictions keep it thin, and which interventions could release them.</p>
+                        <div class="build-step__tools">
+                            <a href="intervention-matrix.html">Intervention matrix</a>
+                            <a href="catalog/index.html">Opportunity catalog</a>
+                            <a href="marketmaps.html">MarketMap examples</a>
+                        </div>
+                    </div>
+                </div>
 
-                    <!-- Ask -->
-                    <a href="marketforge.html#ask" class="card" style="text-decoration: none; padding: var(--space-lg); border: 1px dashed rgba(245, 158, 11, 0.55);">
-                        <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">💬</div>
-                        <span style="font-size: 0.6875rem; color: var(--dp-amber); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Optional service &middot; demo</span>
-                        <h3 style="font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">Ask</h3>
-                        <p style="color: var(--dp-silver); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                            A question page over the wiki. Answers come only from its pages, with citations; what it
-                            cannot answer becomes new research. It stands alone or sits inside the twin and marketplace.
-                        </p>
-                    </a>
+                <div class="build-step">
+                    <div><span class="build-step__num">Step 2</span><h3 class="build-step__title">Write down what the market knows</h3></div>
+                    <div>
+                        <p class="build-step__text">A wiki of sourced pages, drafted with an AI model and ruled on by a person. It comes first, and it is never finished.</p>
+                        <div class="build-step__tools">
+                            <a href="domain-wiki.html">The domain wiki &middot; wiki engine, MIT</a>
+                            <a href="marketforge.html#ask">Ask &middot; optional</a>
+                        </div>
+                    </div>
+                </div>
 
-                    <!-- CommonContext -->
-                    <a href="mf-commoncontext.html" class="card" style="text-decoration: none; padding: var(--space-lg);">
-                        <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">📚</div>
-                        <span style="font-size: 0.6875rem; color: var(--dp-violet); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Open Source &middot; MIT</span>
-                        <h3 style="font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">CommonContext</h3>
-                        <p style="color: var(--dp-silver); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                            Turns wiki pages and other curated documents into the embedded reference library the
-                            engine cites, and can propose the market&rsquo;s schema.
-                        </p>
-                    </a>
+                <div class="build-step">
+                    <div><span class="build-step__num">Step 3</span><h3 class="build-step__title">Build the twin</h3></div>
+                    <div>
+                        <p class="build-step__text">The engine, configured for the market and filled with synthetic, marked participants, so a sponsor can watch it work before any real person joins. The written steps for assembling it are not finished yet.</p>
+                        <div class="build-step__tools">
+                            <a href="mf-commoncontext.html">CommonContext &middot; MIT</a>
+                            <a href="mf-clientsynth.html">ClientSynth &middot; Apache 2.0 with one condition</a>
+                            <a href="cosolvent.html">Cosolvent &middot; MIT</a>
+                            <a href="demos.html">See the demos &rarr;</a>
+                        </div>
+                    </div>
+                </div>
 
-                    <!-- ClientSynth -->
-                    <a href="mf-clientsynth.html" class="card" style="text-decoration: none; padding: var(--space-lg);">
-                        <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">🧫</div>
-                        <span style="font-size: 0.6875rem; color: var(--dp-amber); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Apache 2.0 with one condition</span>
-                        <h3 style="font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">ClientSynth</h3>
-                        <p style="color: var(--dp-silver); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                            Synthetic market populations for testing, demonstration and the cold start, before real
-                            users arrive. Apache 2.0 with one condition: synthetic stays marked as synthetic, and never
-                            meets real.
-                        </p>
-                    </a>
+                <div class="build-step">
+                    <div><span class="build-step__num">Step 4</span><h3 class="build-step__title">Run the marketplace</h3></div>
+                    <div>
+                        <p class="build-step__text">Real participants and a sponsor. Synthetic profiles never enter it, and contracts, payments and services are the sponsor&rsquo;s own. No sponsored marketplace exists yet.</p>
+                        <div class="build-step__tools"><span>The sponsor&rsquo;s own work</span></div>
+                    </div>
+                </div>
 
-                    <!-- Cosolvent -->
-                    <a href="cosolvent.html" class="card card--build" style="text-decoration: none; padding: var(--space-lg); border-color: rgba(16, 185, 129, 0.3);">
-                        <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">⚙️</div>
-                        <span style="font-size: 0.6875rem; color: var(--dp-emerald); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Open Source &middot; MIT</span>
-                        <h3 style="font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 0.25rem 0 0.5rem;">Cosolvent</h3>
-                        <p style="color: var(--dp-silver); font-size: 0.9rem; line-height: 1.5; margin: 0;">
-                            The headless marketplace engine: semantic matching, confidential disclosure, the
-                            Content Match Story and the Deal Brief.
-                        </p>
-                    </a>
+                <p style="margin: 0 0 var(--space-lg); color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.65;">
+                    What a later step cannot answer goes back to the wiki.
+                </p>
+                <div style="display:flex; flex-wrap:wrap; gap:1rem;">
+                    <a href="https://github.com/DeeperPoint/MarketForge#readme-ov-file" class="btn btn--primary" target="_blank" rel="noopener">Read the MarketForge README &rarr;</a>
+                    <a href="marketforge.html#doors" class="btn btn--outline">Sponsor or developer: where to start &rarr;</a>
+                    <a href="cost-model.html" class="btn btn--outline">What a build costs &rarr;</a>
                 </div>
             </div>
 
@@ -310,15 +316,13 @@
                     the market&rsquo;s sponsor writes and keeps, and a shared engine. The engine is three components,
                     offered as free, <em>headless</em> server functionality.
                     <a href="marketforge.html#doors" style="color: var(--dp-cyan);">DeeperPoint&rsquo;s guides</a>
-                    are the starter kit for the wiki.
+                    say how to start the wiki.
                 </p>
                 <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
                     Cosolvent, CommonContext and the wiki engine are under MIT; ClientSynth is under Apache 2.0
                     with one condition. The suite is deliberately <strong style="color:#fff;">not a shrink-wrap product</strong> for
                     any market vertical, and probably can't become one: everything vertical-specific, the wiki
                     first of all, is exactly what the adopter must own.
-                    <a href="marketforge.html" style="color: var(--dp-cyan);">MarketForge</a> is the order in which
-                    the parts are used, starting with the wiki.
                 </p>
 
                 <h3 style="font-family: var(--font-display); color: var(--dp-emerald); font-size: 1.15rem; margin: 0 0 0.75rem;">Why MIT? Because adoption is a thin market too.</h3>
@@ -341,25 +345,6 @@
                     Cosolvent&rsquo;s ingest schema is open, you can generate synthetic populations with
                     <em>any</em> tool &mdash; ClientSynth is a convenience, not a dependency.
                 </p>
-            </div>
-
-            <!-- What adopters build on top -->
-            <div class="reveal"
-                style="background: var(--glass-bg); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--glass-border); margin-bottom: var(--space-xl);">
-                <h2 style="font-family: var(--font-display); margin-bottom: 1rem; color: #fff;">What Adopters Build On Top</h2>
-                <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    The owner of a market vertical adopts the DeeperPoint suite and supplies two things. The first is
-                    the market&rsquo;s knowledge, kept as a wiki of sourced pages that only people in the market can
-                    write. The second is a market-specific front end: branding, participant UX, legal templates,
-                    payment rails, sponsorship services. With
-                    modern AI coding tools &mdash; Claude Code goes a long way &mdash; an adopter can produce a working
-                    <strong style="color:#fff;">digital twin</strong> of their market, and perhaps even a modest
-                    working marketplace site, in a fraction of the traditional effort.
-                </p>
-                <div style="display:flex; flex-wrap:wrap; gap:1rem;">
-                    <a href="demo.html" class="btn btn--primary">Walk through a working twin &rarr;</a>
-                    <a href="marketforge.html" class="btn btn--outline">MarketForge: the map and the method &rarr;</a>
-                </div>
             </div>
 
         </div>

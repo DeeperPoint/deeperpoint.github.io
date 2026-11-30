@@ -5,9 +5,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MarketForge: the map and the method | DeeperPoint</title>
+    <title>MarketForge: where a build starts | DeeperPoint</title>
     <meta name="description"
-        content="MarketForge is the public design map for building a marketplace in a thin market: the path from a domain wiki to a twin to a marketplace, the toolkit part by part, and the guides for sponsors and developers.">
+        content="MarketForge is where a build starts: the map and the method from what a market knows to a working digital twin of it, with a way in for sponsors and for developers.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -15,164 +15,12 @@
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css?v=20261120">
     <style>
-        /* ═══════════════════════════════════════════
-           VERTICAL STEP-LIST STYLING
-           ═══════════════════════════════════════════ */
-        
-        .timeline {
-            position: relative;
-            margin: var(--space-2xl) 0;
-            padding-left: 2rem;
-            border-left: 2px dashed rgba(6, 182, 212, 0.2);
-        }
-
-        .timeline__phase {
-            position: relative;
-            margin-bottom: var(--space-2xl);
-        }
-
-        .timeline__phase::before {
-            content: '';
-            position: absolute;
-            left: -2.4rem;
-            top: 0.25rem;
-            width: 12px;
-            height: 12px;
-            border-radius: 50%;
-            background: var(--dp-cyan);
-            border: 4px solid var(--dp-midnight);
-            box-shadow: 0 0 10px var(--dp-cyan);
-        }
-
-        .timeline__title {
-            font-family: var(--font-display);
-            font-size: 1.35rem;
-            color: #fff;
-            margin-bottom: var(--space-lg);
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .timeline__badge {
-            font-size: 0.6875rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            padding: 2px 8px;
-            border-radius: 100px;
-            background: rgba(6, 182, 212, 0.1);
-            color: var(--dp-cyan);
-            border: 1px solid rgba(6, 182, 212, 0.2);
-        }
-
-        /* ── The Clean Step Row Layout ── */
-        .step-list {
-            display: flex;
-            flex-direction: column;
-            gap: var(--space-sm);
-            margin-top: var(--space-md);
-        }
-
-        .step-row {
-            background: rgba(255, 255, 255, 0.01);
-            border: 1px solid var(--glass-border);
-            border-radius: var(--radius-md);
-            padding: var(--space-md) var(--space-lg);
-            display: grid;
-            grid-template-columns: 80px 180px 1fr;
-            gap: var(--space-lg);
-            align-items: center;
-            transition: all var(--transition-fast);
-        }
-
-        .step-row:hover {
-            border-color: rgba(6, 182, 212, 0.25);
-            background: rgba(6, 182, 212, 0.02);
-        }
-
-        .step-row__num {
-            font-size: 0.75rem;
-            font-weight: 700;
-            color: var(--dp-amber);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            font-family: var(--font-body);
-        }
-
-        .step-row__badge {
-            font-size: 0.6875rem;
-            font-weight: 600;
-            padding: 4px 10px;
-            border-radius: 100px;
-            text-align: center;
-            white-space: nowrap;
-            width: fit-content;
-        }
-
-        .step-row__badge--core {
-            color: var(--dp-emerald);
-            background: rgba(16, 185, 129, 0.08);
-            border: 1px solid rgba(16, 185, 129, 0.18);
-        }
-
-        .step-row__badge--founder {
-            color: var(--dp-amber);
-            background: rgba(245, 158, 11, 0.08);
-            border: 1px solid rgba(245, 158, 11, 0.18);
-        }
-
-        .step-row__badge--joint {
-            color: var(--dp-cyan);
-            background: rgba(6, 182, 212, 0.08);
-            border: 1px solid rgba(6, 182, 212, 0.18);
-        }
-
-        .step-row__content {
-            display: flex;
-            flex-direction: column;
-            gap: 0.125rem;
-        }
-
-        .step-row__title {
-            font-family: var(--font-display);
-            font-size: 1.05rem;
-            color: #fff;
-            margin: 0;
-        }
-
-        .step-row__desc {
-            font-size: 0.875rem;
-            color: var(--dp-silver);
-            line-height: 1.6;
-            margin: 0;
-        }
-
-        /* ── Responsive Step Rows ── */
-        @media (max-width: 768px) {
-            .step-row {
-                grid-template-columns: 1fr;
-                gap: var(--space-xs);
-                padding: var(--space-md);
-            }
-
-            .step-row__badge {
-                margin-top: 0.25rem;
-                margin-bottom: 0.5rem;
-            }
-        }
-
-        /* ── Toolkit and status rows ── */
-        .step-row--part { grid-template-columns: 190px 1fr 230px; align-items: start; }
-        .step-row--state { grid-template-columns: 220px 1fr; align-items: start; }
-        .step-row__where { font-size: 0.8125rem; color: var(--dp-silver); line-height: 1.5; }
-        .step-row__where a, .mf-prose a { color: var(--dp-cyan); }
         .mf-prose { color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.65; }
+        .mf-prose a { color: var(--dp-cyan); }
         .mf-h2 { color: #fff; font-family: var(--font-display); font-size: 2rem; text-align: center; margin-bottom: var(--space-md); }
         .mf-lede { color: var(--dp-silver); text-align: center; max-width: 720px; margin: 0 auto var(--space-xl); line-height: 1.65; }
-        .mf-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-xl); margin-bottom: var(--space-3xl); }
-        @media (max-width: 768px) {
-            .step-row--part, .step-row--state { grid-template-columns: 1fr; }
-        }
+        .mf-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-xl); margin-bottom: var(--space-xl); }
+        #ask, #doors { scroll-margin-top: 80px; }
     </style>
 </head>
 
@@ -214,13 +62,16 @@
         <div class="container container--narrow">
             <div class="text-center">
                 <span class="spoke-hero__badge spoke-hero__badge--match">MarketForge</span>
-                <h1 class="spoke-hero__headline">The map and the method for building a marketplace in a thin market</h1>
+                <h1 class="spoke-hero__headline">Start here: from what a market knows to a working twin of it</h1>
                 <p class="spoke-hero__desc" style="margin: 0 auto; margin-bottom: var(--space-md);">
-                    MarketForge is not another engine. It is the public design map of the toolkit: what the parts are, the order in which they are used, how far each has got, and where to read the detail. It is written for two readers: a sponsor who knows a market, and a developer who will stand one up.
+                    MarketForge is not another engine. It is the map and the method that put DeeperPoint&rsquo;s tools to work: what to do, in what order, and why. It is kept as a public repository whose README is the map, with the guides behind it.
+                </p>
+                <p class="spoke-hero__desc" style="margin: 0 auto; margin-bottom: var(--space-md);">
+                    There is no template to copy: an AI coding agent assembles each twin by following the method, and the result is then checked. The method is a work in progress. The wiki half has been done on real builds; the twin half is largely unwritten.
                 </p>
                 <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: var(--space-md);">
-                    <a href="https://github.com/DeeperPoint/MarketForge" class="btn btn--primary"
-                        style="background: var(--dp-cyan); border-color: var(--dp-cyan); color: #fff;" target="_blank" rel="noopener">Open MarketForge on GitHub →</a>
+                    <a href="https://github.com/DeeperPoint/MarketForge#readme-ov-file" class="btn btn--primary"
+                        style="background: var(--dp-cyan); border-color: var(--dp-cyan); color: #fff;" target="_blank" rel="noopener">Read the MarketForge README →</a>
                     <a href="#doors" class="btn btn--outline">Where to start</a>
                 </div>
             </div>
@@ -241,107 +92,15 @@
                 <figcaption class="path-fig__cap">The build runs left to right, in three stages. Whatever a later stage cannot answer returns to the wiki, so the wiki is never finished. Ask is optional: a twin and a marketplace can be built without it.</figcaption>
             </figure>
 
-            <div class="timeline">
-                <div class="timeline__phase">
-                    <div class="timeline__title">
-                        1. The wiki
-                        <span class="timeline__badge">Knowledge</span>
-                    </div>
-                    <p class="mf-prose" style="margin: 0 0 0.5rem 0;">The engine is generic; the knowledge is not. What a certificate means in one trade, which requirement has a lawful alternative, how the two sides describe the same thing in different words: only people in the market know these. That knowledge is kept as a wiki of plain-text pages, each tied to its sources, drafted with an AI model and ruled on by a person.</p>
-                    <p class="mf-prose" style="margin: 0; font-size: 0.875rem; color: var(--dp-muted);">Only the sponsor can supply it. It comes first, and it is never finished. <a href="domain-wiki.html" style="color: var(--dp-cyan);">The knowledge a market runs on &rarr;</a></p>
-                </div>
-                <div class="timeline__phase">
-                    <div class="timeline__title">
-                        2. The twin
-                        <span class="timeline__badge" style="color: var(--dp-violet); border-color: rgba(139, 92, 246, 0.2); background: rgba(139, 92, 246, 0.05);">Simulation</span>
-                    </div>
-                    <p class="mf-prose" style="margin: 0 0 0.5rem 0;">The marketplace engine configured for the market and filled with synthetic, marked participants, so a sponsor can watch the market behave before any real person joins. Casual interest is satisfied by Ask; actual matching is demonstrated in the twin.</p>
-                    <p class="mf-prose" style="margin: 0; font-size: 0.875rem; color: var(--dp-muted);">Back to the wiki: values and requirements that no page backs.</p>
-                </div>
-                <div class="timeline__phase">
-                    <div class="timeline__title">
-                        3. The marketplace
-                        <span class="timeline__badge" style="color: var(--dp-emerald); border-color: rgba(16, 185, 129, 0.2); background: rgba(16, 185, 129, 0.05);">Real participants</span>
-                    </div>
-                    <p class="mf-prose" style="margin: 0 0 0.5rem 0;">The twin with real participants and a sponsor. Synthetic profiles never enter it. The wiki stays, and keeping it current is the sponsor's standing job.</p>
-                    <p class="mf-prose" style="margin: 0; font-size: 0.875rem; color: var(--dp-muted);">Back to the wiki: blocked matches and unanswered questions.</p>
-                </div>
-            </div>
+            <p class="mf-prose" style="text-align: center; margin: 0 0 var(--space-2xl);">The wiki comes first, and only the sponsor can supply it. <a href="domain-wiki.html">The knowledge a market runs on &rarr;</a> · <a href="platform.html#build">The tools used at each step &rarr;</a></p>
 
             <!-- Ask: beside the path, not on it -->
-            <div class="card" id="ask" style="padding: var(--space-xl); margin-bottom: var(--space-2xl); border: 1px dashed rgba(245, 158, 11, 0.55);">
+            <div class="card" id="ask" style="padding: var(--space-xl); margin-bottom: var(--space-3xl); border: 1px dashed rgba(245, 158, 11, 0.55);">
                 <span class="section__label" style="color: var(--dp-amber);">Optional &middot; beside the path</span>
                 <h2 style="color: #fff; font-family: var(--font-display); font-size: 1.5rem; margin-top: 0; margin-bottom: 1rem;">Ask</h2>
-                <p class="mf-prose" style="margin-bottom: 1rem;">
-                    A question page over the wiki lets a sponsor, a tester or anyone who needs to be informed ask it. The answers come only from the wiki, with citations, and the questions it could not answer go back to the wiki as the next research.
-                </p>
                 <p class="mf-prose" style="margin: 0;">
-                    It is valuable, and it is not a step in the build: a twin and a marketplace can be built without it. It can be offered for a time, as an early check on the wiki, or kept for good as a service in its own right: a broker answering for clients, a software marketplace helping its users, a person finding their own way, or any setting whose purpose is to educate. The same service can also be offered inside the twin and the marketplace.
+                    A question page over the wiki. Answers come only from the wiki, with citations, and what it cannot answer becomes the next research. A twin and a marketplace can be built without it, and it can also stand as a service of its own. <a href="demos.html#ask">Try the demo &rarr;</a>
                 </p>
-            </div>
-
-            <!-- More than one way through -->
-            <div class="card" style="padding: var(--space-2xl); margin-bottom: var(--space-3xl); border-color: rgba(245, 158, 11, 0.2);">
-                <span class="section__label" style="color: var(--dp-amber);">Tracked at every stage</span>
-                <h2 style="color: #fff; font-family: var(--font-display); font-size: 1.75rem; margin-top: 0; margin-bottom: 1rem;">More than one way through</h2>
-                <p class="mf-prose" style="margin-bottom: 1rem;">
-                    Most tasks a participant must get through have more than one way through them, and the people a thin market fails are often the ones who know only the obvious way. A requirement written as "certificate required" can silently refuse people who could lawfully be hired another way.
-                </p>
-                <p class="mf-prose" style="margin: 0;">
-                    So the wiki records, for each task, the ways through it: who grants each, what it confers, what it still requires. It says a path exists. It never says a person qualifies, and it never invents a path.
-                </p>
-            </div>
-
-            <!-- The toolkit -->
-            <h2 class="mf-h2" id="toolkit">The toolkit, part by part</h2>
-            <p class="mf-lede">The first three diagnose. The wiki engine and the question page hold a market's knowledge and let people ask it. CommonContext, ClientSynth and Cosolvent build the twin and the marketplace on that knowledge. MarketForge is the order in which it is all done.</p>
-
-            <div class="step-list" style="margin-bottom: var(--space-3xl);">
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">Intervention matrix</h4>
-                    <p class="step-row__desc">Names the fourteen challenges that keep a market thin and the seven AI interventions that answer them.</p>
-                    <span class="step-row__where"><a href="intervention-matrix.html">On this site</a></span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">Opportunity catalog</h4>
-                    <p class="step-row__desc">Prospective thin markets, each read through the matrix.</p>
-                    <span class="step-row__where"><a href="catalog/index.html">On this site</a></span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">MarketMap engine</h4>
-                    <p class="step-row__desc">Diagnoses one company or venture against the matrix.</p>
-                    <span class="step-row__where"><a href="marketmaps.html">Examples on this site</a>. The code is not public</span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">Wiki engine</h4>
-                    <p class="step-row__desc">Builds and keeps a market's wiki: ingest, lint and query tools, a validator, and one configuration file per wiki.</p>
-                    <span class="step-row__where"><a href="https://github.com/DeeperPoint/MarketForge/tree/main/plugins/deeperpoint-wiki" target="_blank" rel="noopener">Inside MarketForge</a>, MIT. Installed as a Claude Code plugin</span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">Question page</h4>
-                    <p class="step-row__desc">Lets people ask a wiki, with answers made only from its shared pages.</p>
-                    <span class="step-row__where">Built over one wiki and not yet separable from it. <a href="demos.html#ask">A demo, open by email sign-in</a>. The code is not yet public</span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">CommonContext</h4>
-                    <p class="step-row__desc">Turns curated documents, wiki pages among them, into a marketplace's reference library, and can propose a domain schema.</p>
-                    <span class="step-row__where"><a href="mf-commoncontext.html">About</a> · <a href="https://github.com/DeeperPoint/CommonContext" target="_blank" rel="noopener">Repository</a>, MIT</span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">ClientSynth</h4>
-                    <p class="step-row__desc">Generates synthetic, marked populations so a market can be exercised before real participants arrive.</p>
-                    <span class="step-row__where"><a href="mf-clientsynth.html">About</a> · <a href="https://github.com/DeeperPoint/ClientSynth" target="_blank" rel="noopener">Repository</a>. Apache 2.0 with one condition: synthetic and real participants are never mixed</span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">Cosolvent</h4>
-                    <p class="step-row__desc">The marketplace engine: matching, confidential intermediation, input translation, the Content Match Story and the Deal Brief.</p>
-                    <span class="step-row__where"><a href="cosolvent.html">About</a> · <a href="https://github.com/DeeperPoint/Cosolvent" target="_blank" rel="noopener">Repository</a>, MIT</span>
-                </div>
-                <div class="step-row step-row--part">
-                    <h4 class="step-row__title">MarketForge</h4>
-                    <p class="step-row__desc">The method that joins the parts.</p>
-                    <span class="step-row__where"><a href="https://github.com/DeeperPoint/MarketForge" target="_blank" rel="noopener">Repository</a>. Documents CC BY 4.0, code MIT</span>
-                </div>
             </div>
 
             <!-- Two doors -->
@@ -366,53 +125,8 @@
                 </div>
             </div>
 
-            <p class="mf-prose" style="margin: 0 0 var(--space-2xl);">Before starting, see what a build takes in hours and in cash, and what moves the figure. <a href="cost-model.html" style="color: var(--dp-cyan);">What a build costs &rarr;</a></p>
-
-            <!-- Where it stands -->
-            <h2 class="mf-h2" id="state">Where it stands</h2>
-            <p class="mf-lede">Said plainly, because a guide that claims more than it has earned is worse than none.</p>
-
-            <div class="step-list" style="margin-bottom: var(--space-3xl);">
-                <div class="step-row step-row--state">
-                    <h4 class="step-row__title">The wiki method</h4>
-                    <p class="step-row__desc">Done in one wiki. One example is a candidate method, not a proven one.</p>
-                </div>
-                <div class="step-row step-row--state">
-                    <h4 class="step-row__title">Ask</h4>
-                    <p class="step-row__desc">Built over one wiki. That testers' questions improve the wiki is the design; the evidence is not in yet.</p>
-                </div>
-                <div class="step-row step-row--state">
-                    <h4 class="step-row__title">Alternative paths</h4>
-                    <p class="step-row__desc">Written into wiki pages as sourced prose. Nothing counts them yet.</p>
-                </div>
-                <div class="step-row step-row--state">
-                    <h4 class="step-row__title">The twin</h4>
-                    <p class="step-row__desc">Three twins are being built, in more than one configuration: scripted, computed once in advance, and run live by an AI model. They cover a manufacturing capacity exchange and a job-matching market. The schemas were written by hand; the wiki backs and checks them.</p>
-                </div>
-                <div class="step-row step-row--state">
-                    <h4 class="step-row__title">The written procedure</h4>
-                    <p class="step-row__desc">The recipe covers the wiki and Ask. Its twin half is not yet written, and three older guides for that half are being corrected before they are published.</p>
-                </div>
-                <div class="step-row step-row--state">
-                    <h4 class="step-row__title">A sponsored marketplace</h4>
-                    <p class="step-row__desc">None yet. That stage is a design, not a result.</p>
-                </div>
-            </div>
-
-            <!-- Cross-link -->
-            <div class="crosslink"
-                style="border-left: 4px solid var(--dp-emerald); background: rgba(16, 185, 129, 0.05); padding: var(--space-xl);">
-                <div class="crosslink__text">
-                    <h3 style="color: var(--dp-emerald); margin: 0 0 0.5rem 0; font-family: var(--font-display);">
-                        Where help is wanted
-                    </h3>
-                    <p style="margin: 0; color: var(--dp-silver); font-size: 0.9375rem;">
-                        Nine tasks, each small enough for one person to pick up, and help that is not code: knowledge of a market, a market to test on, or a candid reading of a guide.
-                    </p>
-                </div>
-                <a href="contribute.html#help-wanted" class="btn btn--primary"
-                    style="background: var(--dp-emerald); border-color: var(--dp-emerald); color: #fff; white-space: nowrap;">See the list →</a>
-            </div>
+            <p class="mf-prose" style="text-align: center; margin: 0 0 var(--space-md);">Before starting, see what a build takes in hours and in cash, and what moves the figure. <a href="cost-model.html">What a build costs &rarr;</a></p>
+            <p class="mf-prose" style="text-align: center; margin: 0 0 var(--space-2xl);">The README says what is proven and what is not written yet. <a href="https://github.com/DeeperPoint/MarketForge#where-it-stands" target="_blank" rel="noopener">Where it stands &rarr;</a> · <a href="contribute.html#help-wanted">Where help is wanted &rarr;</a></p>
 
         </div>
     </section>
