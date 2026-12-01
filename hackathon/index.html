@@ -258,8 +258,8 @@
     <strong>ClientSynth</strong>, and <strong>Cosolvent</strong> — plus the YAML artifacts that carry schema and vocabulary
     between them. Fill the wiki for <em>any</em> vertical and it drives the system's configuration. A
     <strong>vertical alignment layer</strong> adapts the suite to one market, where <strong>real users</strong> sign up and
-    transact — kept strictly separate by a <strong>provenance firewall</strong> from the <strong>synthetic profiles</strong>
-    used to prepare, test, and demo the system.</p>
+    transact. The <strong>synthetic profiles</strong> used to prepare, test, and demo the system must never be
+    mixed with them, and a <strong>provenance firewall</strong> refuses the ones that carry a mark.</p>
   </header>
 
   <div class="legend" aria-label="Legend">
@@ -405,13 +405,13 @@
         <text class="poppill" x="1148" y="233" text-anchor="middle" style="fill:var(--cs)">SYNTHETIC</text>
         <text class="t-detail" x="954" y="256">Synthetic profiles used to</text>
         <text class="t-detail" x="954" y="272">prepare, test &amp; demo the system</text>
-        <text class="t-detail" x="954" y="291" style="font-weight:600;fill:var(--ink)">Watermarked · kept apart</text>
+        <text class="t-detail" x="954" y="291" style="font-weight:600;fill:var(--ink)">Must be kept apart</text>
       </g>
 
       <!-- "never mix" divider between the two populations -->
       <line class="tie" x1="944" y1="198" x2="998" y2="198" style="stroke:var(--gate)"/>
       <line class="tie" x1="1140" y1="198" x2="1192" y2="198" style="stroke:var(--gate)"/>
-      <text class="poppill" x="1069" y="201.5" text-anchor="middle" style="fill:var(--gate)">POPULATIONS NEVER MIX</text>
+      <text class="poppill" x="1069" y="201.5" text-anchor="middle" style="fill:var(--gate)">NEVER TO BE MIXED</text>
 
       <!-- ===== build flows (neutral) ===== -->
       <path class="flow" d="M236,120 L268,120" marker-end="url(#ar-flow)"/>
@@ -450,7 +450,7 @@
         <line class="fwtick" x1="788" y1="315" x2="788" y2="349"/>
         <text class="fwtext" x="697" y="337" text-anchor="middle">PROVENANCE FIREWALL</text>
       </g>
-      <text class="fwsub" x="697" y="371" text-anchor="middle">watermark verified at ingest (is_synthetic · content-hash Merkle; signatures planned) — synthetic profiles never enter a live market</text>
+      <text class="fwsub" x="697" y="371" text-anchor="middle">marks checked at ingest (is_synthetic · content-hash Merkle; signatures planned) — a live market refuses only marked records</text>
 
       <!-- ===================== BAND 2: METADATA ===================== -->
       <rect class="band" x="16" y="430" width="1208" height="310" rx="12"/>
@@ -526,7 +526,7 @@
     </div>
     <div class="note cs">
       <h3>ClientSynth (source-available)</h3>
-      <p>Generates coherent synthetic populations to bootstrap, test, and demo a market. Apache-2.0 with additional synthetic-data terms — its source is available, but it is not an OSI-approved open-source license. Its output is marked <code>is_synthetic</code> and only ever populates a test/demo instance.</p>
+      <p>Generates coherent synthetic populations to bootstrap, test, and demo a market. Apache-2.0 with additional synthetic-data terms — its source is available, but it is not an OSI-approved open-source license. Only its population export, in demo mode, is marked <code>is_synthetic</code>; its other outputs carry no mark. Its terms require that synthetic and real participants are never mixed.</p>
     </div>
     <div class="note cos">
       <h3>Cosolvent — the shared backend</h3>
@@ -538,7 +538,7 @@
     </div>
     <div class="note" style="border-color:var(--gate)">
       <h3 style="color:var(--gate)">Two populations, one firewall</h3>
-      <p><strong>Real users</strong> sign up through the alignment layer into a <strong>live market</strong> that starts at zero synthetic users. <strong>Synthetic profiles</strong> only ever reach a <strong>test/demo instance</strong>. The <strong>provenance firewall</strong> — layered watermarking (<code>is_synthetic</code> and a content-hash Merkle root today; cryptographic signatures are planned) with ingest-time verification — is what guarantees the two never mix.</p>
+      <p><strong>Real users</strong> sign up through the alignment layer into a <strong>live market</strong> that starts at zero synthetic users. <strong>Synthetic profiles</strong> belong only in a <strong>test/demo instance</strong>. The <strong>provenance firewall</strong> — layered watermarking (<code>is_synthetic</code> and a content-hash Merkle root today; cryptographic signatures are planned) with ingest-time verification — keeps marked records out of a live market. It cannot catch unmarked ones, and some ClientSynth outputs carry no mark, so the licence rule against mixing is the safeguard there.</p>
     </div>
   </div>
 
