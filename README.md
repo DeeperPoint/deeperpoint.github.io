@@ -8,7 +8,7 @@ DeeperPoint is a self-funded, open research and engineering project exploring ho
 ## Site Map
 
 ```
-├── index.html                  # Landing page: hero, then one full-width band per nav link, in the order problem, solution, examples, cost, documentation (images in images/home/)
+├── index.html                  # Landing page: hero, then one full-width band per question, in the order problem, solution, cost, examples, documentation (images in images/home/)
 ├── your-market.js              # Not loaded by any page since 2026-11-24, when the Home band "What about my market?" was removed. It was that band's sentence box: matches a visitor's sentence against the catalog in the browser; index in catalog/idea-index.json, written by scripts/build_idea_index.py at every catalog build
 ├── market-physics.html         # Why Markets Stay Thin — thin market theory, a strip of the cards, the AI interventions
 ├── cards/                      # The fifteen resistance cards: synced from DeeperPointComms/library/resistance-cards, never edited here
@@ -58,10 +58,10 @@ the same list in their templates and must be changed with it.
 | **Why Markets Don't Form** | `market-physics.html` | What a thin market is and why it stays thin: the theory, the fifteen cards (`cards/`), the intervention matrix, the whitepaper |
 | **What We're Building** | `platform.html` | The open-source engine and everything under it: how it works, the demo, Cosolvent, CommonContext, MarketForge, the domain wiki, ClientSynth |
 | **Catalog** | `catalog/index.html` | The Catalog of Market Ideas (called the opportunity catalog until 2026-11-21): ideas for thin markets, none built; restored to the nav on 2026-11-05 at the owner's request |
-| **Cost** | `cost-model.html` | What a build costs: the cost structure, hour ranges, the AI fee per session by mode, an estimator. In the nav since 2026-11-21 |
 | **Library** | `library.html` | The documents (whitepaper, cards and deck, matrix, ebook with its précis and pitch deck beneath it, mission essay, search) and the worked examples (test beds, MarketMaps, scenario stories, diagnostic, demo); Examples merged in on 2026-11-05 |
 | **Blog** | `blog/index.html` | Updates and articles |
 | **About** | `about.html` | About DeeperPoint and the author |
+| *(under What We're Building, no nav item)* | `cost-model.html` | What a build costs: the cost structure, hour ranges, the AI fee per session by mode, an estimator. Its own nav item from 2026-11-21 to 2026-11-30; now reached from the build steps (`platform.html#build`) and the Home cost band. **The headline hours and cash are copied into both of those: change all three together** |
 | *(Home band, no nav item)* | `who-should-care.html` | Who Should Care: nine personas, each with a slug (`who-should-care.html#founders`). Hidden on 2026-11-05, rewritten and indexed again on 2026-11-24. The Home band "Is this my problem?" (image `images/home/who.jpg`) carries one symptom line per persona, each a deep link; keep those lines in step with the `PERSONAS` list in the page |
 | *(hidden)* | `guide-*.html` | The five guides: out of the nav and the search index since 2026-11-05; no live page links them since 2026-11-24; the pages remain |
 | **Contribute** (button) | `contribute.html` | The open door: the public repos, the help that is not code, how to start. Also linked from every footer |

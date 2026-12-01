@@ -63,11 +63,10 @@
       <ul class="nav__links">
         <li><a href="index.html" class="nav__link">Home</a></li>
         <li><a href="market-physics.html" class="nav__link">Why Markets Don&rsquo;t Form</a></li>
-        <li><a href="platform.html" class="nav__link">What We&rsquo;re Building</a></li>
+        <li><a href="platform.html" class="nav__link nav__link--active">What We&rsquo;re Building</a></li>
         <li><a href="catalog/index.html" class="nav__link">Catalog</a></li>
         <li><a href="demos.html" class="nav__link">Demos</a></li>
         <li><a href="blog/index.html" class="nav__link">Blog</a></li>
-        <li><a href="cost-model.html" class="nav__link nav__link--active">Cost</a></li>
         <li><a href="library.html" class="nav__link">Library</a></li>
         <li><a href="about.html" class="nav__link">About</a></li>
         <li><a href="contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
@@ -85,6 +84,9 @@
                     The software is free. The cost is people&rsquo;s time, and most of that is the judgment of
                     someone who knows the market. This page says what the cost is made of, what moves it, and how
                     far the figures can be trusted.
+                </p>
+                <p style="margin: var(--space-md) 0 0;">
+                    <a href="platform.html#build" style="color: var(--dp-cyan); font-weight: 600; text-decoration: none;">&larr; The four steps of building a market</a>
                 </p>
             </div>
         </div>
@@ -111,18 +113,10 @@
             <div class="reveal dw-card">
                 <h2>What is being built</h2>
                 <p>
-                    A thin market is one where willing buyers and sellers exist and the deal still does not happen.
-                    DeeperPoint&rsquo;s toolkit builds a marketplace for such a market in three stages, and a build
-                    can stop after any of them.
-                </p>
-                <ol>
-                    <li><strong>The wiki.</strong> What the market knows, written as pages tied to their sources: what a certificate means, which requirement has a lawful alternative, how the two sides describe the same thing in different words. An AI model drafts; a person who knows the market rules on what stands.</li>
-                    <li><strong>The twin.</strong> The marketplace software configured for the market and filled with invented, clearly marked participants, so a sponsor can watch the market behave before any real person joins.</li>
-                    <li><strong>The marketplace.</strong> The twin with real participants and a sponsor who runs it.</li>
-                </ol>
-                <p>
-                    Beside these sits an optional question page, called Ask, where people put questions to the wiki
-                    and get answers with citations. <a href="marketforge.html">See the whole path &rarr;</a>
+                    These figures are for steps 2 and 3 of <a href="platform.html#build">building a market</a>:
+                    a <strong>wiki</strong> of what the market knows, then a <strong>twin</strong>, the marketplace
+                    software configured for the market and filled with invented, clearly marked participants. A build
+                    can stop after either. An optional question page over the wiki, called Ask, is counted separately.
                 </p>
             </div>
 
@@ -213,7 +207,7 @@
                 </p>
             </div>
 
-            <div class="reveal dw-card">
+            <div class="reveal dw-card" id="estimate" style="scroll-margin-top: 80px;">
                 <h2>Estimate your own</h2>
                 <div class="cm-form">
                     <div>
@@ -310,6 +304,7 @@
                             <tr><td>Synthetic participants, and a plausibility check</td><td>Builder; a domain expert checks</td><td class="num">22 to 32</td></tr>
                             <tr><td>Assembly</td><td>Builder</td><td class="num">39 to 62</td></tr>
                             <tr><td>Measurements and a private showing</td><td>Both</td><td class="num">16 to 24</td></tr>
+                            <tr><td>Smaller tasks along the way: confirming decisions, exporting the wiki&rsquo;s knowledge, updating records</td><td>Builder; expert on decisions</td><td class="num">8 to 10</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -340,9 +335,9 @@
                 </p>
                 <ul>
                     <li>The wiki figure is inferred from the working record of one wiki: about 45 batches of research over five weeks, producing some 450 shared pages.</li>
-                    <li>The twin figure is the written plan for the second twin, step by step. That twin is still being built.</li>
+                    <li>The twin figure is the written plan for the job matching twin, step by step: a plan, not a record of time spent. That twin <a href="demos.html#job-matching-twin">can now be tried</a> and is still being built.</li>
                     <li>The multipliers for simple and complex markets are estimates. The twins so far are of moderate complexity.</li>
-                    <li>An earlier estimate expected a second build to cost about two-thirds of the first. The second twin&rsquo;s plan came out higher instead, for reasons it names. The saving from experience has not been seen yet.</li>
+                    <li>An earlier estimate expected a second build to cost about two-thirds of the first. The job matching twin was that second build, and its plan came out higher instead, for reasons it names. The saving from experience has not been seen yet.</li>
                 </ul>
                 <p>
                     This page will be revised as the builds under way record the time they take.

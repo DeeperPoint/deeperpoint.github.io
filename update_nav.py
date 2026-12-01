@@ -24,11 +24,11 @@ NAV = [
      ["intervention-matrix.html", "whitepaper.html"]),
     ("What We&rsquo;re Building", "platform.html",
      ["how-it-works.html", "cosolvent.html", "marketforge.html", "domain-wiki.html", "mf-cosolvent.html",
-      "mf-commoncontext.html", "mf-clientsynth.html", "cards/"]),  # cards/ moved here 2026-11-06
+      "mf-commoncontext.html", "mf-clientsynth.html", "cards/",  # cards/ moved here 2026-11-06
+      "cost-model.html"]),  # no nav item of its own since 2026-11-30 (owner): the detail behind platform.html#build
     ("Catalog", "catalog/index.html", ["catalog/"]),
     ("Demos", "demos.html", ["demo.html"]),  # the demos hub since 2026-11-22 (owner); demo.html, the scripted walkthrough, sits under it
     ("Blog", "blog/index.html", ["blog/"]),
-    ("Cost", "cost-model.html", []),  # own nav item since 2026-11-21 (owner), between Blog and Library to match the home page bands
     ("Library", "library.html",
      ["ebook.html", "precis.html", "pitch-deck.html", "testbeds.html", "marketmaps.html",
       "market-diagnostic.html", "examples.html"]),

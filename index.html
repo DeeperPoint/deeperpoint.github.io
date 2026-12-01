@@ -41,7 +41,6 @@
         <li><a href="catalog/index.html" class="nav__link">Catalog</a></li>
         <li><a href="demos.html" class="nav__link">Demos</a></li>
         <li><a href="blog/index.html" class="nav__link">Blog</a></li>
-        <li><a href="cost-model.html" class="nav__link">Cost</a></li>
         <li><a href="library.html" class="nav__link">Library</a></li>
         <li><a href="about.html" class="nav__link">About</a></li>
         <li><a href="contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
@@ -65,8 +64,8 @@
         <ol class="steps" aria-label="What this page covers, in order">
           <li><a href="#problem">The problem</a></li>
           <li><a href="#solution">The solution</a></li>
-          <li><a href="#examples">Examples</a></li>
           <li><a href="#cost">Cost</a></li>
+          <li><a href="#examples">Examples</a></li>
           <li><a href="#documentation">Documentation</a></li>
         </ol>
         <div style="margin-top: 1.25rem;">
@@ -201,9 +200,37 @@
     </div>
   </section>
 
+  <!-- Building one — nav: What We're Building. The cost band, moved up from after Blog on 2026-11-30
+       (owner) when Cost left the nav. -->
+  <section class="band band--cyan" id="cost">
+    <div class="band__inner reveal">
+      <figure class="band__media">
+        <img src="images/home/cost.jpg" width="1200" height="800" loading="lazy"
+          alt="A planner arranges a row of blank sticky notes into a timeline on an office wall.">
+        <figcaption>AI-generated illustration</figcaption>
+      </figure>
+      <div class="band__text">
+        <span class="band__stage">Building one <span>&middot; What We&rsquo;re Building</span></span>
+        <h2 class="band__title">What does a build cost?</h2>
+        <p>
+          <strong>The software is free.</strong> The cost is people&rsquo;s time, and most of that is the judgment of
+          someone who knows the market.
+        </p>
+        <p>
+          For a market of moderate complexity, a new wiki and a first demonstration twin come to roughly 215 to 355
+          hours of skilled work, and about US$100 to US$1,200 in AI fees and tools.
+        </p>
+        <p class="band__small">First estimates, from a small number of builds. The page says how small.</p>
+        <div class="band__cta">
+          <a href="cost-model.html" class="btn btn--primary">What a build costs &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Examples — nav: Catalog -->
   <section class="band band--amber" id="examples">
-    <div class="band__inner reveal">
+    <div class="band__inner band__inner--flip reveal">
       <figure class="band__media">
         <img src="images/home/catalog.jpg" width="1200" height="800" loading="lazy"
           alt="A regional landscape with a harbour, a grain elevator, a factory, glasshouses and a timber yard.">
@@ -225,7 +252,7 @@
 
   <!-- Examples — the demos hub (demos.html); nav still says Demo -->
   <section class="band band--blue" id="demo">
-    <div class="band__inner band__inner--flip reveal">
+    <div class="band__inner reveal">
       <figure class="band__media">
         <img src="images/home/demo.jpg" width="1200" height="800" loading="lazy"
           alt="A shop supervisor studies a grid of cards on a laptop, with machines running behind a glass wall.">
@@ -256,7 +283,7 @@
 
   <!-- Analysis — nav: Blog (the catalog is the set of examples; the blog is the deeper read) -->
   <section class="band band--violet" id="stories">
-    <div class="band__inner reveal">
+    <div class="band__inner band__inner--flip reveal">
       <figure class="band__media">
         <img src="images/home/blog.jpg" width="1200" height="800" loading="lazy"
           alt="Two business owners shake hands over a crate of machined parts at a loading dock while an adviser looks on.">
@@ -272,33 +299,6 @@
         </p>
         <div class="band__cta">
           <a href="blog/index.html" class="btn btn--primary">Read the blog &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Cost — nav: Cost -->
-  <section class="band band--cyan" id="cost">
-    <div class="band__inner band__inner--flip reveal">
-      <figure class="band__media">
-        <img src="images/home/cost.jpg" width="1200" height="800" loading="lazy"
-          alt="A planner arranges a row of blank sticky notes into a timeline on an office wall.">
-        <figcaption>AI-generated illustration</figcaption>
-      </figure>
-      <div class="band__text">
-        <span class="band__stage">Cost</span>
-        <h2 class="band__title">What does a build cost?</h2>
-        <p>
-          <strong>The software is free.</strong> The cost is people&rsquo;s time, and most of that is the judgment of
-          someone who knows the market.
-        </p>
-        <p>
-          For a market of moderate complexity, a new wiki and a first demonstration twin come to roughly 215 to 355
-          hours of skilled work, and about US$100 to US$1,200 in AI fees and tools.
-        </p>
-        <p class="band__small">First estimates, from a small number of builds. The page says how small.</p>
-        <div class="band__cta">
-          <a href="cost-model.html" class="btn btn--primary">What a build costs &rarr;</a>
         </div>
       </div>
     </div>

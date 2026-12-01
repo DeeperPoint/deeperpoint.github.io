@@ -26,6 +26,13 @@
         .build-step__tools a { color: var(--dp-cyan); }
         .build-step__tools a:hover { border-color: rgba(6, 182, 212, 0.5); }
         .build-step__tools span { color: var(--dp-silver); }
+        .build-step__work { color: var(--dp-silver); font-size: 0.8125rem; line-height: 1.5; margin: 0.6rem 0 0; }
+        .build-step__work strong { display: block; color: #fff; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+        .build-total { background: rgba(6, 182, 212, 0.08); border: 1px solid rgba(6, 182, 212, 0.35); border-radius: var(--radius-md); padding: var(--space-lg); margin-bottom: var(--space-lg); }
+        .build-total p { color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.65; margin: 0 0 0.5rem; }
+        .build-total p:last-child { margin-bottom: 0; }
+        .build-total strong { color: #fff; }
+        .build-total a { color: var(--dp-cyan); }
         @media (max-width: 768px) { .build-step { grid-template-columns: 1fr; gap: var(--space-sm); } }
     </style>
 </head>
@@ -54,7 +61,6 @@
         <li><a href="catalog/index.html" class="nav__link">Catalog</a></li>
         <li><a href="demos.html" class="nav__link">Demos</a></li>
         <li><a href="blog/index.html" class="nav__link">Blog</a></li>
-        <li><a href="cost-model.html" class="nav__link">Cost</a></li>
         <li><a href="library.html" class="nav__link">Library</a></li>
         <li><a href="about.html" class="nav__link">About</a></li>
         <li><a href="contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
@@ -254,7 +260,8 @@
                 </p>
 
                 <div class="build-step">
-                    <div><span class="build-step__num">Step 1</span><h3 class="build-step__title">Is this market worth building for?</h3></div>
+                    <div><span class="build-step__num">Step 1</span><h3 class="build-step__title">Is this market worth building for?</h3>
+                        <p class="build-step__work">Skilled work<strong>Not in the estimate</strong></p></div>
                     <div>
                         <p class="build-step__text">Diagnose it before you build: which frictions keep it thin, and which interventions could release them.</p>
                         <div class="build-step__tools">
@@ -266,7 +273,8 @@
                 </div>
 
                 <div class="build-step">
-                    <div><span class="build-step__num">Step 2</span><h3 class="build-step__title">Write down what the market knows</h3></div>
+                    <div><span class="build-step__num">Step 2</span><h3 class="build-step__title">Write down what the market knows</h3>
+                        <p class="build-step__work">Skilled work<strong>55 to 110 hours</strong></p></div>
                     <div>
                         <p class="build-step__text">A wiki of sourced pages, drafted with an AI model and ruled on by a person. It comes first, and it is never finished.</p>
                         <div class="build-step__tools">
@@ -277,7 +285,8 @@
                 </div>
 
                 <div class="build-step">
-                    <div><span class="build-step__num">Step 3</span><h3 class="build-step__title">Build the twin</h3></div>
+                    <div><span class="build-step__num">Step 3</span><h3 class="build-step__title">Build the twin</h3>
+                        <p class="build-step__work">Skilled work<strong>160 to 245 more hours</strong></p></div>
                     <div>
                         <p class="build-step__text">The engine, configured for the market and filled with synthetic, marked participants, so a sponsor can watch it work before any real person joins. The written steps for assembling it are not finished yet.</p>
                         <div class="build-step__tools">
@@ -290,7 +299,8 @@
                 </div>
 
                 <div class="build-step">
-                    <div><span class="build-step__num">Step 4</span><h3 class="build-step__title">Run the marketplace</h3></div>
+                    <div><span class="build-step__num">Step 4</span><h3 class="build-step__title">Run the marketplace</h3>
+                        <p class="build-step__work">Skilled work<strong>Not yet measured</strong></p></div>
                     <div>
                         <p class="build-step__text">Real participants and a sponsor. Synthetic profiles never enter it, and contracts, payments and services are the sponsor&rsquo;s own. No sponsored marketplace exists yet.</p>
                         <div class="build-step__tools"><span>The sponsor&rsquo;s own work</span></div>
@@ -300,10 +310,17 @@
                 <p style="margin: 0 0 var(--space-lg); color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.65;">
                     What a later step cannot answer goes back to the wiki.
                 </p>
+                <div class="build-total">
+                    <p><strong>A new wiki and a first twin take 215 to 355 hours of skilled work, and about
+                        US$100 to US$1,200 in AI fees and tools.</strong> The software is free, and most of the work is
+                        the judgment of someone who knows the market.</p>
+                    <p>First estimates, for a market of moderate complexity, from a small number of builds.
+                        <a href="cost-model.html">What a build costs, and what moves the figure &rarr;</a></p>
+                </div>
                 <div style="display:flex; flex-wrap:wrap; gap:1rem;">
                     <a href="https://github.com/DeeperPoint/MarketForge#readme-ov-file" class="btn btn--primary" target="_blank" rel="noopener">Read the MarketForge README &rarr;</a>
                     <a href="marketforge.html#doors" class="btn btn--outline">Sponsor or developer: where to start &rarr;</a>
-                    <a href="cost-model.html" class="btn btn--outline">What a build costs &rarr;</a>
+                    <a href="cost-model.html#estimate" class="btn btn--outline">Estimate your own &rarr;</a>
                 </div>
             </div>
 
