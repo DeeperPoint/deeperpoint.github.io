@@ -41,6 +41,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
+      # Pages kept only for reference. Removed here so they are neither searched nor served.
+      - name: Leave out mothballed pages
+        run: rm -rf mothballed
+
       - name: Build search index
         run: npx pagefind --site .
 

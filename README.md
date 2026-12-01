@@ -31,6 +31,8 @@ DeeperPoint is a self-funded, open research and engineering project exploring ho
 │   ├── feed.xml                # RSS feed (generated)
 │   └── *.html                  # Individual posts (generated)
 ├── about.html                  # About DeeperPoint & author
+├── hackathon/                  # A redirect to platform.html since 2026-12-01; the page itself is in mothballed/
+├── mothballed/                 # Pages taken down and kept for reference; deploy.yml removes the folder, so none is served
 ├── docs/                       # Internal design notes & migration reference
 ├── scripts/
 │   ├── build_blog.py           # Markdown → HTML blog build script
