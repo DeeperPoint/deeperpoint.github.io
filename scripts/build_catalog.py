@@ -27,6 +27,7 @@ YAML schema for each scenario file:
     sponsor_opportunities: [{title, type, revenue_model, strategic_logic, recurring}]  # sponsor or investor opportunities
     story:
       title, status (none|draft|published), summary, characters
+      act_a_is_story: true  <- optional; the story starts in Act A, so Acts A and B are shown together
       body: |          <- inline markdown story. In the three-act form only Act B is shown as the
                           story, so it must stand on its own; Acts A and C go to the market
                           analysis. The closing italic "fictional" note ends Act C and is
@@ -1131,13 +1132,14 @@ def catalogOrder(scenarios):
     return sorted(scenarios, key=lambda s: (sectorLabel(s.get("sector", "other")), shortTitle(s).lower()))
 
 
-def storyParts(body):
+def storyParts(body, with_a=False):
     """Split an inline story into (story, act_a, act_c, note).
 
     In the usual three-act entry, whose Act B is titled "The Story", only Act B is
     shown as the story; Acts A and C are analysis and go to the market analysis,
-    each as (heading, markdown). Any other shape, including three acts that are
-    all narrative, is shown whole. The closing note saying what is fictional
+    each as (heading, markdown). With with_a (story.act_a_is_story), the story
+    starts in Act A: the two acts are shown together, a scene break between them.
+    Any other shape, including three acts that are all narrative, is shown whole. The closing note saying what is fictional
     always stays with the story.
     """
     body = body.replace("](../../", "](../")
@@ -1162,7 +1164,10 @@ def storyParts(body):
     if (len(secs) == 3 and all(head.startswith(f"Act {x}") for (head, _), x in zip(secs, "ABC"))
             and bare(secs[1][0]) == "The Story"):
         act_c, note = popNote(secs[2][1])
-        return trim(secs[1][1]), (bare(secs[0][0]), trim(secs[0][1])), (bare(secs[2][0]), act_c), note
+        story, act_a = trim(secs[1][1]), (bare(secs[0][0]), trim(secs[0][1]))
+        if with_a:
+            story, act_a = f"{act_a[1]}\n\n---\n\n{story}", None
+        return story, act_a, (bare(secs[2][0]), act_c), note
     whole, note = popNote(body)
     return whole, None, None, note
 
@@ -1260,7 +1265,7 @@ def buildDetailPage(s, prev=None, nxt=None):
         <a class="story-read" href="../{storyPath(s)}">Read the story &rarr;</a>
       </article>"""
     elif story.get("body"):
-        body, act_a, act_c, note = storyParts(story["body"])
+        body, act_a, act_c, note = storyParts(story["body"], story.get("act_a_is_story", False))
         cast = "".join(f"<li>{escHtml(str(c).split(';')[0].strip())}</li>" for c in story.get("characters", []))
         note_html = f'<div class="story-note">{markdownToHtml(note)}</div>' if note else ""
         story_html = f"""

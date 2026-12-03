@@ -74,7 +74,7 @@ Vocabulary set by the owner on 2026-11-21:
 
 - An **idea** is a catalog entry (`catalog/scenarios/*.yaml`). None is built. Every entry page says so, and labels its story as fiction.
 - A **story** is a Market Scenario post on the blog. The blog builder puts a standing fiction notice above every post in that stream.
-- **The story comes first.** A title in the catalog list opens its story directly. The entry page shows the story, with the market analysis and funding possibilities folded below it. In a three-act entry only Act B is the story; Acts A and C are part of the analysis.
+- **The story comes first.** A title in the catalog list opens its story directly. The entry page shows the story, with the market analysis and funding possibilities folded below it. In a three-act entry only Act B is the story and Acts A and C are part of the analysis, unless the entry sets `story.act_a_is_story`, which shows A and B together.
 - **Unlisted entries.** `catalog/unlisted/` holds entries that keep a page because something links to it. They are built like any other entry but are not in the list, the count or the word index.
 - **Blog stories take precedence over catalog stories.** When an entry sets `story.blog_slug`, the list opens the blog post (at `story.blog_story_heading`, if the post opens with analysis), and the YAML story is not printed. The post links to the entry's analysis and funding, and the entry page links to the post.
 - **Retired pages redirect.** `catalog/redirects.yaml` and `blog/redirects.yaml` map an old page to its target; each builder writes the stubs. A page that is live again is skipped.

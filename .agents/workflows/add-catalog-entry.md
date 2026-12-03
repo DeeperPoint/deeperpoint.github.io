@@ -26,7 +26,7 @@ tracked in git, so build locally and commit them with the YAML.)
 | Using `vertical:` instead of `sector:` | Entry appears in catalog but in sector "other" | Use `sector:` — see valid values below |
 | Not running `build_catalog.py` locally | Generated pages in git fall out of step with the YAML | Always run step 4 before committing |
 | Not running `update_nav.py` after the build | Every existing catalog page shows as modified, with the builder's older navigation | Run it straight after the build |
-| Act B leans on Act A or the character list to say who someone is or what the problem is | Readers see Act B alone as the story, so it opens cold | Write Act B to be read first and by itself |
+| The story starts in Act A but `act_a_is_story` is not set | Readers see Act B alone, from the middle | Keep Act A as analysis, or set `act_a_is_story: true` |
 | No `challenges:` line | The idea page has no "Challenges That Bind It" panel and the Home page box cannot match on it | Add two to four slugs from `cards/cards.json`, most binding first |
 
 ---
@@ -106,6 +106,7 @@ story:
   status: draft                           # none | draft | published
   blog_slug: ""                           # only set if promoted to blog; the list then opens the post, and this body is not printed
   # blog_story_heading: act-b-the-story   # with blog_slug, if the post opens with analysis: the id of the heading where its story starts
+  # act_a_is_story: true                  # the story starts in Act A: show Acts A and B together
   characters:
     - "Name - role, location"
     - "Name - role, location"
@@ -148,8 +149,10 @@ A title in the catalog list opens the story directly. There is no summary page i
 - **The closing italic note** ("*Characters are fictional...*") must be the last paragraph of
   Act C and contain the word "fictional". The build moves it under the story.
 - The build splits a story only when its headings are `## Act A - ...`, `## Act B - The Story`
-  and `## Act C - ...`. Then **Act A must be analysis only**: if the story starts there, readers
-  see half of it. A story in any other shape is shown whole, so it must be narrative throughout.
+  and `## Act C - ...`. A story in any other shape is shown whole, so it must be narrative throughout.
+- **If the story starts in Act A** (Act A is a person's situation, or Act B picks it up in the
+  middle), set `story.act_a_is_story: true`. The two acts are then shown together. Read Act B
+  alone before publishing: could a reader tell who each person is and what they need?
 - **Funding possibilities** are the `sponsor_opportunities`, folded below the analysis.
 - **A story on the blog** (`blog_slug`): the list opens the post. If the post opens with
   analysis, set `blog_story_heading` to the id of the heading where the story starts (look for
