@@ -453,6 +453,7 @@ PAGE_FOOTER = """
   </footer>
   <script src="__ROOT__reveal.js"></script>
   <script src="__ROOT__nav-mobile.js"></script>
+  <script data-goatcounter="https://deeperpoint.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
