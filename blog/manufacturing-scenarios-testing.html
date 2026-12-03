@@ -119,6 +119,17 @@
     .series-nav__arrow { font-size: .8rem; color: #818cf8; text-decoration: none; display: flex; align-items: center; gap: 4px; }
     .series-nav__arrow:hover { color: #a5b4fc; }
   </style>
+  <style>
+    /* ---- Posts that carry a catalog idea's story ---- */
+    .story-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; font-size: .82rem; font-weight: 600; margin-bottom: .6rem; }
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-bar__pager[hidden] { display: none; }
+    p.story-more { font-size: .82rem; line-height: 1.6; color: #94a3b8; margin: 0 0 1.5rem; padding-bottom: .8rem; border-bottom: 1px solid rgba(99,102,241,.2); }
+    p.story-more a { color: #818cf8; }
+    p.story-more strong { color: #fbbf24; font-weight: 600; }
+    .story-start { scroll-margin-top: 100px; }
+  </style>
 </head>
 
 <body>
@@ -156,6 +167,8 @@
 
   <section class="section" id="blog-post" style="padding-top: calc(var(--space-4xl) + 60px);">
     <div class="container container--narrow">
+      <nav class="story-bar" data-here="blog/manufacturing-scenarios-testing.html"><a href="../catalog/index.html#mfg-fractional-testing">← Catalog</a><span class="story-bar__pager" hidden><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav>
+      <p class="story-more" data-pagefind-ignore>Behind this story: <a href="../catalog/mfg-fractional-testing.html#analysis">Market analysis</a> &middot; <a href="../catalog/mfg-fractional-testing.html#funding">Funding possibilities (4)</a></p>
       <div class="reveal">
         <a href="index.html" class="blog-back">&larr; All Posts</a>
         <div class="blog-meta">
@@ -289,6 +302,40 @@
       </article>
     </div>
   </section>
+
+  <script>
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
+      });
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
+  </script>
 
   <!-- Footer -->
   <footer class="footer">

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../styles.css">
   <style>
     /* --- Header --- */
     .cat-header {
@@ -153,57 +153,13 @@
     }
     #visible-count { font-weight: 700; color: #a5b4fc; }
 
-    /* --- Scenario card --- */
-    .scenario-card {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
-      text-decoration: none; color: inherit; display: block;
-      transition: transform .2s, box-shadow .2s, border-color .2s; cursor: pointer;
-    }
-    .scenario-card:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .scenario-card--hidden { display: none; }
-    .scenario-card__top {
-      display: flex; align-items: flex-start;
-      justify-content: space-between; gap: .5rem; margin-bottom: .75rem;
-    }
-    .scenario-card__sector {
-      font-size: .65rem; font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: #818cf8;
-    }
+    /* --- Build complexity badge --- */
     .scenario-card__tier {
       font-size: .65rem; font-weight: 700; letter-spacing: .08em;
       text-transform: uppercase; padding: 2px 8px; border-radius: 10px; white-space: nowrap;
     }
-    .scenario-card__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9);
-      line-height: 1.35; margin-bottom: .5rem;
-    }
-    .scenario-card__summary {
-      font-size: .82rem; color: var(--color-text-secondary, #cbd5e1);
-      line-height: 1.55; margin-bottom: 1rem;
-    }
-    .scenario-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .75rem; }
-    .scenario-card__tag {
-      font-size: .65rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
-      padding: 2px 7px; border-radius: 8px; background: rgba(99,102,241,.12);
-      border: 1px solid rgba(99,102,241,.2); color: #a5b4fc;
-    }
-    .scenario-card__footer {
-      display: flex; align-items: center; gap: .75rem;
-      font-size: .75rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .scenario-card__story-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 
     /* --- Detail page --- */
-    .detail-back {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; color: #818cf8; text-decoration: none;
-      margin-bottom: var(--space-xl, 2rem); transition: color .15s;
-    }
-    .detail-back:hover { color: #a5b4fc; }
     .detail-label {
       font-size: .68rem; font-weight: 700; letter-spacing: .14em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .4rem;
@@ -214,23 +170,6 @@
     }
     .detail-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 2rem; }
 
-    /* --- Tabs --- */
-    .tab-nav {
-      display: flex; gap: 0; border-bottom: 1px solid rgba(99,102,241,.25);
-      margin-bottom: 2rem;
-    }
-    .tab-btn {
-      padding: .65rem 1.5rem; font-size: .85rem; font-weight: 600;
-      background: transparent; border: none; border-bottom: 2px solid transparent;
-      color: var(--color-text-muted, #94a3b8); cursor: pointer;
-      transition: color .15s, border-color .15s; white-space: nowrap; margin-bottom: -1px;
-      font-family: inherit;
-    }
-    .tab-btn:hover { color: var(--color-text-secondary, #cbd5e1); }
-    .tab-btn.active { color: #a5b4fc; border-bottom-color: #6366f1; }
-    .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
-
     /* --- Panel sections --- */
     .panel-section {
       background: rgba(15,23,42,.5); border: 1px solid rgba(99,102,241,.15);
@@ -239,9 +178,6 @@
     .panel-section__label {
       font-size: .68rem; font-weight: 700; letter-spacing: .12em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .6rem;
-    }
-    .panel-section__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9); margin-bottom: .75rem;
     }
     .panel-section p {
       font-size: .88rem; color: var(--color-text-secondary, #cbd5e1);
@@ -295,14 +231,6 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
-    .story-blog-link {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.5rem; padding: .5rem 1.25rem;
-      border-radius: 20px; border: 1px solid rgba(99,102,241,.4);
-      color: #818cf8; text-decoration: none; font-size: .82rem;
-      font-weight: 600; transition: background .15s;
-    }
-    .story-blog-link:hover { background: rgba(99,102,241,.15); }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
@@ -322,22 +250,8 @@
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
-    /* --- View buttons (list / cards) --- */
-    .view-btns { display: inline-flex; border-radius: 8px; overflow: hidden; border: 1px solid rgba(99,102,241,.35); }
-    .view-btn {
-      padding: .45rem .85rem; font-size: .78rem; font-weight: 600;
-      background: transparent; border: none; border-right: 1px solid rgba(99,102,241,.25);
-      color: #a5b4fc; cursor: pointer; font-family: inherit; transition: background .15s;
-    }
-    .view-btn:last-child { border-right: none; }
-    .view-btn:hover { background: rgba(99,102,241,.1); }
-    .view-btn.active { background: rgba(99,102,241,.25); color: #e0e7ff; }
-
-    /* --- Title list with a reading panel beside it --- */
-    .cat-layout {
-      display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 2rem;
-      align-items: start; text-align: left; margin-bottom: 4rem;
-    }
+    /* --- Title list: each title opens its story --- */
+    .cat-layout { text-align: left; margin-bottom: 4rem; }
     .idea-groups { columns: 270px; column-gap: 2rem; }
     .idea-group { break-inside: avoid; margin: 0 0 1.1rem; }
     .idea-group--hidden { display: none; }
@@ -362,110 +276,72 @@
     .idea--active, .idea--active:hover { background: rgba(99,102,241,.22); border-left-color: #6366f1; color: #fff; }
     .idea--hidden { display: none; }
     .idea__title { display: block; }
-    .idea__meta, .idea__summary, .idea__tags, .idea__footer { display: none; }
+    .idea__summary { display: none; }
     .idea__hit { display: block; font-size: .72rem; line-height: 1.4; color: #94a3b8; margin-top: .1rem; }
     .idea__hit:empty { display: none; }
     .idea__hit b { color: #818cf8; font-weight: 600; }
     .cat-layout mark { background: rgba(245,158,11,.3); color: #fde68a; border-radius: 2px; padding: 0 1px; }
     .cat-empty { text-align: center; padding: 3rem 1rem; color: #64748b; display: none; }
 
-    .idea-panel {
-      position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto;
-      background: rgba(15,23,42,.85); border: 1px solid rgba(99,102,241,.3);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
+    /* --- Story page: the story first, analysis and funding folded below --- */
+    .story-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+      font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
     }
-    .idea-panel__empty { font-size: .88rem; line-height: 1.6; color: var(--color-text-muted, #94a3b8); margin: 0; }
-    .idea-panel__empty strong { color: var(--color-text-primary, #f1f5f9); }
-    .idea-panel__close {
-      display: none; position: absolute; top: .5rem; right: .75rem; background: none; border: none;
-      color: #94a3b8; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: .25rem .5rem;
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar a:hover { color: #c7d2fe; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-title {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600;
+      color: #a5b4fc; margin: 1.75rem 0 .4rem;
     }
-    .idea-panel__title {
-      font-size: 1.2rem; font-weight: 700; line-height: 1.3; margin: 0 0 .4rem;
-      color: var(--color-text-primary, #f1f5f9);
+    .story-cast { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8); }
+    .story-lead .story-body { font-size: 1.05rem; line-height: 1.75; }
+    .story-note {
+      font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8);
+      border-top: 1px solid rgba(99,102,241,.2); margin-top: 1.75rem; padding-top: .9rem;
     }
-    .idea-panel__full { font-size: .78rem; line-height: 1.45; color: var(--color-text-muted, #94a3b8); margin: 0 0 .75rem; }
-    .idea-panel__summary { font-size: .9rem; line-height: 1.6; color: var(--color-text-secondary, #cbd5e1); margin: 0 0 1rem; }
-    .idea-panel__cta {
-      display: inline-flex; align-items: center; margin-top: 1rem; padding: .55rem 1.2rem;
-      border-radius: 20px; background: #6366f1; color: #fff; font-size: .85rem; font-weight: 600;
-      text-decoration: none; transition: background .15s;
+    .story-note p { margin: 0; }
+    .story-note a { color: #818cf8; }
+    .story-read {
+      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
+      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
     }
-    .idea-panel__cta:hover { background: #4f46e5; }
-    .idea-panel__nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1.1rem;
-      padding-top: .85rem; border-top: 1px solid rgba(99,102,241,.2); }
-    .idea-panel__nav button {
-      background: none; border: none; color: #818cf8; font-size: .78rem; font-weight: 600;
-      cursor: pointer; font-family: inherit; padding: .3rem 0;
+    .story-read:hover { background: #4f46e5; }
+    .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
+    .more:first-of-type { margin-top: 2.5rem; }
+    .more > summary {
+      cursor: pointer; padding: 1rem 1.25rem; font-size: .95rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); list-style: none; display: flex; align-items: center; gap: .6rem;
     }
-    .idea-panel__nav button:hover { color: #c7d2fe; }
-    .idea-backdrop { display: none; }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: "▸"; color: #818cf8; transition: transform .15s; }
+    .more[open] > summary::before { transform: rotate(90deg); }
+    .more__count { margin-left: auto; font-size: .75rem; font-weight: 600; color: #64748b; }
+    .more__body { padding: 0 1rem 1rem; }
+    .more__full { font-size: .85rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin: 0 .25rem .75rem; }
+    .more__body .detail-meta { margin: 0 .25rem 1.25rem; }
+    .more__body .story-body { font-size: .88rem; line-height: 1.65; }
+    .story-bar--end { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(99,102,241,.2); }
+    .story-bar--end a { max-width: 45%; font-weight: 500; }
+    .story-bar--end [data-step="next"] { margin-left: auto; text-align: right; }
 
-    /* --- Card view: the same entries drawn as cards, no panel --- */
-    .cat-layout--cards { grid-template-columns: minmax(0, 1fr); }
-    .cat-layout--cards .idea-panel { display: none; }
-    .cat-layout--cards .idea-groups { columns: auto; }
-    .cat-layout--cards .idea-group__items {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.25rem; margin: .9rem 0 2rem;
-    }
-    .cat-layout--cards .idea {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem; color: inherit;
-      transition: transform .2s, box-shadow .2s, border-color .2s;
-    }
-    .cat-layout--cards .idea:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .cat-layout--cards .idea__meta { display: flex; }
-    .cat-layout--cards .idea__summary { display: block; }
-    .cat-layout--cards .idea__tags { display: flex; }
-    .cat-layout--cards .idea__footer { display: flex; }
-    .cat-layout--cards .idea__title {
-      font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-bottom: .5rem;
-      color: var(--color-text-primary, #f1f5f9);
-    }
-    .cat-layout--cards .idea__hit { font-size: .78rem; margin: 0 0 .6rem; }
-
-    /* --- Phones and narrow windows: sectors fold, the panel becomes a bottom sheet --- */
+    /* --- Phones and narrow windows: sectors fold --- */
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
       .cat-lead__num { font-size: 3.6rem; }
-      .cat-layout { grid-template-columns: minmax(0, 1fr); }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
       .idea-group[open] .idea-group__head { margin-bottom: .4rem; }
       .idea-group__caret { display: inline-block; }
       .idea { padding: .6rem .5rem; font-size: .92rem; }
-      .idea-panel {
-        position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 300;
-        max-height: 72vh; border-radius: 16px 16px 0 0; border-bottom: none;
-        background: #111827; box-shadow: 0 -12px 40px rgba(0,0,0,.6);
-        padding: 1.5rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px));
-        transform: translateY(105%); transition: transform .2s;
-      }
-      .idea-panel--open { transform: none; }
-      .idea-panel__close { display: block; }
-      .idea-panel .scenario-card__top { padding-right: 2.5rem; }
-      .idea-backdrop--open { display: block; position: fixed; inset: 0; z-index: 290; background: rgba(0,0,0,.55); }
-      .cat-layout--cards .idea-group__items { grid-template-columns: minmax(0, 1fr); }
+      .story-lead .story-body { font-size: 1rem; }
+      #scenario-detail .detail-title { font-size: 1.45rem; }
+      #scenario-detail .idea-note { font-size: .78rem; padding: .5rem .75rem; margin-bottom: 0; }
     }
 
-    /* --- Story placeholder --- */
-    .story-placeholder {
-      text-align: center; padding: 3rem 1.5rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .story-placeholder__icon { font-size: 2.5rem; margin-bottom: 1rem; }
-    .story-cta {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.25rem; padding: .5rem 1.25rem; border-radius: 20px;
-      border: 1px solid rgba(99,102,241,.4); color: #818cf8; text-decoration: none;
-      font-size: .85rem; font-weight: 600; transition: background .15s;
-    }
-    .story-cta:hover { background: rgba(99,102,241,.15); }
   </style>
 </head>
 <body>
@@ -476,7 +352,7 @@
   </div>
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo">Deeper<span>Point</span></a>
+      <a href="../index.html" class="nav__logo">Deeper<span>Point</span></a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -499,73 +375,15 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <a href="index.html" class="detail-back">&larr; Catalog</a>
+      <nav class="story-bar" data-here="catalog/sem-retired-trade-specialist-export.html"><a href="../catalog/index.html#sem-retired-trade-specialist-export">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/sem-retired-regulator-compliance-advisory.html" title="Retired Regulators as Compliance Advisers">← Previous</a><a data-step="next" href="../catalog/svz-disability-employment.html" title="Accessible Employment for People with Disabilities">Next →</a></span></nav>
       <div class="detail-label">Senior Expert Marketplace &middot; International Trade and Market Entry Advisory</div>
-      <h1 class="detail-title">Retired Export Trade Specialist Matching for Canadian SME Market Entry</h1>
-      <div class="detail-meta">
-        <span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span>
-        <span class="blog-tag">senior-talent</span><span class="blog-tag">retired-trade-specialists</span><span class="blog-tag">export</span><span class="blog-tag">SME</span><span class="blog-tag">market-entry</span><span class="blog-tag">EDC</span><span class="blog-tag">TCS</span><span class="blog-tag">trade-commissioner</span><span class="blog-tag">international-trade</span><span class="blog-tag">country-specific</span>
-      </div>
-      <p class="idea-note"><strong>An idea, not a built market.</strong> This entry describes a marketplace that could exist; nobody has built it yet. The market figures are estimates and the story is fiction.</p>
-      <nav class="tab-nav" role="tablist">
-        <button class="tab-btn active" role="tab" data-tab="market">&#128200; Market Analysis</button>
-        <button class="tab-btn" role="tab" data-tab="story">&#128214; Story</button>
-        <button class="tab-btn" role="tab" data-tab="sponsor">&#128181; Sponsor or Investor Opportunities</button>
-      </nav>
-      <div id="tab-market" class="tab-panel active">
-      <div class="panel-section">
-        <div class="panel-section__label">The Thin Market Problem</div>
-        <p>Export market entry is fundamentally an information asymmetry problem. An SME attempting to enter the South Korean market for the first time does not know which regulatory agency certifies its product category, which distributor relationship norms will determine whether their approach will be interpreted as professional or presumptuous, what the realistic timeline is for a first import licence, whether the trade agreement tariff treatment actually applies to their specific HS code, or which in-market industry association event is genuinely attended by decision-makers versus aspirational. This knowledge exists — in people who have spent careers at Export Development Canada, the Trade Commissioner Service, or as corporate international trade directors at Canadian companies with established operations in the target market. Upon retirement, these specialists carry country and sector knowledge that the standard export advisory market does not know how to access. The EDC and TCS provide institutional support, but their resources are stretched across hundreds of markets and thousands of client companies; they cannot provide the intensive country-specific advisory that a company making its first distributor negotiation in Japan requires. Trade consultancies exist, but they typically employ active practitioners whose market knowledge is current in their most recent assignments and shallow for markets they have not covered recently. The retired trade specialist who spent twelve years as a Trade Commissioner in Southeast Asia, or eight years as EDC&#x27;s Korea country manager, or fifteen years as Bombardier&#x27;s head of Japan market development, holds a depth and specificity of market knowledge that cannot be purchased elsewhere at any price — but is not available through any advisory market that SME exporters can navigate. The match fails because retired trade specialists have no mechanism to signal their country-specific expertise to the SME export market, and SME exporters have no mechanism to find specialists whose experience matches their specific target market rather than geographic region.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Dominant Forces</div>
-        <ul class="force-list"><li>Export market entry advisory is highly country- and sector-specific: a retired Trade Commissioner with twelve years in Southeast Asia provides high-value advice for a Vietnam market entry and near-zero value for a Brazil market entry — making geographic generalism useless and country-specific matching essential.</li><li>Retired trade specialists have no market-access infrastructure and are not findable through the advisory market SMEs use: they are not listed in trade consulting directories, their TCS and EDC credentials are institution-internal, and their country-specific expertise is not searchable in any public domain.</li><li>The window for productive export advisory engagement is often narrow and high-stakes: an SME at the point of first distributor negotiation or regulatory submission in a new market needs advice in days, not the months required to develop a relationship with a consulting firm whose market expertise may not match the target country.</li></ul>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Challenges That Bind It</div>
-        <p style="margin-bottom:0.5rem;"><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#opacity" title="Information that is hidden, distorted, or costly to obtain.">Opacity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#offering-complexity" title="How many distinct details matter for each offering.">Offering Complexity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#temporal-distance" title="The gap between when one side is ready and the other is available.">Temporal Distance</a></p>
-        <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
-        <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
-        AI Matching, AI Trusted Intermediary, AI Memory. Tagged by an AI model against the fifteen cards; most binding first.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">How DeeperPoint Helps</div>
-        <p>CommonContext encodes the retired trade specialist taxonomy at the country, sector, and institutional experience level: TCS posting history by country and sector, EDC country credit and market knowledge, corporate market development experience by geography and industry, and specific regulatory and distribution knowledge by product category and target market. CoSolvent matches SME exporters by target market, product category (mapped to HS code range), regulatory challenge type, and stage of market entry against retired specialists with documented country posting experience, sector expertise, and in-market institutional contact knowledge.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Economic Upside</div>
-        <p>Canada exports approximately $600B annually. The SME exporter segment — companies with fewer than 500 employees engaged in or actively developing export markets — accounts for an estimated $80–120B in export revenue, with the largest concentration of market entry advisory need in the 15,000–25,000 SMEs actively attempting first-time entry into new markets annually. At average advisory engagement values of $3,000–10,000 (country-specific market entry advisory, distributor relationship coaching, regulatory navigation), the addressable annual advisory market is $45–250M. A platform connecting 5,000 export advisory engagements annually generates $15–50M in facilitated revenue.</p>
-      </div></div>
-      <div id="tab-story" class="tab-panel">
-      <div class="panel-section">
-        <div class="panel-section__label">Narrative Story</div>
-        <div class="panel-section__title">The Distributor Who Said No to Everyone</div>
-        <p class="idea-note"><strong>This story is fiction.</strong> Its people and firms are invented to show how a match could work.</p>
-        <p><strong>Characters:</strong> Chantal - CEO, precision water filtration technology company, Quebec City, Howard - retired Trade Commissioner, 11 years in Japan and South Korea, Victoria BC</p>
-        
-        <div class="story-body">
-          <h2>Act A - The Market Structure</h2>
-<p>Export market entry failure in Japan is not usually a product problem. Japanese
-industrial distributors are risk-averse by design, relationship-driven by culture,
-and protocol-sensitive by training. A Canadian company that approaches a Japanese
-distributor with the materials and methods appropriate for a German trade fair — a
-slick product brochure, a direct pricing proposal, a request for a distribution
-agreement in the first meeting — will be politely declined. The distributor is not
-signalling product rejection. They are signalling relationship phase mismatch.
-A relationship that would take eighteen months to develop through the correct protocol
-has been foreclosed in the first meeting by an approach that signals ignorance of
-the protocol.</p>
-<p>This is not taught in export trade courses. It is learned through years of in-market
-relationship experience — watching a Canadian company with a genuinely superior product
-fail in Japan because their entry approach was American rather than Japanese, and then
-watching a subsequent company with a comparable product succeed because they understood
-that the first three meetings were not about the product at all. The Trade Commissioner
-who has facilitated two hundred of these entry attempts over eleven years in Tokyo
-and Seoul knows the protocol at a granular level. The Canadian company that has never
-exported to Japan does not know what they do not know.</p>
-<hr />
-<h2>Act B - The Story</h2>
-<p><strong>Chantal</strong> leads a company that produces specialized municipal water filtration systems
+      <h1 class="detail-title">Retired Trade Specialists for SME Exporters</h1>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.</p>
+      
+      <article class="story-lead">
+        <h2 class="story-title">The Distributor Who Said No to Everyone</h2>
+        <ul class="story-cast"><li>Chantal - CEO, precision water filtration technology company, Quebec City</li><li>Howard - retired Trade Commissioner, 11 years in Japan and South Korea, Victoria BC</li></ul>
+        <div class="story-body"><p><strong>Chantal</strong> leads a company that produces specialized municipal water filtration systems
 with a technology profile well-suited to Japanese water infrastructure requirements —
 ageing municipal systems in mid-size Japanese cities are a documented upgrade market.
 Her company has attended the Japan Water Works Association exhibition twice, received
@@ -599,10 +417,53 @@ then makes one phone call: to a Tokyo-based manufacturer's representative he has
 for fifteen years who specializes in placing Canadian and European environmental
 technology with Japanese municipal procurement channels and who has been looking for
 a Canadian water filtration partner for eighteen months. A formal introduction is made.
-A distributor relationship begins.</p>
-<hr />
-<h2>Act C - Why This Market Stays Broken Without Infrastructure</h2>
-<p>Howard's knowledge of Japanese distributor protocol and his personal contact network
+A distributor relationship begins.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. Japanese distributor relationship norms, JWWA certification
+requirements, and TCS market entry advisory programs are factual.
+<a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
+      </article>
+      <details class="more" id="analysis">
+        <summary>Market analysis</summary>
+        <div class="more__body"><p class="more__full">Retired Export Trade Specialist Matching for Canadian SME Market Entry. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span><span class="blog-tag">senior-talent</span><span class="blog-tag">retired-trade-specialists</span><span class="blog-tag">export</span><span class="blog-tag">SME</span><span class="blog-tag">market-entry</span><span class="blog-tag">EDC</span><span class="blog-tag">TCS</span><span class="blog-tag">trade-commissioner</span><span class="blog-tag">international-trade</span><span class="blog-tag">country-specific</span></div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Thin Market Problem</div>
+        <p>Export market entry is fundamentally an information asymmetry problem. An SME attempting to enter the South Korean market for the first time does not know which regulatory agency certifies its product category, which distributor relationship norms will determine whether their approach will be interpreted as professional or presumptuous, what the realistic timeline is for a first import licence, whether the trade agreement tariff treatment actually applies to their specific HS code, or which in-market industry association event is genuinely attended by decision-makers versus aspirational. This knowledge exists — in people who have spent careers at Export Development Canada, the Trade Commissioner Service, or as corporate international trade directors at Canadian companies with established operations in the target market. Upon retirement, these specialists carry country and sector knowledge that the standard export advisory market does not know how to access. The EDC and TCS provide institutional support, but their resources are stretched across hundreds of markets and thousands of client companies; they cannot provide the intensive country-specific advisory that a company making its first distributor negotiation in Japan requires. Trade consultancies exist, but they typically employ active practitioners whose market knowledge is current in their most recent assignments and shallow for markets they have not covered recently. The retired trade specialist who spent twelve years as a Trade Commissioner in Southeast Asia, or eight years as EDC&#x27;s Korea country manager, or fifteen years as Bombardier&#x27;s head of Japan market development, holds a depth and specificity of market knowledge that cannot be purchased elsewhere at any price — but is not available through any advisory market that SME exporters can navigate. The match fails because retired trade specialists have no mechanism to signal their country-specific expertise to the SME export market, and SME exporters have no mechanism to find specialists whose experience matches their specific target market rather than geographic region.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Market Structure</div>
+        <div class="story-body"><p>Export market entry failure in Japan is not usually a product problem. Japanese
+industrial distributors are risk-averse by design, relationship-driven by culture,
+and protocol-sensitive by training. A Canadian company that approaches a Japanese
+distributor with the materials and methods appropriate for a German trade fair — a
+slick product brochure, a direct pricing proposal, a request for a distribution
+agreement in the first meeting — will be politely declined. The distributor is not
+signalling product rejection. They are signalling relationship phase mismatch.
+A relationship that would take eighteen months to develop through the correct protocol
+has been foreclosed in the first meeting by an approach that signals ignorance of
+the protocol.</p>
+<p>This is not taught in export trade courses. It is learned through years of in-market
+relationship experience — watching a Canadian company with a genuinely superior product
+fail in Japan because their entry approach was American rather than Japanese, and then
+watching a subsequent company with a comparable product succeed because they understood
+that the first three meetings were not about the product at all. The Trade Commissioner
+who has facilitated two hundred of these entry attempts over eleven years in Tokyo
+and Seoul knows the protocol at a granular level. The Canadian company that has never
+exported to Japan does not know what they do not know.</p></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Dominant Forces</div>
+        <ul class="force-list"><li>Export market entry advisory is highly country- and sector-specific: a retired Trade Commissioner with twelve years in Southeast Asia provides high-value advice for a Vietnam market entry and near-zero value for a Brazil market entry — making geographic generalism useless and country-specific matching essential.</li><li>Retired trade specialists have no market-access infrastructure and are not findable through the advisory market SMEs use: they are not listed in trade consulting directories, their TCS and EDC credentials are institution-internal, and their country-specific expertise is not searchable in any public domain.</li><li>The window for productive export advisory engagement is often narrow and high-stakes: an SME at the point of first distributor negotiation or regulatory submission in a new market needs advice in days, not the months required to develop a relationship with a consulting firm whose market expertise may not match the target country.</li></ul>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Challenges That Bind It</div>
+        <p style="margin-bottom:0.5rem;"><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#opacity" title="Information that is hidden, distorted, or costly to obtain.">Opacity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#offering-complexity" title="How many distinct details matter for each offering.">Offering Complexity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#temporal-distance" title="The gap between when one side is ready and the other is available.">Temporal Distance</a></p>
+        <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
+        <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
+        AI Matching, AI Trusted Intermediary, AI Memory. Tagged by an AI model against the fifteen cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>Howard's knowledge of Japanese distributor protocol and his personal contact network
 in the municipal environmental technology sector are not reproducible through any
 standard advisory channel at any price. The TCS can provide institutional introductions
 but cannot provide the granular protocol coaching that changes how an approach is
@@ -612,14 +473,20 @@ not employ retired Trade Commissioners whose in-country contact networks remain 
 and consultant fees making an approach that Howard diagnosed in a forty-five minute
 briefing. The knowledge that would have redirected her approach was forty minutes
 away by phone, held by a retired professional in Victoria who had no mechanism to
-signal its availability to a Quebec City water technology company he had never heard of.</p>
-<p><em>Characters are fictional. Japanese distributor relationship norms, JWWA certification
-requirements, and TCS market entry advisory programs are factual.
-<a href="../../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p>
-        </div>
-        
+signal its availability to a Quebec City water technology company he had never heard of.</p></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">How DeeperPoint Helps</div>
+        <p>CommonContext encodes the retired trade specialist taxonomy at the country, sector, and institutional experience level: TCS posting history by country and sector, EDC country credit and market knowledge, corporate market development experience by geography and industry, and specific regulatory and distribution knowledge by product category and target market. CoSolvent matches SME exporters by target market, product category (mapped to HS code range), regulatory challenge type, and stage of market entry against retired specialists with documented country posting experience, sector expertise, and in-market institutional contact knowledge.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Economic Upside</div>
+        <p>Canada exports approximately $600B annually. The SME exporter segment — companies with fewer than 500 employees engaged in or actively developing export markets — accounts for an estimated $80–120B in export revenue, with the largest concentration of market entry advisory need in the 15,000–25,000 SMEs actively attempting first-time entry into new markets annually. At average advisory engagement values of $3,000–10,000 (country-specific market entry advisory, distributor relationship coaching, regulatory navigation), the addressable annual advisory market is $45–250M. A platform connecting 5,000 export advisory engagements annually generates $15–50M in facilitated revenue.</p>
       </div></div>
-      <div id="tab-sponsor" class="tab-panel">
+      </details>
+      <details class="more" id="funding">
+        <summary>Funding possibilities <span class="more__count">4</span></summary>
+        <div class="more__body">
       <div class="opp-card">
         <div class="opp-card__type">Saas</div>
         <div class="opp-card__title">Country-Specific Export Trade Expert Registry SaaS</div>
@@ -644,21 +511,43 @@ requirements, and TCS market entry advisory programs are factual.
         <p>SME exporters who have successfully entered a market with specialist advisory assistance have an ongoing compliance and documentation monitoring need as regulatory requirements, trade agreement tariff schedules, and country-specific import procedures evolve. The compliance subscription creates recurring revenue from the same SME exporters the market entry advisory matched, while keeping the retired specialist productively engaged on an ongoing basis.</p>
         <div class="opp-card__revenue">&#128181; Annual export compliance subscription per SME exporter ($2,000–6,000/year; covers ongoing export documentation review, trade agreement tariff update monitoring, and country-specific regulatory change alerts for active export markets); per-shipment compliance review fee for high-value or regulated exports.</div>
       </div></div>
+      </details>
+      <nav class="story-bar story-bar--end" data-here="catalog/sem-retired-trade-specialist-export.html" data-names="1"><a data-step="prev" href="../catalog/sem-retired-regulator-compliance-advisory.html" title="Retired Regulators as Compliance Advisers">← Retired Regulators as Compliance Advisers</a><a data-step="next" href="../catalog/svz-disability-employment.html" title="Accessible Employment for People with Disabilities">Accessible Employment for People with Disabilities →</a></nav>
     </div>
   </section>
+
   <script>
-    (function () {
-      var btns = document.querySelectorAll('.tab-btn');
-      var panels = document.querySelectorAll('.tab-panel');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          panels.forEach(function (p) { p.classList.remove('active'); });
-          btn.classList.add('active');
-          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
-        });
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
       });
-    })();
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
   </script>
 
   <footer class="footer">
@@ -666,11 +555,11 @@ requirements, and TCS market entry advisory programs are factual.
       <div class="footer__inner">
         <div class="footer__copyright">
           &copy; 2026 Mustafa Uzumeri / DeeperPoint. All rights reserved.
-          &nbsp;&mdash;&nbsp; <em style="color:#64748b">Lab catalog &mdash; internal use</em>
         </div>
       </div>
     </div>
   </footer>
-  <script src="../../reveal.js"></script>
+  <script src="../reveal.js"></script>
+  <script src="../nav-mobile.js"></script>
 </body>
 </html>

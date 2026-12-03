@@ -74,7 +74,8 @@ Vocabulary set by the owner on 2026-11-21:
 
 - An **idea** is a catalog entry (`catalog/scenarios/*.yaml`). None is built. Every entry page says so, and labels its story as fiction.
 - A **story** is a Market Scenario post on the blog. The blog builder puts a standing fiction notice above every post in that stream.
-- **Blog stories take precedence over catalog stories.** When an entry sets `story.blog_slug`, its page shows the blog post's title and summary with a link, and does not print the YAML story. The blog post links back to the idea.
+- **The story comes first.** A title in the catalog list opens its story directly. The entry page shows the story, with the market analysis and funding possibilities folded below it. In a three-act entry only Act B is the story; Acts A and C are part of the analysis.
+- **Blog stories take precedence over catalog stories.** When an entry sets `story.blog_slug`, the list opens the blog post (at `story.blog_story_heading`, if the post opens with analysis), and the YAML story is not printed. The post links to the entry's analysis and funding, and the entry page links to the post.
 - **Retired pages redirect.** `catalog/redirects.yaml` and `blog/redirects.yaml` map an old page to its target; each builder writes the stubs. A page that is live again is skipped.
 - For the manufacturing stories the Ontario versions are canonical; they are the ones in the Shadow Capacity series and the ebook.
 

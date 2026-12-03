@@ -119,6 +119,17 @@
     .series-nav__arrow { font-size: .8rem; color: #818cf8; text-decoration: none; display: flex; align-items: center; gap: 4px; }
     .series-nav__arrow:hover { color: #a5b4fc; }
   </style>
+  <style>
+    /* ---- Posts that carry a catalog idea's story ---- */
+    .story-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; font-size: .82rem; font-weight: 600; margin-bottom: .6rem; }
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-bar__pager[hidden] { display: none; }
+    p.story-more { font-size: .82rem; line-height: 1.6; color: #94a3b8; margin: 0 0 1.5rem; padding-bottom: .8rem; border-bottom: 1px solid rgba(99,102,241,.2); }
+    p.story-more a { color: #818cf8; }
+    p.story-more strong { color: #fbbf24; font-weight: 600; }
+    .story-start { scroll-margin-top: 100px; }
+  </style>
 </head>
 
 <body>
@@ -156,6 +167,8 @@
 
   <section class="section" id="blog-post" style="padding-top: calc(var(--space-4xl) + 60px);">
     <div class="container container--narrow">
+      <nav class="story-bar" data-here="blog/manufacturing-scenarios-capacity.html#story-start"><a href="../catalog/index.html#mfg-fractional-capacity">← Catalog</a><span class="story-bar__pager" hidden><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav>
+      <p class="story-more" data-pagefind-ignore>Behind this story: <a href="../catalog/mfg-fractional-capacity.html#analysis">Market analysis</a> &middot; <a href="../catalog/mfg-fractional-capacity.html#funding">Funding possibilities (4)</a></p>
       <div class="reveal">
         <a href="index.html" class="blog-back">&larr; All Posts</a>
         <div class="blog-meta">
@@ -198,6 +211,7 @@
 <p>The Hamilton shop would take the work in a heartbeat. But they will never publicly advertise that they have surplus capacity. In manufacturing, admitting you have idle machines is like admitting you&rsquo;re losing customers. The Kitchener integrator will never publicly announce that they can&rsquo;t fill their own order. The opacity runs both directions: the buyer is as secretive as the seller.</p>
 <p>Unlike the previous scenarios in this Part — where opacity was passive — both sides here are <em>actively concealing</em>. The market failure is strategic information withholding, and the intervention must be confidential intermediation.</p>
 <hr />
+<div id="story-start" class="story-start" data-pagefind-ignore hidden><nav class="story-bar" data-here="blog/manufacturing-scenarios-capacity.html#story-start"><a href="../catalog/index.html#mfg-fractional-capacity">← Catalog</a><span class="story-bar__pager" hidden><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav><p class="story-more"><strong>Fiction.</strong> These people and firms are invented, and this marketplace has not been built. Behind this story: <a href="../catalog/mfg-fractional-capacity.html#analysis">Market analysis</a> &middot; <a href="../catalog/mfg-fractional-capacity.html#funding">Funding possibilities (4)</a> &middot; <a href="#blog-post">Start of the post</a></p></div>
 <h3 id="1-priyas-surplus">1. Priya&rsquo;s Surplus</h3>
 <p>Priya Anand is the operations director at Meridian Precision, a thirty-five-person manufacturer of precision-machined components in Hamilton, Ontario. The shop makes aerospace brackets, medical device housings, and hydraulic valve bodies — high-mix, low-volume work that requires tight tolerances and AS9100D-certified quality systems.</p>
 <p>Eighteen months ago, Meridian lost their second-largest customer — a helicopter component program that moved to a lower-cost facility in Mexico. The work represented 30% of their machining capacity. Priya has been backfilling with smaller contracts, but the gap remains. Two of her three five-axis machining centres — Makino a61nx horizontal mills — run one shift instead of two. Her most experienced CNC operator, Tomasz, runs the second Makino until 3:30 PM, then goes home. The machine sits dark for sixteen hours.</p>
@@ -271,6 +285,40 @@
       </article>
     </div>
   </section>
+
+  <script>
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
+      });
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
+  </script>
 
   <!-- Footer -->
   <footer class="footer">

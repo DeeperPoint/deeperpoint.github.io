@@ -26,6 +26,7 @@ tracked in git, so build locally and commit them with the YAML.)
 | Using `vertical:` instead of `sector:` | Entry appears in catalog but in sector "other" | Use `sector:` — see valid values below |
 | Not running `build_catalog.py` locally | Generated pages in git fall out of step with the YAML | Always run step 4 before committing |
 | Not running `update_nav.py` after the build | Every existing catalog page shows as modified, with the builder's older navigation | Run it straight after the build |
+| Act B leans on Act A or the character list to say who someone is or what the problem is | Readers see Act B alone as the story, so it opens cold | Write Act B to be read first and by itself |
 | No `challenges:` line | The idea page has no "Challenges That Bind It" panel and the Home page box cannot match on it | Add two to four slugs from `cards/cards.json`, most binding first |
 
 ---
@@ -103,7 +104,8 @@ sponsor_opportunities:
 story:
   title: "Story Title"
   status: draft                           # none | draft | published
-  blog_slug: ""                           # only set if promoted to blog; the entry page then links to the post and does not print this body
+  blog_slug: ""                           # only set if promoted to blog; the list then opens the post, and this body is not printed
+  # blog_story_heading: act-b-the-story   # with blog_slug, if the post opens with analysis: the id of the heading where its story starts
   characters:
     - "Name - role, location"
     - "Name - role, location"
@@ -135,6 +137,24 @@ story:
     this story describes.*
 ```
 
+### What readers see (since 2026-12-03)
+
+A title in the catalog list opens the story directly. There is no summary page in between.
+
+- **Act B is the story.** It is shown alone, without its heading, under the story title and one
+  line per character (the text before the first `;`). It has to stand on its own.
+- **Acts A and C** appear under "Market analysis", folded below the story, under their own
+  headings with the "Act A —" label removed.
+- **The closing italic note** ("*Characters are fictional...*") must be the last paragraph of
+  Act C and contain the word "fictional". The build moves it under the story.
+- Keep the headings as `## Act A - ...`, `## Act B - ...`, `## Act C - ...`. A story in any
+  other shape is shown whole, so it must be narrative throughout.
+- **Funding possibilities** are the `sponsor_opportunities`, folded below the analysis.
+- **A story on the blog** (`blog_slug`): the list opens the post. If the post opens with
+  analysis, set `blog_story_heading` to the id of the heading where the story starts (look for
+  `<h2 id="...">` or `<h3 id="...">` in `blog/<slug>.html`), and run `build_blog.py`. A wrong id
+  prints a WARNING.
+
 ---
 
 ## Step 3 — Validate the YAML
@@ -155,6 +175,7 @@ indentation or quoting issue before proceeding.
 
 ```powershell
 # From deeperpoint.github.io root:
+python scripts/build_blog.py       # only when an entry sets or changes blog_slug
 python scripts/build_catalog.py
 python update_nav.py
 ```
@@ -179,6 +200,7 @@ Both the YAML source files AND the generated HTML files must be committed togeth
 git add catalog/scenarios/<your-new-entries>.yaml
 git add catalog/<your-new-entries>.html
 git add catalog/index.html
+git add blog/<slug>.html                       # only when an entry sets blog_slug
 git commit -m "Add N new catalog entries: <brief description>"
 git push
 ```
@@ -249,9 +271,8 @@ The top-level `status: published` controls whether the catalog entry appears.
 `story.status: draft` is fine — it just means the story hasn't been promoted
 to the blog yet.
 
-Since 2026-11-21 the site does not display `story.status`. The card label is
-derived from content: "Full story on the blog" when `blog_slug` names a post,
-"Short story included" when there is a `body`, and nothing otherwise.
+Since 2026-11-21 the site does not display `story.status`. What a reader gets is
+decided by content: the blog post when `blog_slug` names one, otherwise the `body`.
 
 ---
 

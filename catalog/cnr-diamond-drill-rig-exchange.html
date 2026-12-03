@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../styles.css">
   <style>
     /* --- Header --- */
     .cat-header {
@@ -153,57 +153,13 @@
     }
     #visible-count { font-weight: 700; color: #a5b4fc; }
 
-    /* --- Scenario card --- */
-    .scenario-card {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
-      text-decoration: none; color: inherit; display: block;
-      transition: transform .2s, box-shadow .2s, border-color .2s; cursor: pointer;
-    }
-    .scenario-card:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .scenario-card--hidden { display: none; }
-    .scenario-card__top {
-      display: flex; align-items: flex-start;
-      justify-content: space-between; gap: .5rem; margin-bottom: .75rem;
-    }
-    .scenario-card__sector {
-      font-size: .65rem; font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: #818cf8;
-    }
+    /* --- Build complexity badge --- */
     .scenario-card__tier {
       font-size: .65rem; font-weight: 700; letter-spacing: .08em;
       text-transform: uppercase; padding: 2px 8px; border-radius: 10px; white-space: nowrap;
     }
-    .scenario-card__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9);
-      line-height: 1.35; margin-bottom: .5rem;
-    }
-    .scenario-card__summary {
-      font-size: .82rem; color: var(--color-text-secondary, #cbd5e1);
-      line-height: 1.55; margin-bottom: 1rem;
-    }
-    .scenario-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .75rem; }
-    .scenario-card__tag {
-      font-size: .65rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
-      padding: 2px 7px; border-radius: 8px; background: rgba(99,102,241,.12);
-      border: 1px solid rgba(99,102,241,.2); color: #a5b4fc;
-    }
-    .scenario-card__footer {
-      display: flex; align-items: center; gap: .75rem;
-      font-size: .75rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .scenario-card__story-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 
     /* --- Detail page --- */
-    .detail-back {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; color: #818cf8; text-decoration: none;
-      margin-bottom: var(--space-xl, 2rem); transition: color .15s;
-    }
-    .detail-back:hover { color: #a5b4fc; }
     .detail-label {
       font-size: .68rem; font-weight: 700; letter-spacing: .14em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .4rem;
@@ -214,23 +170,6 @@
     }
     .detail-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 2rem; }
 
-    /* --- Tabs --- */
-    .tab-nav {
-      display: flex; gap: 0; border-bottom: 1px solid rgba(99,102,241,.25);
-      margin-bottom: 2rem;
-    }
-    .tab-btn {
-      padding: .65rem 1.5rem; font-size: .85rem; font-weight: 600;
-      background: transparent; border: none; border-bottom: 2px solid transparent;
-      color: var(--color-text-muted, #94a3b8); cursor: pointer;
-      transition: color .15s, border-color .15s; white-space: nowrap; margin-bottom: -1px;
-      font-family: inherit;
-    }
-    .tab-btn:hover { color: var(--color-text-secondary, #cbd5e1); }
-    .tab-btn.active { color: #a5b4fc; border-bottom-color: #6366f1; }
-    .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
-
     /* --- Panel sections --- */
     .panel-section {
       background: rgba(15,23,42,.5); border: 1px solid rgba(99,102,241,.15);
@@ -239,9 +178,6 @@
     .panel-section__label {
       font-size: .68rem; font-weight: 700; letter-spacing: .12em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .6rem;
-    }
-    .panel-section__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9); margin-bottom: .75rem;
     }
     .panel-section p {
       font-size: .88rem; color: var(--color-text-secondary, #cbd5e1);
@@ -295,14 +231,6 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
-    .story-blog-link {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.5rem; padding: .5rem 1.25rem;
-      border-radius: 20px; border: 1px solid rgba(99,102,241,.4);
-      color: #818cf8; text-decoration: none; font-size: .82rem;
-      font-weight: 600; transition: background .15s;
-    }
-    .story-blog-link:hover { background: rgba(99,102,241,.15); }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
@@ -322,22 +250,8 @@
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
-    /* --- View buttons (list / cards) --- */
-    .view-btns { display: inline-flex; border-radius: 8px; overflow: hidden; border: 1px solid rgba(99,102,241,.35); }
-    .view-btn {
-      padding: .45rem .85rem; font-size: .78rem; font-weight: 600;
-      background: transparent; border: none; border-right: 1px solid rgba(99,102,241,.25);
-      color: #a5b4fc; cursor: pointer; font-family: inherit; transition: background .15s;
-    }
-    .view-btn:last-child { border-right: none; }
-    .view-btn:hover { background: rgba(99,102,241,.1); }
-    .view-btn.active { background: rgba(99,102,241,.25); color: #e0e7ff; }
-
-    /* --- Title list with a reading panel beside it --- */
-    .cat-layout {
-      display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 2rem;
-      align-items: start; text-align: left; margin-bottom: 4rem;
-    }
+    /* --- Title list: each title opens its story --- */
+    .cat-layout { text-align: left; margin-bottom: 4rem; }
     .idea-groups { columns: 270px; column-gap: 2rem; }
     .idea-group { break-inside: avoid; margin: 0 0 1.1rem; }
     .idea-group--hidden { display: none; }
@@ -362,110 +276,72 @@
     .idea--active, .idea--active:hover { background: rgba(99,102,241,.22); border-left-color: #6366f1; color: #fff; }
     .idea--hidden { display: none; }
     .idea__title { display: block; }
-    .idea__meta, .idea__summary, .idea__tags, .idea__footer { display: none; }
+    .idea__summary { display: none; }
     .idea__hit { display: block; font-size: .72rem; line-height: 1.4; color: #94a3b8; margin-top: .1rem; }
     .idea__hit:empty { display: none; }
     .idea__hit b { color: #818cf8; font-weight: 600; }
     .cat-layout mark { background: rgba(245,158,11,.3); color: #fde68a; border-radius: 2px; padding: 0 1px; }
     .cat-empty { text-align: center; padding: 3rem 1rem; color: #64748b; display: none; }
 
-    .idea-panel {
-      position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto;
-      background: rgba(15,23,42,.85); border: 1px solid rgba(99,102,241,.3);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
+    /* --- Story page: the story first, analysis and funding folded below --- */
+    .story-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+      font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
     }
-    .idea-panel__empty { font-size: .88rem; line-height: 1.6; color: var(--color-text-muted, #94a3b8); margin: 0; }
-    .idea-panel__empty strong { color: var(--color-text-primary, #f1f5f9); }
-    .idea-panel__close {
-      display: none; position: absolute; top: .5rem; right: .75rem; background: none; border: none;
-      color: #94a3b8; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: .25rem .5rem;
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar a:hover { color: #c7d2fe; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-title {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600;
+      color: #a5b4fc; margin: 1.75rem 0 .4rem;
     }
-    .idea-panel__title {
-      font-size: 1.2rem; font-weight: 700; line-height: 1.3; margin: 0 0 .4rem;
-      color: var(--color-text-primary, #f1f5f9);
+    .story-cast { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8); }
+    .story-lead .story-body { font-size: 1.05rem; line-height: 1.75; }
+    .story-note {
+      font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8);
+      border-top: 1px solid rgba(99,102,241,.2); margin-top: 1.75rem; padding-top: .9rem;
     }
-    .idea-panel__full { font-size: .78rem; line-height: 1.45; color: var(--color-text-muted, #94a3b8); margin: 0 0 .75rem; }
-    .idea-panel__summary { font-size: .9rem; line-height: 1.6; color: var(--color-text-secondary, #cbd5e1); margin: 0 0 1rem; }
-    .idea-panel__cta {
-      display: inline-flex; align-items: center; margin-top: 1rem; padding: .55rem 1.2rem;
-      border-radius: 20px; background: #6366f1; color: #fff; font-size: .85rem; font-weight: 600;
-      text-decoration: none; transition: background .15s;
+    .story-note p { margin: 0; }
+    .story-note a { color: #818cf8; }
+    .story-read {
+      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
+      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
     }
-    .idea-panel__cta:hover { background: #4f46e5; }
-    .idea-panel__nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1.1rem;
-      padding-top: .85rem; border-top: 1px solid rgba(99,102,241,.2); }
-    .idea-panel__nav button {
-      background: none; border: none; color: #818cf8; font-size: .78rem; font-weight: 600;
-      cursor: pointer; font-family: inherit; padding: .3rem 0;
+    .story-read:hover { background: #4f46e5; }
+    .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
+    .more:first-of-type { margin-top: 2.5rem; }
+    .more > summary {
+      cursor: pointer; padding: 1rem 1.25rem; font-size: .95rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); list-style: none; display: flex; align-items: center; gap: .6rem;
     }
-    .idea-panel__nav button:hover { color: #c7d2fe; }
-    .idea-backdrop { display: none; }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: "▸"; color: #818cf8; transition: transform .15s; }
+    .more[open] > summary::before { transform: rotate(90deg); }
+    .more__count { margin-left: auto; font-size: .75rem; font-weight: 600; color: #64748b; }
+    .more__body { padding: 0 1rem 1rem; }
+    .more__full { font-size: .85rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin: 0 .25rem .75rem; }
+    .more__body .detail-meta { margin: 0 .25rem 1.25rem; }
+    .more__body .story-body { font-size: .88rem; line-height: 1.65; }
+    .story-bar--end { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(99,102,241,.2); }
+    .story-bar--end a { max-width: 45%; font-weight: 500; }
+    .story-bar--end [data-step="next"] { margin-left: auto; text-align: right; }
 
-    /* --- Card view: the same entries drawn as cards, no panel --- */
-    .cat-layout--cards { grid-template-columns: minmax(0, 1fr); }
-    .cat-layout--cards .idea-panel { display: none; }
-    .cat-layout--cards .idea-groups { columns: auto; }
-    .cat-layout--cards .idea-group__items {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.25rem; margin: .9rem 0 2rem;
-    }
-    .cat-layout--cards .idea {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem; color: inherit;
-      transition: transform .2s, box-shadow .2s, border-color .2s;
-    }
-    .cat-layout--cards .idea:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .cat-layout--cards .idea__meta { display: flex; }
-    .cat-layout--cards .idea__summary { display: block; }
-    .cat-layout--cards .idea__tags { display: flex; }
-    .cat-layout--cards .idea__footer { display: flex; }
-    .cat-layout--cards .idea__title {
-      font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-bottom: .5rem;
-      color: var(--color-text-primary, #f1f5f9);
-    }
-    .cat-layout--cards .idea__hit { font-size: .78rem; margin: 0 0 .6rem; }
-
-    /* --- Phones and narrow windows: sectors fold, the panel becomes a bottom sheet --- */
+    /* --- Phones and narrow windows: sectors fold --- */
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
       .cat-lead__num { font-size: 3.6rem; }
-      .cat-layout { grid-template-columns: minmax(0, 1fr); }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
       .idea-group[open] .idea-group__head { margin-bottom: .4rem; }
       .idea-group__caret { display: inline-block; }
       .idea { padding: .6rem .5rem; font-size: .92rem; }
-      .idea-panel {
-        position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 300;
-        max-height: 72vh; border-radius: 16px 16px 0 0; border-bottom: none;
-        background: #111827; box-shadow: 0 -12px 40px rgba(0,0,0,.6);
-        padding: 1.5rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px));
-        transform: translateY(105%); transition: transform .2s;
-      }
-      .idea-panel--open { transform: none; }
-      .idea-panel__close { display: block; }
-      .idea-panel .scenario-card__top { padding-right: 2.5rem; }
-      .idea-backdrop--open { display: block; position: fixed; inset: 0; z-index: 290; background: rgba(0,0,0,.55); }
-      .cat-layout--cards .idea-group__items { grid-template-columns: minmax(0, 1fr); }
+      .story-lead .story-body { font-size: 1rem; }
+      #scenario-detail .detail-title { font-size: 1.45rem; }
+      #scenario-detail .idea-note { font-size: .78rem; padding: .5rem .75rem; margin-bottom: 0; }
     }
 
-    /* --- Story placeholder --- */
-    .story-placeholder {
-      text-align: center; padding: 3rem 1.5rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .story-placeholder__icon { font-size: 2.5rem; margin-bottom: 1rem; }
-    .story-cta {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.25rem; padding: .5rem 1.25rem; border-radius: 20px;
-      border: 1px solid rgba(99,102,241,.4); color: #818cf8; text-decoration: none;
-      font-size: .85rem; font-weight: 600; transition: background .15s;
-    }
-    .story-cta:hover { background: rgba(99,102,241,.15); }
   </style>
 </head>
 <body>
@@ -476,7 +352,7 @@
   </div>
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo">Deeper<span>Point</span></a>
+      <a href="../index.html" class="nav__logo">Deeper<span>Point</span></a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -499,23 +375,49 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <a href="index.html" class="detail-back">&larr; Catalog</a>
+      <nav class="story-bar" data-here="catalog/cnr-diamond-drill-rig-exchange.html"><a href="../catalog/index.html#cnr-diamond-drill-rig-exchange">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/cnr-assay-lab-surge-capacity.html" title="Assay Lab Surge Capacity">← Previous</a><a data-step="next" href="../catalog/cnr-northern-exploration-camp-logistics.html" title="Exploration Camp Logistics Exchange">Next →</a></span></nav>
       <div class="detail-label">Canadian Natural Resources &middot; Exploration Logistics</div>
-      <h1 class="detail-title">Diamond Drill Rig Availability Exchange</h1>
-      <div class="detail-meta">
-        <span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#22c55e;border:1px solid #22c55e44;">Easy</span>
-        <span class="blog-tag">mining</span><span class="blog-tag">exploration</span><span class="blog-tag">drilling</span><span class="blog-tag">diamond-drilling</span><span class="blog-tag">contractors</span><span class="blog-tag">logistics</span><span class="blog-tag">equipment</span>
-      </div>
-      <p class="idea-note"><strong>An idea, not a built market.</strong> This entry describes a marketplace that could exist; nobody has built it yet. The market figures are estimates and the story is fiction.</p>
-      <nav class="tab-nav" role="tablist">
-        <button class="tab-btn active" role="tab" data-tab="market">&#128200; Market Analysis</button>
-        <button class="tab-btn" role="tab" data-tab="story">&#128214; Story</button>
-        <button class="tab-btn" role="tab" data-tab="sponsor">&#128181; Sponsor or Investor Opportunities</button>
-      </nav>
-      <div id="tab-market" class="tab-panel active">
+      <h1 class="detail-title">Diamond Drill Rig Exchange</h1>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.</p>
+      
+      <article class="story-lead">
+        <h2 class="story-title">The Open Window</h2>
+        <ul class="story-cast"><li>Priya - Exploration Manager, junior gold company, Timmins area</li><li>Gary - Operations Manager, diamond drilling contractor, Cochrane, Ontario</li></ul>
+        <div class="story-body"><p><strong>Priya</strong> has been sitting on an approved Phase 2 program budget and a completed environmental
+baseline for six months, waiting for a rig. Every contractor she called in April was booked
+through September. In October, when freeze-up will close the access road to her camp, she
+has at most eight weeks of viable drilling window remaining.</p>
+<p><strong>Gary's</strong> crew just finished a four-month program for a copper junior near Chapleau.
+The next program on his schedule—a three-week commitment in northeastern Quebec—has just
+been cancelled because the client lost their funding. Gary has one Boart Longyear LF-90 rig,
+two drillers, and a helper crew available starting Monday, 340 kilometres from Priya's camp.</p>
+<p>Gary's company registers the cancellation on the exchange at 8 AM Monday. By 10 AM, Priya
+has a match notification. The platform confirms rig specifications are appropriate for the
+target depth and estimated ground conditions. By Wednesday, the mobilization checklist is
+agreed. Gary's crew is on the access road Thursday afternoon. Priya's Phase 2 program
+starts 72 hours after a rig she didn't know existed became available. The freeze-up
+deadline passes with 1,200 metres of drill core in the shed.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. Drill rig utilization bottlenecks and cancellation waste are
+real and documented. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure
+this story describes.</em></p></div>
+      </article>
+      <details class="more" id="analysis">
+        <summary>Market analysis</summary>
+        <div class="more__body"><p class="more__full">Diamond Drill Rig Availability Exchange. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#22c55e;border:1px solid #22c55e44;">Easy</span><span class="blog-tag">mining</span><span class="blog-tag">exploration</span><span class="blog-tag">drilling</span><span class="blog-tag">diamond-drilling</span><span class="blog-tag">contractors</span><span class="blog-tag">logistics</span><span class="blog-tag">equipment</span></div>
       <div class="panel-section">
         <div class="panel-section__label">The Thin Market Problem</div>
         <p>Diamond drilling is the primary method of geological exploration in hard rock, and drill rig utilization across Canada&#x27;s northern Shield exploration districts (northern Ontario, northern Quebec, the Northwest Territories, Nunavut) has been running at 80–90% since the gold and copper exploration rebounds of 2024–2026. At this utilization level, finding available rig capacity on a timeline that matches an exploration program&#x27;s funding window, freeze-up dates, and NI 43-101 expenditure commitments is a genuine operational crisis. The current mechanism for matching exploration companies with drill contractors is almost entirely informal: phone calls to known drillers, emails to provincial mining associations, and word-of-mouth from other exploration managers. Cancellations—which occur frequently as programs lose funding, weather windows close, or permit conditions change—open rig availability on short notice that the informal system cannot fill efficiently. The result is that rigs sit idle for days or weeks while companies that could use them immediately have no mechanism to discover the availability. Program delays cost junior companies month-end reporting windows, threaten their NI 43-101 expenditure timelines, and can push programs into the following field season—a full year&#x27;s delay over what might have been a three-day logistics gap.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Market Structure</div>
+        <div class="story-body"><p>Diamond drilling is the clock that sets the pace of the entire mineral exploration industry.
+Every geological interpretation, every NI 43-101 resource estimate, every investment decision
+and royalty negotiation downstream of the drill program depends on whether the drill was
+running on schedule.</p>
+<p>At 85% average utilization across northern Ontario's exploration corridor, rig availability
+operates permanently at the edge of crisis. When a program cancels—and they cancel constantly,
+for reasons ranging from funding delays to permit condition changes to bad weather—the
+resulting availability window opens and closes before the informal network can process it.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -529,6 +431,13 @@
         AI Matching, AI Trusted Intermediary, AI Memory. Tagged by an AI model against the fifteen cards; most binding first.</p>
       </div>
       <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>The exploration industry has accepted scheduling by phone tree as a fact of life for so long
+that the waste is invisible. DeeperPoint makes the waste visible and eliminates it: real-time
+contractor availability, matched algorithmically to program requirements with a logistics
+handshake that compresses a two-week coordination process into 72 hours.</p></div>
+      </div>
+      <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
         <p>CoSolvent aggregates real-time rig availability calendars from participating drilling contractors—surface and underground rigs, by size class and rock type suitability. It matches junior company program requirements (rig type, rock type, depth target, location, start date, duration, camp requirements) against contractor availability, generating a structured rig booking proposal that includes crew mobilization timeline and camp logistics. A transparent spot-price layer prevents the informal market&#x27;s price gouging during peak demand.</p>
       </div>
@@ -536,52 +445,10 @@
         <div class="panel-section__label">Economic Upside</div>
         <p>Each week of rig time wasted to matching inefficiency costs $15,000–$60,000 in program cost and far more in delayed geological results. Across the ~450 junior exploration companies active in Canada&#x27;s Shield districts at peak season, even a 5% improvement in rig utilization efficiency represents hundreds of millions in compounded exploration value. Platform revenue via subscription for contractors and per-booking transaction fees.</p>
       </div></div>
-      <div id="tab-story" class="tab-panel">
-      <div class="panel-section">
-        <div class="panel-section__label">Narrative Story</div>
-        <div class="panel-section__title">The Open Window</div>
-        <p class="idea-note"><strong>This story is fiction.</strong> Its people and firms are invented to show how a match could work.</p>
-        <p><strong>Characters:</strong> Priya - Exploration Manager, junior gold company, Timmins area, Gary - Operations Manager, diamond drilling contractor, Cochrane, Ontario</p>
-        
-        <div class="story-body">
-          <h2>Act A - The Market Structure</h2>
-<p>Diamond drilling is the clock that sets the pace of the entire mineral exploration industry.
-Every geological interpretation, every NI 43-101 resource estimate, every investment decision
-and royalty negotiation downstream of the drill program depends on whether the drill was
-running on schedule.</p>
-<p>At 85% average utilization across northern Ontario's exploration corridor, rig availability
-operates permanently at the edge of crisis. When a program cancels—and they cancel constantly,
-for reasons ranging from funding delays to permit condition changes to bad weather—the
-resulting availability window opens and closes before the informal network can process it.</p>
-<hr />
-<h2>Act B - The Story</h2>
-<p><strong>Priya</strong> has been sitting on an approved Phase 2 program budget and a completed environmental
-baseline for six months, waiting for a rig. Every contractor she called in April was booked
-through September. In October, when freeze-up will close the access road to her camp, she
-has at most eight weeks of viable drilling window remaining.</p>
-<p><strong>Gary's</strong> crew just finished a four-month program for a copper junior near Chapleau.
-The next program on his schedule—a three-week commitment in northeastern Quebec—has just
-been cancelled because the client lost their funding. Gary has one Boart Longyear LF-90 rig,
-two drillers, and a helper crew available starting Monday, 340 kilometres from Priya's camp.</p>
-<p>Gary's company registers the cancellation on the exchange at 8 AM Monday. By 10 AM, Priya
-has a match notification. The platform confirms rig specifications are appropriate for the
-target depth and estimated ground conditions. By Wednesday, the mobilization checklist is
-agreed. Gary's crew is on the access road Thursday afternoon. Priya's Phase 2 program
-starts 72 hours after a rig she didn't know existed became available. The freeze-up
-deadline passes with 1,200 metres of drill core in the shed.</p>
-<hr />
-<h2>Act C - Why This Market Stays Broken Without Infrastructure</h2>
-<p>The exploration industry has accepted scheduling by phone tree as a fact of life for so long
-that the waste is invisible. DeeperPoint makes the waste visible and eliminates it: real-time
-contractor availability, matched algorithmically to program requirements with a logistics
-handshake that compresses a two-week coordination process into 72 hours.</p>
-<p><em>Characters are fictional. Drill rig utilization bottlenecks and cancellation waste are
-real and documented. <a href="../../marketforge.html">DeeperPoint</a> is building the infrastructure
-this story describes.</em></p>
-        </div>
-        
-      </div></div>
-      <div id="tab-sponsor" class="tab-panel">
+      </details>
+      <details class="more" id="funding">
+        <summary>Funding possibilities <span class="more__count">3</span></summary>
+        <div class="more__body">
       <div class="opp-card">
         <div class="opp-card__type">Saas</div>
         <div class="opp-card__title">Real-Time Rig Availability Registry</div>
@@ -600,21 +467,43 @@ this story describes.</em></p>
         <p>Aggregated, anonymized rig-day pricing data by region and rig class becomes a premium market intelligence product for junior mining analysts, provincial mining associations, and exploration company boards benchmarking their contractor negotiations.</p>
         <div class="opp-card__revenue">&#128181; Anonymous spot-pricing data subscription for industry associations and investment analysts</div>
       </div></div>
+      </details>
+      <nav class="story-bar story-bar--end" data-here="catalog/cnr-diamond-drill-rig-exchange.html" data-names="1"><a data-step="prev" href="../catalog/cnr-assay-lab-surge-capacity.html" title="Assay Lab Surge Capacity">← Assay Lab Surge Capacity</a><a data-step="next" href="../catalog/cnr-northern-exploration-camp-logistics.html" title="Exploration Camp Logistics Exchange">Exploration Camp Logistics Exchange →</a></nav>
     </div>
   </section>
+
   <script>
-    (function () {
-      var btns = document.querySelectorAll('.tab-btn');
-      var panels = document.querySelectorAll('.tab-panel');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          panels.forEach(function (p) { p.classList.remove('active'); });
-          btn.classList.add('active');
-          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
-        });
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
       });
-    })();
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
   </script>
 
   <footer class="footer">
@@ -622,11 +511,11 @@ this story describes.</em></p>
       <div class="footer__inner">
         <div class="footer__copyright">
           &copy; 2026 Mustafa Uzumeri / DeeperPoint. All rights reserved.
-          &nbsp;&mdash;&nbsp; <em style="color:#64748b">Lab catalog &mdash; internal use</em>
         </div>
       </div>
     </div>
   </footer>
-  <script src="../../reveal.js"></script>
+  <script src="../reveal.js"></script>
+  <script src="../nav-mobile.js"></script>
 </body>
 </html>

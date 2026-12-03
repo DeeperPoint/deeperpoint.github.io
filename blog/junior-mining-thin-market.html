@@ -27,6 +27,17 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <link rel="alternate" type="application/rss+xml" title="DeeperPoint Blog" href="https://deeperpoint.com/blog/feed.xml">
+  <style>
+    /* ---- Posts that carry a catalog idea's story ---- */
+    .story-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; font-size: .82rem; font-weight: 600; margin-bottom: .6rem; }
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-bar__pager[hidden] { display: none; }
+    p.story-more { font-size: .82rem; line-height: 1.6; color: #94a3b8; margin: 0 0 1.5rem; padding-bottom: .8rem; border-bottom: 1px solid rgba(99,102,241,.2); }
+    p.story-more a { color: #818cf8; }
+    p.story-more strong { color: #fbbf24; font-weight: 600; }
+    .story-start { scroll-margin-top: 100px; }
+  </style>
 </head>
 
 <body>
@@ -64,6 +75,8 @@
 
   <section class="section" id="blog-post" style="padding-top: calc(var(--space-4xl) + 60px);">
     <div class="container container--narrow">
+      <nav class="story-bar" data-here="blog/junior-mining-thin-market.html#story-start"><a href="../catalog/index.html#cnr-junior-explorer-investor-matching">← Catalog</a><span class="story-bar__pager" hidden><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav>
+      <p class="story-more" data-pagefind-ignore>Behind this story: <a href="../catalog/cnr-junior-explorer-investor-matching.html#analysis">Market analysis</a> &middot; <a href="../catalog/cnr-junior-explorer-investor-matching.html#funding">Funding possibilities (3)</a></p>
       <div class="reveal">
         <a href="index.html" class="blog-back">&larr; All Posts</a>
         <div class="blog-meta">
@@ -93,6 +106,7 @@
 <p>I&rsquo;ve been thinking about this misalignment for a while. There is a geologist in a bush camp somewhere in the Canadian Shield, or the Zambian Copperbelt, or the Pilbara, who has core in the shed that tells a genuinely compelling story — the kind of story that would attract precisely the right partner if the right partner could see it. And there is an investor, or a major mining company&rsquo;s business development team, or a royalty company&rsquo;s technical evaluator, sitting in an office somewhere with a mandate that matches that geology almost perfectly — the right commodity, the right jurisdiction, the right deposit style, the right stage of exploration. They need each other. But the industry&rsquo;s matching infrastructure — conferences, broker introductions, cold emails, LinkedIn — cannot reliably connect them, because it was built for promotional visibility, not geological fit.</p>
 <p>That&rsquo;s the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. The people you&rsquo;re about to meet are fictional — but the geology, the investment structures, the regulatory framework, and the platform architecture are real. This is a scenario, not a case study: a detailed illustration of what thin market automation could look like if the infrastructure existed.</p>
 <hr />
+<div id="story-start" class="story-start" data-pagefind-ignore hidden><nav class="story-bar" data-here="blog/junior-mining-thin-market.html#story-start"><a href="../catalog/index.html#cnr-junior-explorer-investor-matching">← Catalog</a><span class="story-bar__pager" hidden><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav><p class="story-more"><strong>Fiction.</strong> These people and firms are invented, and this marketplace has not been built. Behind this story: <a href="../catalog/cnr-junior-explorer-investor-matching.html#analysis">Market analysis</a> &middot; <a href="../catalog/cnr-junior-explorer-investor-matching.html#funding">Funding possibilities (3)</a> &middot; <a href="#blog-post">Start of the post</a></p></div>
 <h2 id="1-claires-core">1. Claire&rsquo;s Core</h2>
 <p>Claire Bouchard is a project geologist working for Northreach Minerals, a junior exploration company holding six mineral claims in the Kapuskasing structural zone of northern Ontario. Claire has a master&rsquo;s degree in economic geology from Laurentian University and eight years of field experience — three of them in the Abitibi greenstone belt, where she worked on volcanogenic massive sulphide targets, and the last five in the Kapuskasing area, where the geology is different: deeper crustal exposures, gabbro-anorthosite complexes, and a style of copper-gold mineralization that doesn&rsquo;t fit neatly into the standard deposit models.</p>
 <p>That last point is both the scientific opportunity and the commercial problem.</p>
@@ -206,6 +220,40 @@
       </article>
     </div>
   </section>
+
+  <script>
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
+      });
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
+  </script>
 
   <!-- Footer -->
   <footer class="footer">

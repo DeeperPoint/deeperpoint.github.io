@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../styles.css">
   <style>
     /* --- Header --- */
     .cat-header {
@@ -153,57 +153,13 @@
     }
     #visible-count { font-weight: 700; color: #a5b4fc; }
 
-    /* --- Scenario card --- */
-    .scenario-card {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
-      text-decoration: none; color: inherit; display: block;
-      transition: transform .2s, box-shadow .2s, border-color .2s; cursor: pointer;
-    }
-    .scenario-card:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .scenario-card--hidden { display: none; }
-    .scenario-card__top {
-      display: flex; align-items: flex-start;
-      justify-content: space-between; gap: .5rem; margin-bottom: .75rem;
-    }
-    .scenario-card__sector {
-      font-size: .65rem; font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: #818cf8;
-    }
+    /* --- Build complexity badge --- */
     .scenario-card__tier {
       font-size: .65rem; font-weight: 700; letter-spacing: .08em;
       text-transform: uppercase; padding: 2px 8px; border-radius: 10px; white-space: nowrap;
     }
-    .scenario-card__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9);
-      line-height: 1.35; margin-bottom: .5rem;
-    }
-    .scenario-card__summary {
-      font-size: .82rem; color: var(--color-text-secondary, #cbd5e1);
-      line-height: 1.55; margin-bottom: 1rem;
-    }
-    .scenario-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .75rem; }
-    .scenario-card__tag {
-      font-size: .65rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
-      padding: 2px 7px; border-radius: 8px; background: rgba(99,102,241,.12);
-      border: 1px solid rgba(99,102,241,.2); color: #a5b4fc;
-    }
-    .scenario-card__footer {
-      display: flex; align-items: center; gap: .75rem;
-      font-size: .75rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .scenario-card__story-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 
     /* --- Detail page --- */
-    .detail-back {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; color: #818cf8; text-decoration: none;
-      margin-bottom: var(--space-xl, 2rem); transition: color .15s;
-    }
-    .detail-back:hover { color: #a5b4fc; }
     .detail-label {
       font-size: .68rem; font-weight: 700; letter-spacing: .14em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .4rem;
@@ -214,23 +170,6 @@
     }
     .detail-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 2rem; }
 
-    /* --- Tabs --- */
-    .tab-nav {
-      display: flex; gap: 0; border-bottom: 1px solid rgba(99,102,241,.25);
-      margin-bottom: 2rem;
-    }
-    .tab-btn {
-      padding: .65rem 1.5rem; font-size: .85rem; font-weight: 600;
-      background: transparent; border: none; border-bottom: 2px solid transparent;
-      color: var(--color-text-muted, #94a3b8); cursor: pointer;
-      transition: color .15s, border-color .15s; white-space: nowrap; margin-bottom: -1px;
-      font-family: inherit;
-    }
-    .tab-btn:hover { color: var(--color-text-secondary, #cbd5e1); }
-    .tab-btn.active { color: #a5b4fc; border-bottom-color: #6366f1; }
-    .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
-
     /* --- Panel sections --- */
     .panel-section {
       background: rgba(15,23,42,.5); border: 1px solid rgba(99,102,241,.15);
@@ -239,9 +178,6 @@
     .panel-section__label {
       font-size: .68rem; font-weight: 700; letter-spacing: .12em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .6rem;
-    }
-    .panel-section__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9); margin-bottom: .75rem;
     }
     .panel-section p {
       font-size: .88rem; color: var(--color-text-secondary, #cbd5e1);
@@ -295,14 +231,6 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
-    .story-blog-link {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.5rem; padding: .5rem 1.25rem;
-      border-radius: 20px; border: 1px solid rgba(99,102,241,.4);
-      color: #818cf8; text-decoration: none; font-size: .82rem;
-      font-weight: 600; transition: background .15s;
-    }
-    .story-blog-link:hover { background: rgba(99,102,241,.15); }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
@@ -322,22 +250,8 @@
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
-    /* --- View buttons (list / cards) --- */
-    .view-btns { display: inline-flex; border-radius: 8px; overflow: hidden; border: 1px solid rgba(99,102,241,.35); }
-    .view-btn {
-      padding: .45rem .85rem; font-size: .78rem; font-weight: 600;
-      background: transparent; border: none; border-right: 1px solid rgba(99,102,241,.25);
-      color: #a5b4fc; cursor: pointer; font-family: inherit; transition: background .15s;
-    }
-    .view-btn:last-child { border-right: none; }
-    .view-btn:hover { background: rgba(99,102,241,.1); }
-    .view-btn.active { background: rgba(99,102,241,.25); color: #e0e7ff; }
-
-    /* --- Title list with a reading panel beside it --- */
-    .cat-layout {
-      display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 2rem;
-      align-items: start; text-align: left; margin-bottom: 4rem;
-    }
+    /* --- Title list: each title opens its story --- */
+    .cat-layout { text-align: left; margin-bottom: 4rem; }
     .idea-groups { columns: 270px; column-gap: 2rem; }
     .idea-group { break-inside: avoid; margin: 0 0 1.1rem; }
     .idea-group--hidden { display: none; }
@@ -362,110 +276,72 @@
     .idea--active, .idea--active:hover { background: rgba(99,102,241,.22); border-left-color: #6366f1; color: #fff; }
     .idea--hidden { display: none; }
     .idea__title { display: block; }
-    .idea__meta, .idea__summary, .idea__tags, .idea__footer { display: none; }
+    .idea__summary { display: none; }
     .idea__hit { display: block; font-size: .72rem; line-height: 1.4; color: #94a3b8; margin-top: .1rem; }
     .idea__hit:empty { display: none; }
     .idea__hit b { color: #818cf8; font-weight: 600; }
     .cat-layout mark { background: rgba(245,158,11,.3); color: #fde68a; border-radius: 2px; padding: 0 1px; }
     .cat-empty { text-align: center; padding: 3rem 1rem; color: #64748b; display: none; }
 
-    .idea-panel {
-      position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto;
-      background: rgba(15,23,42,.85); border: 1px solid rgba(99,102,241,.3);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
+    /* --- Story page: the story first, analysis and funding folded below --- */
+    .story-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+      font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
     }
-    .idea-panel__empty { font-size: .88rem; line-height: 1.6; color: var(--color-text-muted, #94a3b8); margin: 0; }
-    .idea-panel__empty strong { color: var(--color-text-primary, #f1f5f9); }
-    .idea-panel__close {
-      display: none; position: absolute; top: .5rem; right: .75rem; background: none; border: none;
-      color: #94a3b8; font-size: 1.8rem; line-height: 1; cursor: pointer; padding: .25rem .5rem;
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar a:hover { color: #c7d2fe; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-title {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600;
+      color: #a5b4fc; margin: 1.75rem 0 .4rem;
     }
-    .idea-panel__title {
-      font-size: 1.2rem; font-weight: 700; line-height: 1.3; margin: 0 0 .4rem;
-      color: var(--color-text-primary, #f1f5f9);
+    .story-cast { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8); }
+    .story-lead .story-body { font-size: 1.05rem; line-height: 1.75; }
+    .story-note {
+      font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8);
+      border-top: 1px solid rgba(99,102,241,.2); margin-top: 1.75rem; padding-top: .9rem;
     }
-    .idea-panel__full { font-size: .78rem; line-height: 1.45; color: var(--color-text-muted, #94a3b8); margin: 0 0 .75rem; }
-    .idea-panel__summary { font-size: .9rem; line-height: 1.6; color: var(--color-text-secondary, #cbd5e1); margin: 0 0 1rem; }
-    .idea-panel__cta {
-      display: inline-flex; align-items: center; margin-top: 1rem; padding: .55rem 1.2rem;
-      border-radius: 20px; background: #6366f1; color: #fff; font-size: .85rem; font-weight: 600;
-      text-decoration: none; transition: background .15s;
+    .story-note p { margin: 0; }
+    .story-note a { color: #818cf8; }
+    .story-read {
+      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
+      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
     }
-    .idea-panel__cta:hover { background: #4f46e5; }
-    .idea-panel__nav { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1.1rem;
-      padding-top: .85rem; border-top: 1px solid rgba(99,102,241,.2); }
-    .idea-panel__nav button {
-      background: none; border: none; color: #818cf8; font-size: .78rem; font-weight: 600;
-      cursor: pointer; font-family: inherit; padding: .3rem 0;
+    .story-read:hover { background: #4f46e5; }
+    .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
+    .more:first-of-type { margin-top: 2.5rem; }
+    .more > summary {
+      cursor: pointer; padding: 1rem 1.25rem; font-size: .95rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); list-style: none; display: flex; align-items: center; gap: .6rem;
     }
-    .idea-panel__nav button:hover { color: #c7d2fe; }
-    .idea-backdrop { display: none; }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: "▸"; color: #818cf8; transition: transform .15s; }
+    .more[open] > summary::before { transform: rotate(90deg); }
+    .more__count { margin-left: auto; font-size: .75rem; font-weight: 600; color: #64748b; }
+    .more__body { padding: 0 1rem 1rem; }
+    .more__full { font-size: .85rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin: 0 .25rem .75rem; }
+    .more__body .detail-meta { margin: 0 .25rem 1.25rem; }
+    .more__body .story-body { font-size: .88rem; line-height: 1.65; }
+    .story-bar--end { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(99,102,241,.2); }
+    .story-bar--end a { max-width: 45%; font-weight: 500; }
+    .story-bar--end [data-step="next"] { margin-left: auto; text-align: right; }
 
-    /* --- Card view: the same entries drawn as cards, no panel --- */
-    .cat-layout--cards { grid-template-columns: minmax(0, 1fr); }
-    .cat-layout--cards .idea-panel { display: none; }
-    .cat-layout--cards .idea-groups { columns: auto; }
-    .cat-layout--cards .idea-group__items {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.25rem; margin: .9rem 0 2rem;
-    }
-    .cat-layout--cards .idea {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem; color: inherit;
-      transition: transform .2s, box-shadow .2s, border-color .2s;
-    }
-    .cat-layout--cards .idea:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .cat-layout--cards .idea__meta { display: flex; }
-    .cat-layout--cards .idea__summary { display: block; }
-    .cat-layout--cards .idea__tags { display: flex; }
-    .cat-layout--cards .idea__footer { display: flex; }
-    .cat-layout--cards .idea__title {
-      font-size: 1.05rem; font-weight: 700; line-height: 1.35; margin-bottom: .5rem;
-      color: var(--color-text-primary, #f1f5f9);
-    }
-    .cat-layout--cards .idea__hit { font-size: .78rem; margin: 0 0 .6rem; }
-
-    /* --- Phones and narrow windows: sectors fold, the panel becomes a bottom sheet --- */
+    /* --- Phones and narrow windows: sectors fold --- */
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
       .cat-lead__num { font-size: 3.6rem; }
-      .cat-layout { grid-template-columns: minmax(0, 1fr); }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
       .idea-group[open] .idea-group__head { margin-bottom: .4rem; }
       .idea-group__caret { display: inline-block; }
       .idea { padding: .6rem .5rem; font-size: .92rem; }
-      .idea-panel {
-        position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 300;
-        max-height: 72vh; border-radius: 16px 16px 0 0; border-bottom: none;
-        background: #111827; box-shadow: 0 -12px 40px rgba(0,0,0,.6);
-        padding: 1.5rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px));
-        transform: translateY(105%); transition: transform .2s;
-      }
-      .idea-panel--open { transform: none; }
-      .idea-panel__close { display: block; }
-      .idea-panel .scenario-card__top { padding-right: 2.5rem; }
-      .idea-backdrop--open { display: block; position: fixed; inset: 0; z-index: 290; background: rgba(0,0,0,.55); }
-      .cat-layout--cards .idea-group__items { grid-template-columns: minmax(0, 1fr); }
+      .story-lead .story-body { font-size: 1rem; }
+      #scenario-detail .detail-title { font-size: 1.45rem; }
+      #scenario-detail .idea-note { font-size: .78rem; padding: .5rem .75rem; margin-bottom: 0; }
     }
 
-    /* --- Story placeholder --- */
-    .story-placeholder {
-      text-align: center; padding: 3rem 1.5rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .story-placeholder__icon { font-size: 2.5rem; margin-bottom: 1rem; }
-    .story-cta {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.25rem; padding: .5rem 1.25rem; border-radius: 20px;
-      border: 1px solid rgba(99,102,241,.4); color: #818cf8; text-decoration: none;
-      font-size: .85rem; font-weight: 600; transition: background .15s;
-    }
-    .story-cta:hover { background: rgba(99,102,241,.15); }
   </style>
 </head>
 <body>
@@ -476,7 +352,7 @@
   </div>
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo">Deeper<span>Point</span></a>
+      <a href="../index.html" class="nav__logo">Deeper<span>Point</span></a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -499,69 +375,15 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <a href="index.html" class="detail-back">&larr; Catalog</a>
+      <nav class="story-bar" data-here="catalog/cen-energy-indigenous-consultation.html"><a href="../catalog/index.html#cen-energy-indigenous-consultation">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/cen-hydro-relicensing-specialists.html" title="Hydro Relicensing Specialists">← Previous</a><a data-step="next" href="../catalog/cen-industrial-demand-response-brokerage.html" title="Industrial Demand Response Brokerage">Next →</a></span></nav>
       <div class="detail-label">Canadian Energy &middot; Regulatory and Indigenous Relations</div>
-      <h1 class="detail-title">Energy Project Indigenous Consultation Practitioner Matching</h1>
-      <div class="detail-meta">
-        <span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span>
-        <span class="blog-tag">energy</span><span class="blog-tag">indigenous</span><span class="blog-tag">first-nations</span><span class="blog-tag">consultation</span><span class="blog-tag">duty-to-consult</span><span class="blog-tag">pipeline</span><span class="blog-tag">transmission</span><span class="blog-tag">cer</span><span class="blog-tag">undrip</span>
-      </div>
-      <p class="idea-note"><strong>An idea, not a built market.</strong> This entry describes a marketplace that could exist; nobody has built it yet. The market figures are estimates and the story is fiction.</p>
-      <nav class="tab-nav" role="tablist">
-        <button class="tab-btn active" role="tab" data-tab="market">&#128200; Market Analysis</button>
-        <button class="tab-btn" role="tab" data-tab="story">&#128214; Story</button>
-        <button class="tab-btn" role="tab" data-tab="sponsor">&#128181; Sponsor or Investor Opportunities</button>
-      </nav>
-      <div id="tab-market" class="tab-panel active">
-      <div class="panel-section">
-        <div class="panel-section__label">The Thin Market Problem</div>
-        <p>The duty to consult and accommodate Indigenous peoples whose rights may be affected by energy project approvals is a constitutionally grounded obligation that has become the primary determinant of energy project approval timelines in Canada. Projects that fail to conduct meaningful consultation do not receive CER construction approvals; projects that conduct consultation through practitioners who lack genuine community relationships face litigation and conditional approval delays that can add 3–8 years to project schedules worth $1–10B. The Indigenous consultation practitioner market is a thin market by every definition. Meaningful consultation—not procedural compliance, but the kind of substantive dialogue that satisfies the constitutional standard and reduces litigation risk—requires practitioners with three attributes simultaneously: relevant cultural knowledge and relationship history with the specific community, familiarity with the CER&#x27;s and provincial EA&#x27;s procedural consultation requirements, and economic development expertise to structure meaningful accommodation packages. The number of practitioners who combine all three attributes for any given community is small. This is distinct from the mining sector: energy regulatory proceedings (CER Act, provincial utility board hearings) have specific consultation record requirements and formal Intervenor processes that do not apply to mine development permitting. An Indigenous relations consultant experienced with mine permitting in the Athabasca oil sands context is not automatically equipped for a CER pipeline hearing involving Gitxsan title territory in BC.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Dominant Forces</div>
-        <ul class="force-list"><li>The constitutional duty to consult creates non-negotiable consultation requirements for energy projects—but the practitioners who can satisfy those requirements at the community-relationship depth that avoids litigation are structurally scarce and almost entirely allocated through existing developer-consultant relationships.</li><li>CER proceeding consultation records are formal regulatory documents—the consultation adequacy of the record is subject to judicial review and must be built by practitioners with specific CER process familiarity, not just community relations expertise.</li><li>Post-UNDRIP alignment, the standard for consultation adequacy in Canadian courts has risen: procedural compliance without substantive accommodation is increasingly a failed consultation that delays or defeats project approval.</li></ul>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Challenges That Bind It</div>
-        <p style="margin-bottom:0.5rem;"><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#offering-complexity" title="How many distinct details matter for each offering.">Offering Complexity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#opacity" title="Information that is hidden, distorted, or costly to obtain.">Opacity</a></p>
-        <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
-        <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
-        AI Matching, AI Trusted Intermediary. Tagged by an AI model against the fifteen cards; most binding first.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">How DeeperPoint Helps</div>
-        <p>CommonContext encodes the consultation adequacy framework: constitutional standards from Haida Nation, Tsilhqot&#x27;in, and subsequent jurisprudence; the CER&#x27;s consultation and accommodation requirements by project type; and the elements of an accommodation package that courts have recognized as meeting the substantive standard. CoSolvent matches project geographic routes and territorial overlaps against practitioner profiles built from specific First Nation and Métis community engagement history, CER proceeding participation records, and accommodation package structuring experience.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Economic Upside</div>
-        <p>A single pipeline or transmission project delayed three years by inadequate Indigenous consultation represents $200M–3B in deferred capital expenditure and lost project value. The Canadian energy infrastructure pipeline includes $100B+ in projects where consultation quality will determine approval timelines. Matching the right practitioner to the right community is worth tens of millions in avoided delay risk per project.</p>
-      </div></div>
-      <div id="tab-story" class="tab-panel">
-      <div class="panel-section">
-        <div class="panel-section__label">Narrative Story</div>
-        <div class="panel-section__title">The Territory Overlap</div>
-        <p class="idea-note"><strong>This story is fiction.</strong> Its people and firms are invented to show how a match could work.</p>
-        <p><strong>Characters:</strong> Ian - VP Indigenous Relations, major transmission line developer, Calgary, Danielle - Independent Indigenous Consultation Lead, Métis and First Nations relations specialist</p>
-        
-        <div class="story-body">
-          <h2>Act A - The Market Structure</h2>
-<p>The constitutional duty to consult is not a checkbox. Courts have been explicit:
-procedural consultation—sending letters, holding open houses, recording objections—
-without substantive accommodation is an inadequate discharge of the duty. And inadequate
-consultation leads to judicial review, which leads to project approval conditions being
-overturned, which leads to years of delay at a cost that makes the consultation investment
-look microscopic in retrospect.</p>
-<p>The energy developer who invests in the right consultation practitioner—the one with
-the community relationships, the CER proceeding experience, and the accommodation
-structuring capability—is not spending money on consultation. They are buying schedule
-certainty. The developer who retains whichever firm responded to the RFP most confidently
-is gambling with a billion-dollar asset.</p>
-<p>The problem is that the practitioners who deliver genuine consultation adequacy are not
-discoverable through RFPs. Their value is the specific community relationships they bring—
-relationships built over years of previous engagements that are not visible in a proposal document.</p>
-<hr />
-<h2>Act B - The Story</h2>
-<p><strong>Ian</strong> is managing the Indigenous relations program for a 480-kilometre transmission line
+      <h1 class="detail-title">Indigenous Consultation for Energy Projects</h1>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.</p>
+      
+      <article class="story-lead">
+        <h2 class="story-title">The Territory Overlap</h2>
+        <ul class="story-cast"><li>Ian - VP Indigenous Relations, major transmission line developer, Calgary</li><li>Danielle - Independent Indigenous Consultation Lead, Métis and First Nations relations specialist</li></ul>
+        <div class="story-body"><p><strong>Ian</strong> is managing the Indigenous relations program for a 480-kilometre transmission line
 project extending from southern Alberta into Saskatchewan. The route crosses the traditional
 territories of four First Nations and traverses Métis Region 3 territory. CER pre-filing
 consultation is required to be substantially complete before the application is filed. He
@@ -582,21 +404,66 @@ consultation, accommodation package structuring required. Danielle's profile sur
 with documented engagement history across all five community groups and two CER
 proceedings on her record. Ian contacts her within a week of the query. The
 consultation program commences with practitioners who have the relationships required
-to make it substantive rather than procedural.</p>
-<hr />
-<h2>Act C - Why This Market Stays Broken Without Infrastructure</h2>
-<p>Energy project consultation cannot be done adequately by practitioners who lack the
+to make it substantive rather than procedural.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. The consultation adequacy standard in Canadian energy project
+approvals is real and has been established in multiple Supreme Court decisions.
+<a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
+      </article>
+      <details class="more" id="analysis">
+        <summary>Market analysis</summary>
+        <div class="more__body"><p class="more__full">Energy Project Indigenous Consultation Practitioner Matching. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span><span class="blog-tag">energy</span><span class="blog-tag">indigenous</span><span class="blog-tag">first-nations</span><span class="blog-tag">consultation</span><span class="blog-tag">duty-to-consult</span><span class="blog-tag">pipeline</span><span class="blog-tag">transmission</span><span class="blog-tag">cer</span><span class="blog-tag">undrip</span></div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Thin Market Problem</div>
+        <p>The duty to consult and accommodate Indigenous peoples whose rights may be affected by energy project approvals is a constitutionally grounded obligation that has become the primary determinant of energy project approval timelines in Canada. Projects that fail to conduct meaningful consultation do not receive CER construction approvals; projects that conduct consultation through practitioners who lack genuine community relationships face litigation and conditional approval delays that can add 3–8 years to project schedules worth $1–10B. The Indigenous consultation practitioner market is a thin market by every definition. Meaningful consultation—not procedural compliance, but the kind of substantive dialogue that satisfies the constitutional standard and reduces litigation risk—requires practitioners with three attributes simultaneously: relevant cultural knowledge and relationship history with the specific community, familiarity with the CER&#x27;s and provincial EA&#x27;s procedural consultation requirements, and economic development expertise to structure meaningful accommodation packages. The number of practitioners who combine all three attributes for any given community is small. This is distinct from the mining sector: energy regulatory proceedings (CER Act, provincial utility board hearings) have specific consultation record requirements and formal Intervenor processes that do not apply to mine development permitting. An Indigenous relations consultant experienced with mine permitting in the Athabasca oil sands context is not automatically equipped for a CER pipeline hearing involving Gitxsan title territory in BC.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Market Structure</div>
+        <div class="story-body"><p>The constitutional duty to consult is not a checkbox. Courts have been explicit:
+procedural consultation—sending letters, holding open houses, recording objections—
+without substantive accommodation is an inadequate discharge of the duty. And inadequate
+consultation leads to judicial review, which leads to project approval conditions being
+overturned, which leads to years of delay at a cost that makes the consultation investment
+look microscopic in retrospect.</p>
+<p>The energy developer who invests in the right consultation practitioner—the one with
+the community relationships, the CER proceeding experience, and the accommodation
+structuring capability—is not spending money on consultation. They are buying schedule
+certainty. The developer who retains whichever firm responded to the RFP most confidently
+is gambling with a billion-dollar asset.</p>
+<p>The problem is that the practitioners who deliver genuine consultation adequacy are not
+discoverable through RFPs. Their value is the specific community relationships they bring—
+relationships built over years of previous engagements that are not visible in a proposal document.</p></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Dominant Forces</div>
+        <ul class="force-list"><li>The constitutional duty to consult creates non-negotiable consultation requirements for energy projects—but the practitioners who can satisfy those requirements at the community-relationship depth that avoids litigation are structurally scarce and almost entirely allocated through existing developer-consultant relationships.</li><li>CER proceeding consultation records are formal regulatory documents—the consultation adequacy of the record is subject to judicial review and must be built by practitioners with specific CER process familiarity, not just community relations expertise.</li><li>Post-UNDRIP alignment, the standard for consultation adequacy in Canadian courts has risen: procedural compliance without substantive accommodation is increasingly a failed consultation that delays or defeats project approval.</li></ul>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Challenges That Bind It</div>
+        <p style="margin-bottom:0.5rem;"><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#offering-complexity" title="How many distinct details matter for each offering.">Offering Complexity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#opacity" title="Information that is hidden, distorted, or costly to obtain.">Opacity</a></p>
+        <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
+        <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
+        AI Matching, AI Trusted Intermediary. Tagged by an AI model against the fifteen cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>Energy project consultation cannot be done adequately by practitioners who lack the
 community relationships—and those relationships are invisible to any procurement process
 that doesn't specifically structure for them. DeeperPoint builds the practitioner registry
 that makes community-relationship history into a discoverable, matchable qualification
-rather than a hidden advantage of the development team's existing network.</p>
-<p><em>Characters are fictional. The consultation adequacy standard in Canadian energy project
-approvals is real and has been established in multiple Supreme Court decisions.
-<a href="../../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p>
-        </div>
-        
+rather than a hidden advantage of the development team's existing network.</p></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">How DeeperPoint Helps</div>
+        <p>CommonContext encodes the consultation adequacy framework: constitutional standards from Haida Nation, Tsilhqot&#x27;in, and subsequent jurisprudence; the CER&#x27;s consultation and accommodation requirements by project type; and the elements of an accommodation package that courts have recognized as meeting the substantive standard. CoSolvent matches project geographic routes and territorial overlaps against practitioner profiles built from specific First Nation and Métis community engagement history, CER proceeding participation records, and accommodation package structuring experience.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Economic Upside</div>
+        <p>A single pipeline or transmission project delayed three years by inadequate Indigenous consultation represents $200M–3B in deferred capital expenditure and lost project value. The Canadian energy infrastructure pipeline includes $100B+ in projects where consultation quality will determine approval timelines. Matching the right practitioner to the right community is worth tens of millions in avoided delay risk per project.</p>
       </div></div>
-      <div id="tab-sponsor" class="tab-panel">
+      </details>
+      <details class="more" id="funding">
+        <summary>Funding possibilities <span class="more__count">3</span></summary>
+        <div class="more__body">
       <div class="opp-card">
         <div class="opp-card__type">Saas</div>
         <div class="opp-card__title">Indigenous Consultation Specialist Registry SaaS</div>
@@ -615,21 +482,43 @@ approvals is real and has been established in multiple Supreme Court decisions.
         <p>Infrastructure investors and project finance lenders underwriting energy project debt need independent assessment of consultation adequacy risk—the probability that a project&#x27;s consultation record will withstand judicial review. The platform&#x27;s aggregated consultation record quality data and litigation outcome history constitutes this risk intelligence.</p>
         <div class="opp-card__revenue">&#128181; Annual risk intelligence subscription for project finance lenders and energy infrastructure investors</div>
       </div></div>
+      </details>
+      <nav class="story-bar story-bar--end" data-here="catalog/cen-energy-indigenous-consultation.html" data-names="1"><a data-step="prev" href="../catalog/cen-hydro-relicensing-specialists.html" title="Hydro Relicensing Specialists">← Hydro Relicensing Specialists</a><a data-step="next" href="../catalog/cen-industrial-demand-response-brokerage.html" title="Industrial Demand Response Brokerage">Industrial Demand Response Brokerage →</a></nav>
     </div>
   </section>
+
   <script>
-    (function () {
-      var btns = document.querySelectorAll('.tab-btn');
-      var panels = document.querySelectorAll('.tab-panel');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          panels.forEach(function (p) { p.classList.remove('active'); });
-          btn.classList.add('active');
-          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
-        });
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
       });
-    })();
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
   </script>
 
   <footer class="footer">
@@ -637,11 +526,11 @@ approvals is real and has been established in multiple Supreme Court decisions.
       <div class="footer__inner">
         <div class="footer__copyright">
           &copy; 2026 Mustafa Uzumeri / DeeperPoint. All rights reserved.
-          &nbsp;&mdash;&nbsp; <em style="color:#64748b">Lab catalog &mdash; internal use</em>
         </div>
       </div>
     </div>
   </footer>
-  <script src="../../reveal.js"></script>
+  <script src="../reveal.js"></script>
+  <script src="../nav-mobile.js"></script>
 </body>
 </html>

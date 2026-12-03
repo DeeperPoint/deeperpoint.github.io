@@ -28,6 +28,9 @@ from xml.etree.ElementTree import Element, SubElement, tostring
 import markdown
 import yaml
 
+# The catalog's story bar, shared so a story reads the same way on either side.
+from build_catalog import PAGER_JS, storyBar, storyPath
+
 # ---------------------------------------------------------------------------
 # Configuration
 # ---------------------------------------------------------------------------
@@ -686,7 +689,7 @@ FICTION_NOTE_STYLE = (
 
 
 def loadCatalogIdeas():
-    """Map blog slug -> (catalog id, title) for catalog ideas whose story lives on the blog.
+    """Map blog slug -> catalog entry, for catalog ideas whose story lives on the blog.
 
     A catalog entry names its blog story in story.blog_slug. Reading that here lets
     the story link back to the idea it dramatises.
@@ -704,8 +707,58 @@ def loadCatalogIdeas():
             continue
         blog_slug = (data.get("story") or {}).get("blog_slug") or ""
         if blog_slug:
-            ideas[blog_slug] = (data.get("id", f.stem), data.get("card_title") or data.get("title", ""))
+            data.setdefault("id", f.stem)
+            ideas[blog_slug] = data
     return ideas
+
+
+CATALOG_STORY_STYLES = """  <style>
+    /* ---- Posts that carry a catalog idea's story ---- */
+    .story-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; font-size: .82rem; font-weight: 600; margin-bottom: .6rem; }
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-bar__pager[hidden] { display: none; }
+    p.story-more { font-size: .82rem; line-height: 1.6; color: #94a3b8; margin: 0 0 1.5rem; padding-bottom: .8rem; border-bottom: 1px solid rgba(99,102,241,.2); }
+    p.story-more a { color: #818cf8; }
+    p.story-more strong { color: #fbbf24; font-weight: 600; }
+    .story-start { scroll-margin-top: 100px; }
+  </style>
+"""
+
+
+def addCatalogStory(meta, body_html, idea):
+    """For a post that carries a catalog idea's story, return (line above the post, body).
+
+    When the idea names the heading where the story starts, the body also gets a
+    mark there. It stays hidden unless the reader arrives at #story-start, which
+    is how the catalog list links to such a post; it repeats the fiction notice and
+    the links that the jump would otherwise skip past.
+    """
+    sid = idea["id"]
+    here = storyPath(idea)
+    links = (
+        f'<a href="../catalog/{sid}.html#analysis">Market analysis</a> &middot; '
+        f'<a href="../catalog/{sid}.html#funding">Funding possibilities '
+        f'({len(idea.get("sponsor_opportunities", []))})</a>'
+    )
+    bar = storyBar(sid, here, None, None).replace(
+        'class="story-bar__pager"', 'class="story-bar__pager" hidden')   # shown only on a trail from the list
+    top = f'\n      {bar}\n      <p class="story-more" data-pagefind-ignore>Behind this story: {links}</p>'
+
+    heading = (idea.get("story") or {}).get("blog_story_heading")
+    if heading:
+        found = re.search(rf'<h[1-6][^>]*\bid="{re.escape(heading)}"', body_html)
+        if found:
+            mark = (
+                f'<div id="story-start" class="story-start" data-pagefind-ignore hidden>{bar}'
+                f'<p class="story-more"><strong>Fiction.</strong> These people and firms are invented, '
+                f'and this marketplace has not been built. Behind this story: {links} &middot; '
+                f'<a href="#blog-post">Start of the post</a></p></div>\n'
+            )
+            body_html = body_html[:found.start()] + mark + body_html[found.start():]
+        else:
+            print(f"  WARNING catalog idea {sid}: blog_story_heading '{heading}' is not a heading in {meta['slug']}")
+    return top, body_html
 
 
 def buildFictionNoteHtml(meta, catalog_ideas):
@@ -715,10 +768,10 @@ def buildFictionNoteHtml(meta, catalog_ideas):
     idea_html = ""
     idea = (catalog_ideas or {}).get(meta["slug"])
     if idea:
-        idea_id, idea_title = idea
+        idea_title = idea.get("card_title") or idea.get("title", "")
         idea_html = (
             f' The idea behind it is in the catalog: '
-            f'<a href="../catalog/{idea_id}.html">{html.escape(idea_title)}</a>.'
+            f'<a href="../catalog/{idea["id"]}.html">{html.escape(idea_title)}</a>.'
         )
     return f"""
       <aside class="fiction-note" style="{FICTION_NOTE_STYLE}">
@@ -809,6 +862,14 @@ def buildPostPage(meta, body_html, series_posts=None, catalog_ideas=None):
 
     extra_styles = SERIES_STYLES if series_posts else ""
 
+    # A post that carries a catalog idea's story gets the catalog's story bar
+    catalog_top, catalog_script = "", ""
+    idea = (catalog_ideas or {}).get(meta["slug"])
+    if idea:
+        catalog_top, body_html = addCatalogStory(meta, body_html, idea)
+        catalog_script = PAGER_JS
+        extra_styles += CATALOG_STORY_STYLES
+
     head = PAGE_HEAD.format(
         title=meta["title"],
         description=meta["summary"],
@@ -824,7 +885,7 @@ def buildPostPage(meta, body_html, series_posts=None, catalog_ideas=None):
 
     content = f"""
   <section class="section" id="blog-post" style="padding-top: calc(var(--space-4xl) + 60px);">
-    <div class="container container--narrow">
+    <div class="container container--narrow">{catalog_top}
       <div class="reveal">
         <a href="index.html" class="blog-back">&larr; All Posts</a>
         <div class="blog-meta">
@@ -847,7 +908,7 @@ def buildPostPage(meta, body_html, series_posts=None, catalog_ideas=None):
 
     footer = PAGE_FOOTER.format(root="../")
 
-    return head + content + footer
+    return head + content + catalog_script + footer
 
 
 def buildPostCardHtml(meta, stream="other", is_featured=False, pinned=False, pin_label=None):
@@ -1247,9 +1308,9 @@ def main():
     # Catalog ideas whose story is one of these posts (for the link back to the idea)
     catalog_ideas = loadCatalogIdeas()
     known_slugs = {p["slug"] for p in posts}
-    for blog_slug, (idea_id, _) in sorted(catalog_ideas.items()):
+    for blog_slug, idea in sorted(catalog_ideas.items()):
         if blog_slug not in known_slugs:
-            print(f"  WARNING catalog idea {idea_id} names blog story '{blog_slug}', which has no post")
+            print(f"  WARNING catalog idea {idea['id']} names blog story '{blog_slug}', which has no post")
 
     # Generate individual post pages
     BLOG_OUT.mkdir(parents=True, exist_ok=True)
