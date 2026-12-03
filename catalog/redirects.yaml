@@ -6,9 +6,10 @@
 # canadian-startup-ecosystem (cstartup-), real-estate-assembly (rea-),
 # sme-service-consortium (sme-), diaspora-connections (dia-), ring-of-fire-hub (rof-).
 #
-# Not listed, so still served as they were: six rof- pages that the blog post
-# The Hub Before the Road links to. To bring an entry back, restore its YAML to
-# catalog/scenarios/; the builder then skips its redirect.
+# Not redirected: six rof- pages that the blog post The Hub Before the Road links
+# to. Their sources are in catalog/unlisted/ (since 2026-12-03): the builder writes
+# their pages and leaves them out of the list and the count. To bring an entry back,
+# restore its YAML to catalog/scenarios/; the builder then skips its redirect.
 
 cgov-critical-infrastructure-cyber: index.html
 cgov-environmental-assessment: index.html

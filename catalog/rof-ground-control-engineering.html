@@ -9,11 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../styles.css">
   <style>
     /* --- Header --- */
     .cat-header {
-      padding-top: calc(var(--space-4xl, 4rem) + 60px);
+      padding-top: calc(var(--space-2xl, 2rem) + 60px);
       padding-bottom: var(--space-2xl, 2rem);
       text-align: center;
     }
@@ -27,7 +27,7 @@
     }
     .cat-desc {
       font-size: .95rem; color: var(--color-text-secondary, #cbd5e1);
-      max-width: 820px; margin: 0 auto 2rem; padding: 0 1.5rem; line-height: 1.65;
+      max-width: 820px; margin: 0 auto 1.25rem; padding: 0 1.5rem; line-height: 1.65;
     }
 
     /* --- Search bar --- */
@@ -153,68 +153,13 @@
     }
     #visible-count { font-weight: 700; color: #a5b4fc; }
 
-    /* --- Grid --- */
-    .cat-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.25rem; margin-bottom: 4rem;
-    }
-    .cat-grid--empty {
-      grid-column: 1 / -1; text-align: center;
-      padding: 3rem 1rem; color: #64748b;
-    }
-
-    /* --- Scenario card --- */
-    .scenario-card {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
-      text-decoration: none; color: inherit; display: block;
-      transition: transform .2s, box-shadow .2s, border-color .2s; cursor: pointer;
-    }
-    .scenario-card:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .scenario-card--hidden { display: none; }
-    .scenario-card__top {
-      display: flex; align-items: flex-start;
-      justify-content: space-between; gap: .5rem; margin-bottom: .75rem;
-    }
-    .scenario-card__sector {
-      font-size: .65rem; font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: #818cf8;
-    }
+    /* --- Build complexity badge --- */
     .scenario-card__tier {
       font-size: .65rem; font-weight: 700; letter-spacing: .08em;
       text-transform: uppercase; padding: 2px 8px; border-radius: 10px; white-space: nowrap;
     }
-    .scenario-card__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9);
-      line-height: 1.35; margin-bottom: .5rem;
-    }
-    .scenario-card__summary {
-      font-size: .82rem; color: var(--color-text-secondary, #cbd5e1);
-      line-height: 1.55; margin-bottom: 1rem;
-    }
-    .scenario-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .75rem; }
-    .scenario-card__tag {
-      font-size: .65rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
-      padding: 2px 7px; border-radius: 8px; background: rgba(99,102,241,.12);
-      border: 1px solid rgba(99,102,241,.2); color: #a5b4fc;
-    }
-    .scenario-card__footer {
-      display: flex; align-items: center; gap: .75rem;
-      font-size: .75rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .scenario-card__story-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 
     /* --- Detail page --- */
-    .detail-back {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; color: #818cf8; text-decoration: none;
-      margin-bottom: var(--space-xl, 2rem); transition: color .15s;
-    }
-    .detail-back:hover { color: #a5b4fc; }
     .detail-label {
       font-size: .68rem; font-weight: 700; letter-spacing: .14em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .4rem;
@@ -225,23 +170,6 @@
     }
     .detail-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 2rem; }
 
-    /* --- Tabs --- */
-    .tab-nav {
-      display: flex; gap: 0; border-bottom: 1px solid rgba(99,102,241,.25);
-      margin-bottom: 2rem;
-    }
-    .tab-btn {
-      padding: .65rem 1.5rem; font-size: .85rem; font-weight: 600;
-      background: transparent; border: none; border-bottom: 2px solid transparent;
-      color: var(--color-text-muted, #94a3b8); cursor: pointer;
-      transition: color .15s, border-color .15s; white-space: nowrap; margin-bottom: -1px;
-      font-family: inherit;
-    }
-    .tab-btn:hover { color: var(--color-text-secondary, #cbd5e1); }
-    .tab-btn.active { color: #a5b4fc; border-bottom-color: #6366f1; }
-    .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
-
     /* --- Panel sections --- */
     .panel-section {
       background: rgba(15,23,42,.5); border: 1px solid rgba(99,102,241,.15);
@@ -250,9 +178,6 @@
     .panel-section__label {
       font-size: .68rem; font-weight: 700; letter-spacing: .12em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .6rem;
-    }
-    .panel-section__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9); margin-bottom: .75rem;
     }
     .panel-section p {
       font-size: .88rem; color: var(--color-text-secondary, #cbd5e1);
@@ -306,75 +231,117 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
-    .story-blog-link {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.5rem; padding: .5rem 1.25rem;
-      border-radius: 20px; border: 1px solid rgba(99,102,241,.4);
-      color: #818cf8; text-decoration: none; font-size: .82rem;
-      font-weight: 600; transition: background .15s;
+    .idea-note {
+      border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
+      padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
+      font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
-    .story-blog-link:hover { background: rgba(99,102,241,.15); }
+    .idea-note strong { color: #fbbf24; font-weight: 600; }
 
-    /* --- Curated collections panel --- */
-    .collections-panel {
-      margin: 0 auto 1rem;
-      max-width: 820px;
-      padding: 0 1.5rem;
+    /* --- Lead number --- */
+    .cat-lead {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
+      color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .collections-panel__label {
-      font-size: .65rem; font-weight: 700; letter-spacing: .12em;
-      text-transform: uppercase; color: #64748b;
-      margin-bottom: .45rem; text-align: center;
+    .cat-lead__num {
+      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
+      letter-spacing: -.02em; margin-bottom: .35rem;
     }
-    .collections-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: .4rem;
+    .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
+    .cat-wide { max-width: 1560px; }
+
+    /* --- Title list: each title opens its story --- */
+    .cat-layout { text-align: left; margin-bottom: 4rem; }
+    .idea-groups { columns: 270px; column-gap: 2rem; }
+    .idea-group { break-inside: avoid; margin: 0 0 1.1rem; }
+    .idea-group--hidden { display: none; }
+    .idea-group__head {
+      list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: .5rem;
+      font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      color: #818cf8; padding: .3rem 0; margin-bottom: .3rem;
+      border-bottom: 1px solid rgba(99,102,241,.25);
     }
-    .col-card {
-      display: flex; align-items: center; gap: .5rem;
-      padding: .45rem .7rem;
-      background: rgba(15,23,42,.55);
-      border: 1px solid rgba(99,102,241,.22);
-      border-radius: 8px;
-      cursor: pointer;
-      transition: background .15s, border-color .15s;
-      text-align: left;
+    .idea-group__head::-webkit-details-marker { display: none; }
+    .idea-group__name { flex: 1; }
+    .idea-group__count { color: #64748b; letter-spacing: .04em; white-space: nowrap; }
+    .idea-group__caret { display: none; color: #64748b; transition: transform .15s; }
+    .idea-group[open] .idea-group__caret { transform: rotate(90deg); }
+    .idea {
+      display: block; text-decoration: none; color: var(--color-text-secondary, #cbd5e1);
+      font-size: .84rem; line-height: 1.35; padding: .22rem .5rem;
+      border-radius: 6px; border-left: 2px solid transparent;
     }
-    .col-card:hover {
-      background: rgba(99,102,241,.14);
-      border-color: rgba(99,102,241,.5);
+    .idea:hover { background: rgba(99,102,241,.12); color: #f1f5f9; }
+    .idea:focus-visible { outline: 2px solid #6366f1; outline-offset: 1px; }
+    .idea--active, .idea--active:hover { background: rgba(99,102,241,.22); border-left-color: #6366f1; color: #fff; }
+    .idea--hidden { display: none; }
+    .idea__title { display: block; }
+    .idea__summary { display: none; }
+    .idea__hit { display: block; font-size: .72rem; line-height: 1.4; color: #94a3b8; margin-top: .1rem; }
+    .idea__hit:empty { display: none; }
+    .idea__hit b { color: #818cf8; font-weight: 600; }
+    .cat-layout mark { background: rgba(245,158,11,.3); color: #fde68a; border-radius: 2px; padding: 0 1px; }
+    .cat-empty { text-align: center; padding: 3rem 1rem; color: #64748b; display: none; }
+
+    /* --- Story page: the story first, analysis and funding folded below --- */
+    .story-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+      font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
     }
-    .col-card.active {
-      background: rgba(99,102,241,.2);
-      border-color: #6366f1;
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar a:hover { color: #c7d2fe; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-title {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600;
+      color: #a5b4fc; margin: 1.75rem 0 .4rem;
     }
-    .col-card__icon { font-size: .9rem; flex-shrink: 0; }
-    .col-card__body { min-width: 0; }
-    .col-card__name {
-      font-size: .75rem; font-weight: 700;
-      color: #c7d2fe; line-height: 1.2;
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    .story-cast { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8); }
+    .story-lead .story-body { font-size: 1.05rem; line-height: 1.75; }
+    .story-note {
+      font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8);
+      border-top: 1px solid rgba(99,102,241,.2); margin-top: 1.75rem; padding-top: .9rem;
     }
-    .col-card__count {
-      font-size: .63rem; color: #64748b; line-height: 1;
+    .story-note p { margin: 0; }
+    .story-note a { color: #818cf8; }
+    .story-read {
+      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
+      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
     }
-    @media (max-width: 540px) {
-      .collections-grid { grid-template-columns: repeat(2, 1fr); }
+    .story-read:hover { background: #4f46e5; }
+    .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
+    .more:first-of-type { margin-top: 2.5rem; }
+    .more > summary {
+      cursor: pointer; padding: 1rem 1.25rem; font-size: .95rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); list-style: none; display: flex; align-items: center; gap: .6rem;
+    }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: "▸"; color: #818cf8; transition: transform .15s; }
+    .more[open] > summary::before { transform: rotate(90deg); }
+    .more__count { margin-left: auto; font-size: .75rem; font-weight: 600; color: #64748b; }
+    .more__body { padding: 0 1rem 1rem; }
+    .more__full { font-size: .85rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin: 0 .25rem .75rem; }
+    .more__body .detail-meta { margin: 0 .25rem 1.25rem; }
+    .more__body .story-body { font-size: .88rem; line-height: 1.65; }
+    .story-bar--end { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(99,102,241,.2); }
+    .story-bar--end a { max-width: 45%; font-weight: 500; }
+    .story-bar--end [data-step="next"] { margin-left: auto; text-align: right; }
+
+    /* --- Phones and narrow windows: sectors fold --- */
+    @media (max-width: 900px) {
+      .cat-header { padding-top: calc(2rem + 80px); }
+      .cat-desc { padding: 0; }
+      .cat-lead__num { font-size: 3.6rem; }
+      .idea-groups { columns: auto; }
+      .idea-group { margin-bottom: .2rem; }
+      .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
+      .idea-group[open] .idea-group__head { margin-bottom: .4rem; }
+      .idea-group__caret { display: inline-block; }
+      .idea { padding: .6rem .5rem; font-size: .92rem; }
+      .story-lead .story-body { font-size: 1rem; }
+      #scenario-detail .detail-title { font-size: 1.45rem; }
+      #scenario-detail .idea-note { font-size: .78rem; padding: .5rem .75rem; margin-bottom: 0; }
     }
 
-    /* --- Story placeholder --- */
-    .story-placeholder {
-      text-align: center; padding: 3rem 1.5rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .story-placeholder__icon { font-size: 2.5rem; margin-bottom: 1rem; }
-    .story-cta {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.25rem; padding: .5rem 1.25rem; border-radius: 20px;
-      border: 1px solid rgba(99,102,241,.4); color: #818cf8; text-decoration: none;
-      font-size: .85rem; font-weight: 600; transition: background .15s;
-    }
-    .story-cta:hover { background: rgba(99,102,241,.15); }
   </style>
 </head>
 <body>
@@ -385,7 +352,7 @@
   </div>
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo">Deeper<span>Point</span></a>
+      <a href="../index.html" class="nav__logo">Deeper<span>Point</span></a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -408,43 +375,15 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <a href="index.html" class="detail-back">&larr; Catalog</a>
+      <nav class="story-bar" data-here="catalog/rof-ground-control-engineering.html"><a href="../catalog/index.html#rof-ground-control-engineering">← Catalog</a><span class="story-bar__pager"><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav>
       <div class="detail-label">Ring Of Fire Hub &middot; Fractional Specialist Services — Northern Mining Hub</div>
-      <h1 class="detail-title">Ring of Fire Shared Ground Control Engineering: Rock Mechanics P.Eng. Services Across Multiple Operations from a Greenstone Hub</h1>
-      <div class="detail-meta">
-        <span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span>
-        <span class="blog-tag">ring-of-fire</span><span class="blog-tag">northern-ontario</span><span class="blog-tag">greenstone</span><span class="blog-tag">ground-control</span><span class="blog-tag">rock-mechanics</span><span class="blog-tag">geotechnical</span><span class="blog-tag">underground-mining</span><span class="blog-tag">peng</span><span class="blog-tag">fractional-services</span><span class="blog-tag">hub-town</span><span class="blog-tag">regulatory-compliance</span><span class="blog-tag">ontario</span>
-      </div>
-      <nav class="tab-nav" role="tablist">
-        <button class="tab-btn active" role="tab" data-tab="market">&#128200; Market Analysis</button>
-        <button class="tab-btn" role="tab" data-tab="story">&#128214; Story</button>
-        <button class="tab-btn" role="tab" data-tab="sponsor">&#128181; Sponsor or Investor Opportunities</button>
-      </nav>
-      <div id="tab-market" class="tab-panel active">
-      <div class="panel-section">
-        <div class="panel-section__label">The Thin Market Problem</div>
-        <p>Ontario Regulation 854 (Mines and Mining Plants) requires every underground operation to maintain a documented ground control program—specifying ground support design standards, inspection intervals, and response procedures for identified hazards. Maintaining this program during active underground development requires a Professional Engineer with rock mechanics expertise to: review and approve ground support designs for each new heading type, interpret microseismic monitoring data and advise on changing ground conditions, conduct periodic site visits to assess ground control effectiveness, and respond immediately when extraordinary ground conditions or unexpected falls occur requiring emergency P.Eng. review. For an active development operation driving two or three underground headings, this work amounts to approximately four to seven engineering-days per month during active development, plus emergency availability on short notice. An independent P.Eng. ground control consultant in Sudbury or Thunder Bay already structures their practice around multi-client retainer arrangements—this is the standard commercial model for mine geotechnical consulting in Ontario. What does not work is flying that consultant from Sudbury to a Ring of Fire fly-in site for each engagement: the travel burden (24+ hours round trip, at mobilization cost) inflates the effective rate beyond what development-phase operations can sustain, and critically, it adds 24 hours or more to emergency response when a ground control problem requires immediate expert assessment. Ring of Fire operations advancing development headings in James Bay Lowlands geological conditions—mafic and ultramafic intrusive rock with complex foliation and joint patterns, sometimes associated with weak talc-carbonate alteration zones—face ground conditions that are similar across the cluster of proximate deposits. A P.Eng. rock mechanics engineer who has developed intimate familiarity with the geology of one Ring of Fire operation brings transferable expertise to the adjacent operation that a rotating Sudbury consultant does not. A Greenstone-based ground control engineering practice—one or two P.Eng.s and supporting geotechnicians—serving six to eight Ring of Fire operations under individual retainer agreements creates full-time professional employment, professional depth in the specific geological setting, and emergency response capacity that no individual operation&#x27;s episodic consulting arrangement can achieve.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Dominant Forces</div>
-        <ul class="force-list"><li>Regulatory non-deferral — Reg. 854 ground control program requirements apply from the first day of underground work; no operation can defer the P.Eng. commitment until production</li><li>Emergency response time asymmetry — a ground control event requiring immediate P.Eng. assessment cannot wait 24+ hours for a Sudbury consultant to mobilize; a Greenstone-based engineer is 4–5 hours away by road once the corridor opens, and reachable by charter within the shift otherwise</li><li>Geological cluster advantage — Ring of Fire deposits share broadly similar host rock geology (mafic/ultramafic intrusive sequence, James Bay Lowlands setting); a Greenstone-based engineer developing expertise in one operation&#x27;s ground conditions builds transferable knowledge for every neighboring operation</li><li>Consulting career structure compatibility — P.Eng. rock mechanics consultants already structure practices around multi-client retainers; a Greenstone-based practice is the natural evolution of a consulting career that currently requires Sudbury or Toronto residency</li><li>Microseismic data continuity — geotechnical monitoring generates continuous data that requires ongoing expert interpretation; a hub-based engineer maintaining monitoring platform access across multiple operations provides continuity that rotating visitor consultants cannot</li></ul>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">How DeeperPoint Helps</div>
-        <p>A Greenstone-based ground control engineering practice subscribes to the MarketForge hub platform, which maintains each engineer&#x27;s retainer schedules, site-access certifications, and current ground control program versions for each client operation. Operations post anticipated development headings, blast sequences, and any observed ground condition anomalies through the platform. The matching layer flags when an operation&#x27;s development plan or monitoring data requires P.Eng. review and schedules site visits against the engineer&#x27;s multi-operation calendar, preventing the coverage gaps that arise when each operation independently manages consultant availability. Emergency escalation pathways ensure that an unusual ground condition can surface in real time to the responsible P.Eng. regardless of which other site they are currently visiting.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Economic Upside</div>
-        <p>A Greenstone ground control engineering practice serving eight Ring of Fire operations at average retainer rates of $18,000–$28,000 per month generates $1.7–2.7M in annual revenue — a substantial professional services firm by northern Ontario standards, capable of supporting two senior P.Eng.s, supporting geotechnicians, and institutional knowledge development. The geological knowledge developed by this practice — ground control records, microseismic baseline datasets, structural geology mapping across the Ring of Fire cluster — represents a proprietary technical asset that increases in value as the district matures and that no individual operation could generate for itself.</p>
-      </div></div>
-      <div id="tab-story" class="tab-panel">
-      <div class="panel-section">
-        <div class="panel-section__label">Narrative Story</div>
-        <div class="panel-section__title">The Heading She Has Already Seen</div>
-        <p><strong>Characters:</strong> Isabela — P.Eng. rock mechanics consultant based in Sudbury; has done ground control reviews at two separate Ring of Fire development projects over the past 18 months, flying from Sudbury each time; has observed that the two sites share certain foliation patterns and joint geometry she has not seen documented in any existing literature; wants to be based in Greenstone but cannot justify the move on two clients, Martin — underground development superintendent for a third Ring of Fire nickel project advancing its first development heading; has been flying a ground control consultant in from Toronto for reviews; the last emergency callout — a loose block identified in a fresh cut — cost $8,400 in travel and took nineteen hours to resolve</p>
-        
-        <div class="story-body">
-          <h2>Act A — The Nineteen Hours</h2>
+      <h1 class="detail-title">Shared Rock Mechanics Engineer — Multiple Remote Mines</h1>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.</p>
+      
+      <article class="story-lead">
+        <h2 class="story-title">The Heading She Has Already Seen</h2>
+        <ul class="story-cast"><li>Isabela — P.Eng. rock mechanics consultant based in Sudbury</li><li>Martin — underground development superintendent for a third Ring of Fire nickel project advancing its first development heading</li></ul>
+        <div class="story-body"><h2>Act A — The Nineteen Hours</h2>
 <p>The loose block was identified by a scaler at shift change. Martin called it correctly: he stopped the heading, established a berm, and notified the site's ground control consultant. That consultant was in Toronto.</p>
 <p>The consultant remoted into the microseismic platform, reviewed the data, asked for photographs, and concluded — correctly — that the block was a discrete wedge failure, not indicative of a broader ground condition change. His recommendation: rehab the hanging wall with additional split sets and screen, confirm with a physical inspection before resuming.</p>
 <p>Reasonable advice. The physical inspection required a P.Eng. on site. The P.Eng. was in Toronto. Nineteen hours later, he was at the heading. Two shifts had sat idle. At $18,000 per production shift in development value, the loose block had cost $36,000 in lost time, plus $4,800 in consultant travel.</p>
@@ -461,12 +400,32 @@
 <p>Isabela's profile had been in the system since she attended a Workplace Safety North webinar where the Greenstone hub initiative was mentioned.</p>
 <p>The platform matched her to Martin's project. It also matched her to two of the other four projects whose geological descriptions matched the host rock characteristics she had documented in her field notes.</p>
 <p>Martin called her the next day. She was in Greenstone for an introductory site visit five weeks later.</p>
-<p>The transitional contact unit memo went to all three clients in the same cover note.</p>
-<p><em>Characters are fictional. Ontario Regulation 854 ground control requirements, Ring of Fire geology, and Greenstone's role as the Ring of Fire road corridor hub town are real. <a href="../../cosolvent.html">DeeperPoint</a> is building the matching infrastructure this market requires.</em></p>
-        </div>
-        
+<p>The transitional contact unit memo went to all three clients in the same cover note.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. Ontario Regulation 854 ground control requirements, Ring of Fire geology, and Greenstone's role as the Ring of Fire road corridor hub town are real. <a href="../marketforge.html">DeeperPoint</a> is building the matching infrastructure this market requires.</em></p></div>
+      </article>
+      <details class="more" id="analysis">
+        <summary>Market analysis</summary>
+        <div class="more__body"><p class="more__full">Ring of Fire Shared Ground Control Engineering: Rock Mechanics P.Eng. Services Across Multiple Operations from a Greenstone Hub. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span><span class="blog-tag">ring-of-fire</span><span class="blog-tag">northern-ontario</span><span class="blog-tag">greenstone</span><span class="blog-tag">ground-control</span><span class="blog-tag">rock-mechanics</span><span class="blog-tag">geotechnical</span><span class="blog-tag">underground-mining</span><span class="blog-tag">peng</span><span class="blog-tag">fractional-services</span><span class="blog-tag">hub-town</span><span class="blog-tag">regulatory-compliance</span><span class="blog-tag">ontario</span></div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Thin Market Problem</div>
+        <p>Ontario Regulation 854 (Mines and Mining Plants) requires every underground operation to maintain a documented ground control program—specifying ground support design standards, inspection intervals, and response procedures for identified hazards. Maintaining this program during active underground development requires a Professional Engineer with rock mechanics expertise to: review and approve ground support designs for each new heading type, interpret microseismic monitoring data and advise on changing ground conditions, conduct periodic site visits to assess ground control effectiveness, and respond immediately when extraordinary ground conditions or unexpected falls occur requiring emergency P.Eng. review. For an active development operation driving two or three underground headings, this work amounts to approximately four to seven engineering-days per month during active development, plus emergency availability on short notice. An independent P.Eng. ground control consultant in Sudbury or Thunder Bay already structures their practice around multi-client retainer arrangements—this is the standard commercial model for mine geotechnical consulting in Ontario. What does not work is flying that consultant from Sudbury to a Ring of Fire fly-in site for each engagement: the travel burden (24+ hours round trip, at mobilization cost) inflates the effective rate beyond what development-phase operations can sustain, and critically, it adds 24 hours or more to emergency response when a ground control problem requires immediate expert assessment. Ring of Fire operations advancing development headings in James Bay Lowlands geological conditions—mafic and ultramafic intrusive rock with complex foliation and joint patterns, sometimes associated with weak talc-carbonate alteration zones—face ground conditions that are similar across the cluster of proximate deposits. A P.Eng. rock mechanics engineer who has developed intimate familiarity with the geology of one Ring of Fire operation brings transferable expertise to the adjacent operation that a rotating Sudbury consultant does not. A Greenstone-based ground control engineering practice—one or two P.Eng.s and supporting geotechnicians—serving six to eight Ring of Fire operations under individual retainer agreements creates full-time professional employment, professional depth in the specific geological setting, and emergency response capacity that no individual operation&#x27;s episodic consulting arrangement can achieve.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Dominant Forces</div>
+        <ul class="force-list"><li>Regulatory non-deferral — Reg. 854 ground control program requirements apply from the first day of underground work; no operation can defer the P.Eng. commitment until production</li><li>Emergency response time asymmetry — a ground control event requiring immediate P.Eng. assessment cannot wait 24+ hours for a Sudbury consultant to mobilize; a Greenstone-based engineer is 4–5 hours away by road once the corridor opens, and reachable by charter within the shift otherwise</li><li>Geological cluster advantage — Ring of Fire deposits share broadly similar host rock geology (mafic/ultramafic intrusive sequence, James Bay Lowlands setting); a Greenstone-based engineer developing expertise in one operation&#x27;s ground conditions builds transferable knowledge for every neighboring operation</li><li>Consulting career structure compatibility — P.Eng. rock mechanics consultants already structure practices around multi-client retainers; a Greenstone-based practice is the natural evolution of a consulting career that currently requires Sudbury or Toronto residency</li><li>Microseismic data continuity — geotechnical monitoring generates continuous data that requires ongoing expert interpretation; a hub-based engineer maintaining monitoring platform access across multiple operations provides continuity that rotating visitor consultants cannot</li></ul>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">How DeeperPoint Helps</div>
+        <p>A Greenstone-based ground control engineering practice subscribes to the MarketForge hub platform, which maintains each engineer&#x27;s retainer schedules, site-access certifications, and current ground control program versions for each client operation. Operations post anticipated development headings, blast sequences, and any observed ground condition anomalies through the platform. The matching layer flags when an operation&#x27;s development plan or monitoring data requires P.Eng. review and schedules site visits against the engineer&#x27;s multi-operation calendar, preventing the coverage gaps that arise when each operation independently manages consultant availability. Emergency escalation pathways ensure that an unusual ground condition can surface in real time to the responsible P.Eng. regardless of which other site they are currently visiting.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Economic Upside</div>
+        <p>A Greenstone ground control engineering practice serving eight Ring of Fire operations at average retainer rates of $18,000–$28,000 per month generates $1.7–2.7M in annual revenue — a substantial professional services firm by northern Ontario standards, capable of supporting two senior P.Eng.s, supporting geotechnicians, and institutional knowledge development. The geological knowledge developed by this practice — ground control records, microseismic baseline datasets, structural geology mapping across the Ring of Fire cluster — represents a proprietary technical asset that increases in value as the district matures and that no individual operation could generate for itself.</p>
       </div></div>
-      <div id="tab-sponsor" class="tab-panel">
+      </details>
+      <details class="more" id="funding">
+        <summary>Funding possibilities <span class="more__count">3</span></summary>
+        <div class="more__body">
       <div class="opp-card">
         <div class="opp-card__type">Professional Services Platform</div>
         <div class="opp-card__title">Ring of Fire Ground Control Engineering Retainer Practice (Professional Services)</div>
@@ -485,21 +444,43 @@
         <p>Underground mining operations matched with ground control specialists need continuous geotechnical monitoring instrumentation that is difficult to source in northern Ontario and that generates monitoring data requiring expert interpretation over the life of the operation. The platform has the ground engineering assessment, the instrumentation specifications, and the ongoing monitoring requirements. Extending into geotechnical instrument procurement and a monitoring data interpretation subscription converts a one-time specialist matching fee into a multi-year equipment and data services relationship.</p>
         <div class="opp-card__revenue">&#128181; Geotechnical monitoring instrument procurement margin (piezometers, inclinometers, strain gauges, remote monitoring telemetry; 15-22%); ground stability data subscription per underground operation ($20K-80K/year per mine); instrument maintenance and calibration service coordination fee; platform earns instrumentation commerce and data services revenue from every ground control engineering match it facilitates</div>
       </div></div>
+      </details>
+      
     </div>
   </section>
+
   <script>
-    (function () {
-      var btns = document.querySelectorAll('.tab-btn');
-      var panels = document.querySelectorAll('.tab-panel');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          panels.forEach(function (p) { p.classList.remove('active'); });
-          btn.classList.add('active');
-          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
-        });
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
       });
-    })();
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
   </script>
 
   <footer class="footer">
@@ -511,8 +492,8 @@
       </div>
     </div>
   </footer>
-  <script src="../../reveal.js"></script>
-  <script src="../../nav-mobile.js"></script>
+  <script src="../reveal.js"></script>
+  <script src="../nav-mobile.js"></script>
   <script data-goatcounter="https://deeperpoint.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

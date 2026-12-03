@@ -147,8 +147,9 @@ A title in the catalog list opens the story directly. There is no summary page i
   headings with the "Act A —" label removed.
 - **The closing italic note** ("*Characters are fictional...*") must be the last paragraph of
   Act C and contain the word "fictional". The build moves it under the story.
-- Keep the headings as `## Act A - ...`, `## Act B - ...`, `## Act C - ...`. A story in any
-  other shape is shown whole, so it must be narrative throughout.
+- The build splits a story only when its headings are `## Act A - ...`, `## Act B - The Story`
+  and `## Act C - ...`. Then **Act A must be analysis only**: if the story starts there, readers
+  see half of it. A story in any other shape is shown whole, so it must be narrative throughout.
 - **Funding possibilities** are the `sponsor_opportunities`, folded below the analysis.
 - **A story on the blog** (`blog_slug`): the list opens the post. If the post opens with
   analysis, set `blog_story_heading` to the id of the heading where the story starts (look for

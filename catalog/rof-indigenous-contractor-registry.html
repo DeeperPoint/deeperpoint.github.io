@@ -9,11 +9,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../styles.css">
   <style>
     /* --- Header --- */
     .cat-header {
-      padding-top: calc(var(--space-4xl, 4rem) + 60px);
+      padding-top: calc(var(--space-2xl, 2rem) + 60px);
       padding-bottom: var(--space-2xl, 2rem);
       text-align: center;
     }
@@ -27,7 +27,7 @@
     }
     .cat-desc {
       font-size: .95rem; color: var(--color-text-secondary, #cbd5e1);
-      max-width: 820px; margin: 0 auto 2rem; padding: 0 1.5rem; line-height: 1.65;
+      max-width: 820px; margin: 0 auto 1.25rem; padding: 0 1.5rem; line-height: 1.65;
     }
 
     /* --- Search bar --- */
@@ -153,68 +153,13 @@
     }
     #visible-count { font-weight: 700; color: #a5b4fc; }
 
-    /* --- Grid --- */
-    .cat-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.25rem; margin-bottom: 4rem;
-    }
-    .cat-grid--empty {
-      grid-column: 1 / -1; text-align: center;
-      padding: 3rem 1rem; color: #64748b;
-    }
-
-    /* --- Scenario card --- */
-    .scenario-card {
-      background: rgba(15,23,42,.6); border: 1px solid rgba(99,102,241,.2);
-      border-radius: 16px; padding: 1.4rem 1.5rem;
-      text-decoration: none; color: inherit; display: block;
-      transition: transform .2s, box-shadow .2s, border-color .2s; cursor: pointer;
-    }
-    .scenario-card:hover {
-      transform: translateY(-3px); box-shadow: 0 12px 40px rgba(99,102,241,.18);
-      border-color: rgba(99,102,241,.45);
-    }
-    .scenario-card--hidden { display: none; }
-    .scenario-card__top {
-      display: flex; align-items: flex-start;
-      justify-content: space-between; gap: .5rem; margin-bottom: .75rem;
-    }
-    .scenario-card__sector {
-      font-size: .65rem; font-weight: 700; letter-spacing: .1em;
-      text-transform: uppercase; color: #818cf8;
-    }
+    /* --- Build complexity badge --- */
     .scenario-card__tier {
       font-size: .65rem; font-weight: 700; letter-spacing: .08em;
       text-transform: uppercase; padding: 2px 8px; border-radius: 10px; white-space: nowrap;
     }
-    .scenario-card__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9);
-      line-height: 1.35; margin-bottom: .5rem;
-    }
-    .scenario-card__summary {
-      font-size: .82rem; color: var(--color-text-secondary, #cbd5e1);
-      line-height: 1.55; margin-bottom: 1rem;
-    }
-    .scenario-card__tags { display: flex; flex-wrap: wrap; gap: .3rem; margin-bottom: .75rem; }
-    .scenario-card__tag {
-      font-size: .65rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
-      padding: 2px 7px; border-radius: 8px; background: rgba(99,102,241,.12);
-      border: 1px solid rgba(99,102,241,.2); color: #a5b4fc;
-    }
-    .scenario-card__footer {
-      display: flex; align-items: center; gap: .75rem;
-      font-size: .75rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .scenario-card__story-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 
     /* --- Detail page --- */
-    .detail-back {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: .82rem; color: #818cf8; text-decoration: none;
-      margin-bottom: var(--space-xl, 2rem); transition: color .15s;
-    }
-    .detail-back:hover { color: #a5b4fc; }
     .detail-label {
       font-size: .68rem; font-weight: 700; letter-spacing: .14em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .4rem;
@@ -225,23 +170,6 @@
     }
     .detail-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 2rem; }
 
-    /* --- Tabs --- */
-    .tab-nav {
-      display: flex; gap: 0; border-bottom: 1px solid rgba(99,102,241,.25);
-      margin-bottom: 2rem;
-    }
-    .tab-btn {
-      padding: .65rem 1.5rem; font-size: .85rem; font-weight: 600;
-      background: transparent; border: none; border-bottom: 2px solid transparent;
-      color: var(--color-text-muted, #94a3b8); cursor: pointer;
-      transition: color .15s, border-color .15s; white-space: nowrap; margin-bottom: -1px;
-      font-family: inherit;
-    }
-    .tab-btn:hover { color: var(--color-text-secondary, #cbd5e1); }
-    .tab-btn.active { color: #a5b4fc; border-bottom-color: #6366f1; }
-    .tab-panel { display: none; }
-    .tab-panel.active { display: block; }
-
     /* --- Panel sections --- */
     .panel-section {
       background: rgba(15,23,42,.5); border: 1px solid rgba(99,102,241,.15);
@@ -250,9 +178,6 @@
     .panel-section__label {
       font-size: .68rem; font-weight: 700; letter-spacing: .12em;
       text-transform: uppercase; color: #818cf8; margin-bottom: .6rem;
-    }
-    .panel-section__title {
-      font-size: 1.05rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9); margin-bottom: .75rem;
     }
     .panel-section p {
       font-size: .88rem; color: var(--color-text-secondary, #cbd5e1);
@@ -306,75 +231,117 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
-    .story-blog-link {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.5rem; padding: .5rem 1.25rem;
-      border-radius: 20px; border: 1px solid rgba(99,102,241,.4);
-      color: #818cf8; text-decoration: none; font-size: .82rem;
-      font-weight: 600; transition: background .15s;
+    .idea-note {
+      border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
+      padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
+      font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
-    .story-blog-link:hover { background: rgba(99,102,241,.15); }
+    .idea-note strong { color: #fbbf24; font-weight: 600; }
 
-    /* --- Curated collections panel --- */
-    .collections-panel {
-      margin: 0 auto 1rem;
-      max-width: 820px;
-      padding: 0 1.5rem;
+    /* --- Lead number --- */
+    .cat-lead {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
+      color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .collections-panel__label {
-      font-size: .65rem; font-weight: 700; letter-spacing: .12em;
-      text-transform: uppercase; color: #64748b;
-      margin-bottom: .45rem; text-align: center;
+    .cat-lead__num {
+      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
+      letter-spacing: -.02em; margin-bottom: .35rem;
     }
-    .collections-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: .4rem;
+    .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
+    .cat-wide { max-width: 1560px; }
+
+    /* --- Title list: each title opens its story --- */
+    .cat-layout { text-align: left; margin-bottom: 4rem; }
+    .idea-groups { columns: 270px; column-gap: 2rem; }
+    .idea-group { break-inside: avoid; margin: 0 0 1.1rem; }
+    .idea-group--hidden { display: none; }
+    .idea-group__head {
+      list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: .5rem;
+      font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      color: #818cf8; padding: .3rem 0; margin-bottom: .3rem;
+      border-bottom: 1px solid rgba(99,102,241,.25);
     }
-    .col-card {
-      display: flex; align-items: center; gap: .5rem;
-      padding: .45rem .7rem;
-      background: rgba(15,23,42,.55);
-      border: 1px solid rgba(99,102,241,.22);
-      border-radius: 8px;
-      cursor: pointer;
-      transition: background .15s, border-color .15s;
-      text-align: left;
+    .idea-group__head::-webkit-details-marker { display: none; }
+    .idea-group__name { flex: 1; }
+    .idea-group__count { color: #64748b; letter-spacing: .04em; white-space: nowrap; }
+    .idea-group__caret { display: none; color: #64748b; transition: transform .15s; }
+    .idea-group[open] .idea-group__caret { transform: rotate(90deg); }
+    .idea {
+      display: block; text-decoration: none; color: var(--color-text-secondary, #cbd5e1);
+      font-size: .84rem; line-height: 1.35; padding: .22rem .5rem;
+      border-radius: 6px; border-left: 2px solid transparent;
     }
-    .col-card:hover {
-      background: rgba(99,102,241,.14);
-      border-color: rgba(99,102,241,.5);
+    .idea:hover { background: rgba(99,102,241,.12); color: #f1f5f9; }
+    .idea:focus-visible { outline: 2px solid #6366f1; outline-offset: 1px; }
+    .idea--active, .idea--active:hover { background: rgba(99,102,241,.22); border-left-color: #6366f1; color: #fff; }
+    .idea--hidden { display: none; }
+    .idea__title { display: block; }
+    .idea__summary { display: none; }
+    .idea__hit { display: block; font-size: .72rem; line-height: 1.4; color: #94a3b8; margin-top: .1rem; }
+    .idea__hit:empty { display: none; }
+    .idea__hit b { color: #818cf8; font-weight: 600; }
+    .cat-layout mark { background: rgba(245,158,11,.3); color: #fde68a; border-radius: 2px; padding: 0 1px; }
+    .cat-empty { text-align: center; padding: 3rem 1rem; color: #64748b; display: none; }
+
+    /* --- Story page: the story first, analysis and funding folded below --- */
+    .story-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+      font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
     }
-    .col-card.active {
-      background: rgba(99,102,241,.2);
-      border-color: #6366f1;
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar a:hover { color: #c7d2fe; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-title {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600;
+      color: #a5b4fc; margin: 1.75rem 0 .4rem;
     }
-    .col-card__icon { font-size: .9rem; flex-shrink: 0; }
-    .col-card__body { min-width: 0; }
-    .col-card__name {
-      font-size: .75rem; font-weight: 700;
-      color: #c7d2fe; line-height: 1.2;
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    .story-cast { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8); }
+    .story-lead .story-body { font-size: 1.05rem; line-height: 1.75; }
+    .story-note {
+      font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8);
+      border-top: 1px solid rgba(99,102,241,.2); margin-top: 1.75rem; padding-top: .9rem;
     }
-    .col-card__count {
-      font-size: .63rem; color: #64748b; line-height: 1;
+    .story-note p { margin: 0; }
+    .story-note a { color: #818cf8; }
+    .story-read {
+      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
+      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
     }
-    @media (max-width: 540px) {
-      .collections-grid { grid-template-columns: repeat(2, 1fr); }
+    .story-read:hover { background: #4f46e5; }
+    .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
+    .more:first-of-type { margin-top: 2.5rem; }
+    .more > summary {
+      cursor: pointer; padding: 1rem 1.25rem; font-size: .95rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); list-style: none; display: flex; align-items: center; gap: .6rem;
+    }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: "▸"; color: #818cf8; transition: transform .15s; }
+    .more[open] > summary::before { transform: rotate(90deg); }
+    .more__count { margin-left: auto; font-size: .75rem; font-weight: 600; color: #64748b; }
+    .more__body { padding: 0 1rem 1rem; }
+    .more__full { font-size: .85rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin: 0 .25rem .75rem; }
+    .more__body .detail-meta { margin: 0 .25rem 1.25rem; }
+    .more__body .story-body { font-size: .88rem; line-height: 1.65; }
+    .story-bar--end { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(99,102,241,.2); }
+    .story-bar--end a { max-width: 45%; font-weight: 500; }
+    .story-bar--end [data-step="next"] { margin-left: auto; text-align: right; }
+
+    /* --- Phones and narrow windows: sectors fold --- */
+    @media (max-width: 900px) {
+      .cat-header { padding-top: calc(2rem + 80px); }
+      .cat-desc { padding: 0; }
+      .cat-lead__num { font-size: 3.6rem; }
+      .idea-groups { columns: auto; }
+      .idea-group { margin-bottom: .2rem; }
+      .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
+      .idea-group[open] .idea-group__head { margin-bottom: .4rem; }
+      .idea-group__caret { display: inline-block; }
+      .idea { padding: .6rem .5rem; font-size: .92rem; }
+      .story-lead .story-body { font-size: 1rem; }
+      #scenario-detail .detail-title { font-size: 1.45rem; }
+      #scenario-detail .idea-note { font-size: .78rem; padding: .5rem .75rem; margin-bottom: 0; }
     }
 
-    /* --- Story placeholder --- */
-    .story-placeholder {
-      text-align: center; padding: 3rem 1.5rem; color: var(--color-text-muted, #94a3b8);
-    }
-    .story-placeholder__icon { font-size: 2.5rem; margin-bottom: 1rem; }
-    .story-cta {
-      display: inline-flex; align-items: center; gap: .5rem;
-      margin-top: 1.25rem; padding: .5rem 1.25rem; border-radius: 20px;
-      border: 1px solid rgba(99,102,241,.4); color: #818cf8; text-decoration: none;
-      font-size: .85rem; font-weight: 600; transition: background .15s;
-    }
-    .story-cta:hover { background: rgba(99,102,241,.15); }
   </style>
 </head>
 <body>
@@ -385,7 +352,7 @@
   </div>
   <nav class="nav" id="nav">
     <div class="nav__inner">
-      <a href="../../index.html" class="nav__logo">Deeper<span>Point</span></a>
+      <a href="../index.html" class="nav__logo">Deeper<span>Point</span></a>
       <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
         <span class="nav__toggle-bar"></span>
         <span class="nav__toggle-bar"></span>
@@ -408,43 +375,15 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <a href="index.html" class="detail-back">&larr; Catalog</a>
+      <nav class="story-bar" data-here="catalog/rof-indigenous-contractor-registry.html"><a href="../catalog/index.html#rof-indigenous-contractor-registry">← Catalog</a><span class="story-bar__pager"><a data-step="prev" hidden>← Previous</a><a data-step="next" hidden>Next →</a></span></nav>
       <div class="detail-label">Ring Of Fire Hub &middot; Shared Data Infrastructure — Northern Mining Hub</div>
-      <h1 class="detail-title">Ring of Fire Indigenous Contractor Registry: Shared IBA Procurement Platform Across Multiple Operations</h1>
-      <div class="detail-meta">
-        <span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span>
-        <span class="blog-tag">ring-of-fire</span><span class="blog-tag">northern-ontario</span><span class="blog-tag">greenstone</span><span class="blog-tag">indigenous-business</span><span class="blog-tag">iba</span><span class="blog-tag">impact-benefit-agreement</span><span class="blog-tag">first-nations</span><span class="blog-tag">marten-falls</span><span class="blog-tag">webequie</span><span class="blog-tag">contractor-registry</span><span class="blog-tag">procurement</span><span class="blog-tag">hub-town</span><span class="blog-tag">ontario</span>
-      </div>
-      <nav class="tab-nav" role="tablist">
-        <button class="tab-btn active" role="tab" data-tab="market">&#128200; Market Analysis</button>
-        <button class="tab-btn" role="tab" data-tab="story">&#128214; Story</button>
-        <button class="tab-btn" role="tab" data-tab="sponsor">&#128181; Sponsor or Investor Opportunities</button>
-      </nav>
-      <div id="tab-market" class="tab-panel active">
-      <div class="panel-section">
-        <div class="panel-section__label">The Thin Market Problem</div>
-        <p>Impact Benefit Agreements between Ring of Fire mining companies and Webequie First Nation, Marten Falls First Nation, and other affected First Nations include specific provisions requiring Indigenous contractor participation in construction, operations, and service procurement. These provisions are enforceable, tracked in annual IBA compliance reports, and increasingly tied to operating permits and regulatory approvals. The mining companies are motivated to fulfill them—partly from contractual obligation, partly from genuine commitment to the partnership model that makes Ring of Fire development politically and socially viable. The problem is locating and qualifying Indigenous contractors for specific short-term work packages on short notice in one of the most remote regions of Ontario. An upcoming 40-day shaft station concrete pour needs a qualified forming crew. A winter logistics contract needs a licensed heavy equipment operator certified for ice road operations. A surface infrastructure project needs HVAC mechanical contractors who meet Transport Canada dangerous goods handling requirements. The individuals and small businesses with these qualifications exist within the First Nations communities—Webequie, Marten Falls, Nibinamik First Nation, Fort Hope—but are not organized into a searchable, verified registry with current availability information. Each Ring of Fire operation&#x27;s community liaison officer is building and maintaining its own informal contact list. When a construction superintendent needs an Indigenous forming crew starting in three weeks, the search is a phone-tree through personal contacts rather than a registry lookup—and the search fails when the contact list is six months out of date or the relevant person has moved to a different community.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Dominant Forces</div>
-        <ul class="force-list"><li>IBA compliance obligation — Impact Benefit Agreement Indigenous participation targets are contractually binding and tied to operating permit conditions; they cannot be deferred or satisfied through informal processes as operations scale</li><li>Information opacity, both directions — qualified Indigenous contractors don&#x27;t know which operations have upcoming contract opportunities; operations don&#x27;t know which contractors are currently available, certified, and looking for work; both sides have the information the other needs and no shared mechanism to exchange it</li><li>Verification cost duplication — every operation independently verifies trade certifications, WCB coverage, safety training, and equipment ownership for each new Indigenous contractor engagement; a shared verified registry eliminates redundant verification across the cluster</li><li>Competing operation demand without visibility — as Ring of Fire development intensifies, multiple operations will simultaneously seek contractors from the same First Nations communities, creating scheduling conflicts that are invisible until a contractor is double-booked</li><li>Community registry gap — Marten Falls and Webequie First Nations economic development offices are actively building contractor lists from the community side but lack a connection point to the specific contract opportunities at each operation; neither side has the full picture</li></ul>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">How DeeperPoint Helps</div>
-        <p>A shared Indigenous contractor registry, anchored in Greenstone and maintained in partnership with Webequie, Marten Falls, and other affected First Nations, holds verified capability profiles for businesses and tradespeople eligible for IBA-compliant Ring of Fire procurement. Operations post upcoming contract opportunities with scope, duration, certification requirements, and preferred commencement date. The platform matches against available verified contractors and surfaces opportunities to community members through a mobile interface accessible from remote First Nations communities with satellite internet coverage. IBA compliance administrators at each mining company track the awarding and completion of Indigenous contracts through the same interface, generating the documentation required for annual IBA reporting.</p>
-      </div>
-      <div class="panel-section">
-        <div class="panel-section__label">Economic Upside</div>
-        <p>A functioning Indigenous contractor registry increases the probability that IBA participation targets are met across all Ring of Fire operations—reducing regulatory and political risk for operations and increasing economic benefit flow to Webequie, Marten Falls, and other First Nations communities. Indigenous contractors who participate in Ring of Fire work build documented capability profiles and financial track records that support bonding, insurance, and access to larger contracts over time. The registry, maintained and partially owned by the First Nations communities themselves, becomes a durable economic infrastructure asset that outlasts any individual mining project and applies to road construction, community infrastructure, and future resource development.</p>
-      </div></div>
-      <div id="tab-story" class="tab-panel">
-      <div class="panel-section">
-        <div class="panel-section__label">Narrative Story</div>
-        <div class="panel-section__title">The Forming Crew That Was There</div>
-        <p><strong>Characters:</strong> Marcus — construction superintendent for a Ring of Fire underground development project; three weeks from a concrete pour requiring a qualified forming crew; his community liaison contact list is not producing results, Thomas — a Marten Falls First Nation member; runs a four-person forming and concrete crew that has completed three previous construction contracts in Northern Ontario; his company is available and looking for the next contract; he has not heard of Marcus&#x27;s project</p>
-        
-        <div class="story-body">
-          <h2>Act A — Marcus's Phone List</h2>
+      <h1 class="detail-title">Indigenous Contractor Registry — Ring of Fire IBA Procurement</h1>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.</p>
+      
+      <article class="story-lead">
+        <h2 class="story-title">The Forming Crew That Was There</h2>
+        <ul class="story-cast"><li>Marcus — construction superintendent for a Ring of Fire underground development project</li><li>Thomas — a Marten Falls First Nation member</li></ul>
+        <div class="story-body"><h2>Act A — Marcus's Phone List</h2>
 <p>The concrete pour is in twenty-two days. Marcus needs a four-person forming crew with experience in underground-proximate surface work, safety certification for the site's hazard profile, and WHMIS current. His IBA clause requires Indigenous contractor participation for construction work scopes above $50,000. This one is $140,000.</p>
 <p>He has called his community liaison contact at Webequie twice this week. She has given him three names. One is in Fort McMurray. One is not certified for the required safety profile. The third runs a one-person operation and needs three more people to mobilize a crew.</p>
 <p>He has called the Marten Falls band office. The economic development officer there is excellent but is tracking twelve pending contract applications from mining companies and hasn't been able to get back to him in three days.</p>
@@ -461,12 +400,32 @@
 <p>The platform matched them seven minutes after Marcus posted the opportunity. Thomas received a notification on his phone. He called Marcus's project office within the hour.</p>
 <p>They mobilized in sixteen days. The pour went on schedule.</p>
 <p>Marcus's IBA compliance report that quarter noted one Indigenous contractor engaged for a surface construction scope of $140,000. The compliance officer filed it without incident.</p>
-<p>Thomas's crew started their next contract—also flagged through the registry—two weeks after the pour was complete.</p>
-<p><em>Characters are fictional. Impact Benefit Agreement Indigenous participation requirements for Ring of Fire operations are real. The First Nations referenced—Marten Falls and Webequie—are real and are active partners in Ring of Fire development. <a href="../../cosolvent.html">DeeperPoint</a> is building the matching infrastructure this market requires.</em></p>
-        </div>
-        
+<p>Thomas's crew started their next contract—also flagged through the registry—two weeks after the pour was complete.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. Impact Benefit Agreement Indigenous participation requirements for Ring of Fire operations are real. The First Nations referenced—Marten Falls and Webequie—are real and are active partners in Ring of Fire development. <a href="../marketforge.html">DeeperPoint</a> is building the matching infrastructure this market requires.</em></p></div>
+      </article>
+      <details class="more" id="analysis">
+        <summary>Market analysis</summary>
+        <div class="more__body"><p class="more__full">Ring of Fire Indigenous Contractor Registry: Shared IBA Procurement Platform Across Multiple Operations. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span><span class="blog-tag">ring-of-fire</span><span class="blog-tag">northern-ontario</span><span class="blog-tag">greenstone</span><span class="blog-tag">indigenous-business</span><span class="blog-tag">iba</span><span class="blog-tag">impact-benefit-agreement</span><span class="blog-tag">first-nations</span><span class="blog-tag">marten-falls</span><span class="blog-tag">webequie</span><span class="blog-tag">contractor-registry</span><span class="blog-tag">procurement</span><span class="blog-tag">hub-town</span><span class="blog-tag">ontario</span></div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Thin Market Problem</div>
+        <p>Impact Benefit Agreements between Ring of Fire mining companies and Webequie First Nation, Marten Falls First Nation, and other affected First Nations include specific provisions requiring Indigenous contractor participation in construction, operations, and service procurement. These provisions are enforceable, tracked in annual IBA compliance reports, and increasingly tied to operating permits and regulatory approvals. The mining companies are motivated to fulfill them—partly from contractual obligation, partly from genuine commitment to the partnership model that makes Ring of Fire development politically and socially viable. The problem is locating and qualifying Indigenous contractors for specific short-term work packages on short notice in one of the most remote regions of Ontario. An upcoming 40-day shaft station concrete pour needs a qualified forming crew. A winter logistics contract needs a licensed heavy equipment operator certified for ice road operations. A surface infrastructure project needs HVAC mechanical contractors who meet Transport Canada dangerous goods handling requirements. The individuals and small businesses with these qualifications exist within the First Nations communities—Webequie, Marten Falls, Nibinamik First Nation, Fort Hope—but are not organized into a searchable, verified registry with current availability information. Each Ring of Fire operation&#x27;s community liaison officer is building and maintaining its own informal contact list. When a construction superintendent needs an Indigenous forming crew starting in three weeks, the search is a phone-tree through personal contacts rather than a registry lookup—and the search fails when the contact list is six months out of date or the relevant person has moved to a different community.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Dominant Forces</div>
+        <ul class="force-list"><li>IBA compliance obligation — Impact Benefit Agreement Indigenous participation targets are contractually binding and tied to operating permit conditions; they cannot be deferred or satisfied through informal processes as operations scale</li><li>Information opacity, both directions — qualified Indigenous contractors don&#x27;t know which operations have upcoming contract opportunities; operations don&#x27;t know which contractors are currently available, certified, and looking for work; both sides have the information the other needs and no shared mechanism to exchange it</li><li>Verification cost duplication — every operation independently verifies trade certifications, WCB coverage, safety training, and equipment ownership for each new Indigenous contractor engagement; a shared verified registry eliminates redundant verification across the cluster</li><li>Competing operation demand without visibility — as Ring of Fire development intensifies, multiple operations will simultaneously seek contractors from the same First Nations communities, creating scheduling conflicts that are invisible until a contractor is double-booked</li><li>Community registry gap — Marten Falls and Webequie First Nations economic development offices are actively building contractor lists from the community side but lack a connection point to the specific contract opportunities at each operation; neither side has the full picture</li></ul>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">How DeeperPoint Helps</div>
+        <p>A shared Indigenous contractor registry, anchored in Greenstone and maintained in partnership with Webequie, Marten Falls, and other affected First Nations, holds verified capability profiles for businesses and tradespeople eligible for IBA-compliant Ring of Fire procurement. Operations post upcoming contract opportunities with scope, duration, certification requirements, and preferred commencement date. The platform matches against available verified contractors and surfaces opportunities to community members through a mobile interface accessible from remote First Nations communities with satellite internet coverage. IBA compliance administrators at each mining company track the awarding and completion of Indigenous contracts through the same interface, generating the documentation required for annual IBA reporting.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Economic Upside</div>
+        <p>A functioning Indigenous contractor registry increases the probability that IBA participation targets are met across all Ring of Fire operations—reducing regulatory and political risk for operations and increasing economic benefit flow to Webequie, Marten Falls, and other First Nations communities. Indigenous contractors who participate in Ring of Fire work build documented capability profiles and financial track records that support bonding, insurance, and access to larger contracts over time. The registry, maintained and partially owned by the First Nations communities themselves, becomes a durable economic infrastructure asset that outlasts any individual mining project and applies to road construction, community infrastructure, and future resource development.</p>
       </div></div>
-      <div id="tab-sponsor" class="tab-panel">
+      </details>
+      <details class="more" id="funding">
+        <summary>Funding possibilities <span class="more__count">4</span></summary>
+        <div class="more__body">
       <div class="opp-card">
         <div class="opp-card__type">Managed Service</div>
         <div class="opp-card__title">Ring of Fire Indigenous Contractor Registry (Managed Service, First Nations Co-governed)</div>
@@ -491,21 +450,43 @@
         <p>Every contractor matched through the registry needs supplies — tools, safety equipment, consumables, and small materials sourced from southern Ontario suppliers at prices that remote northern buyers cannot negotiate individually. The platform already knows what each contractor is doing, where, and on what timeline — exactly the demand intelligence a consolidated supply procurement operation needs. Aggregating contractor supply orders into group purchasing volumes unlocks pricing that no individual contractor could achieve and creates a logistics coordination advantage built entirely on matching relationship data.</p>
         <div class="opp-card__revenue">&#128181; Group purchasing margin on aggregated contractor supply orders (tools, PPE, small equipment, consumables; 8-16%); supply delivery coordination fee per remote site; preferred supplier partnership fees; the supply procurement extension monetizes a portion of every dollar the matched contractors spend on inputs and consumables</div>
       </div></div>
+      </details>
+      
     </div>
   </section>
+
   <script>
-    (function () {
-      var btns = document.querySelectorAll('.tab-btn');
-      var panels = document.querySelectorAll('.tab-panel');
-      btns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          btns.forEach(function (b) { b.classList.remove('active'); });
-          panels.forEach(function (p) { p.classList.remove('active'); });
-          btn.classList.add('active');
-          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
-        });
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
       });
-    })();
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
   </script>
 
   <footer class="footer">
@@ -517,8 +498,8 @@
       </div>
     </div>
   </footer>
-  <script src="../../reveal.js"></script>
-  <script src="../../nav-mobile.js"></script>
+  <script src="../reveal.js"></script>
+  <script src="../nav-mobile.js"></script>
   <script data-goatcounter="https://deeperpoint.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

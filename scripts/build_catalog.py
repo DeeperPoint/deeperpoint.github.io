@@ -52,6 +52,7 @@ import yaml
 
 SITE_ROOT = Path(__file__).resolve().parent.parent
 SCENARIOS_DIR = SITE_ROOT / "catalog" / "scenarios"
+UNLISTED_DIR = SITE_ROOT / "catalog" / "unlisted"
 CATALOG_OUT = SITE_ROOT / "catalog"
 SITE_URL = "https://deeperpoint.com"
 BLOG_POSTS_DIR = SITE_ROOT / "blog" / "posts"
@@ -503,6 +504,12 @@ def loadScenarios():
         except Exception as e:
             print(f"  ERROR loading {f.name}: {e}")
     return roundRobinBySector(scenarios)
+
+
+def loadUnlisted():
+    """Entries that keep a page, because something links to it, but are left out of
+    the list, the count, the word index and Previous/Next."""
+    return [yaml.safe_load(f.read_text(encoding="utf-8-sig")) for f in sorted(UNLISTED_DIR.glob("*.yaml"))]
 
 
 def roundRobinBySector(scenarios):
@@ -1127,10 +1134,11 @@ def catalogOrder(scenarios):
 def storyParts(body):
     """Split an inline story into (story, act_a, act_c, note).
 
-    In a three-act entry only Act B is a story; Acts A and C are analysis and go
-    to the market analysis, each as (heading, markdown). Entries with any other
-    shape are narrative throughout and are shown whole. The closing note saying
-    what is fictional always stays with the story.
+    In the usual three-act entry, whose Act B is titled "The Story", only Act B is
+    shown as the story; Acts A and C are analysis and go to the market analysis,
+    each as (heading, markdown). Any other shape, including three acts that are
+    all narrative, is shown whole. The closing note saying what is fictional
+    always stays with the story.
     """
     body = body.replace("](../../", "](../")
 
@@ -1147,9 +1155,12 @@ def storyParts(body):
     marks = list(re.finditer(r"^##[ \t]+(.*)$", body, flags=re.M))
     ends = [m.start() for m in marks[1:]] + [len(body)]
     secs = [(m.group(1).strip(), body[m.end():end].strip()) for m, end in zip(marks, ends)]
-    if len(secs) == 3 and all(head.startswith(f"Act {x}") for (head, _), x in zip(secs, "ABC")):
-        def bare(head):
-            return re.sub(r"^Act [ABC]\s*[—–-]\s*", "", head)
+
+    def bare(head):
+        return re.sub(r"^Act [ABC]\s*[—–-]\s*", "", head)
+
+    if (len(secs) == 3 and all(head.startswith(f"Act {x}") for (head, _), x in zip(secs, "ABC"))
+            and bare(secs[1][0]) == "The Story"):
         act_c, note = popNote(secs[2][1])
         return trim(secs[1][1]), (bare(secs[0][0]), trim(secs[0][1])), (bare(secs[2][0]), act_c), note
     whole, note = popNote(body)
@@ -1167,6 +1178,8 @@ def storyBar(sid, here, prev, nxt, end=False):
         return f'<a data-step="{which}"{href}>{escHtml(label)}</a>'
 
     if end:
+        if not (prev or nxt):
+            return ""
         return (f'<nav class="story-bar story-bar--end" data-here="{here}" data-names="1">'
                 f'{step("prev", prev)}{step("next", nxt)}</nav>')
     return (f'<nav class="story-bar" data-here="{here}">'
@@ -1417,7 +1430,12 @@ def main():
         (CATALOG_OUT / f"{sid}.html").write_text(page_html, encoding="utf-8")
         print(f"  Wrote: catalog/{sid}.html")
 
-    redirect_count = buildRedirects({s.get("id") for s in scenarios})
+    unlisted = loadUnlisted()
+    for s in unlisted:
+        (CATALOG_OUT / f"{s['id']}.html").write_text(buildDetailPage(s), encoding="utf-8")
+        print(f"  Wrote: catalog/{s['id']}.html (unlisted)")
+
+    redirect_count = buildRedirects({s.get("id") for s in scenarios + unlisted})
     if redirect_count:
         print(f"  Wrote: {redirect_count} redirect stubs from catalog/redirects.yaml")
 
