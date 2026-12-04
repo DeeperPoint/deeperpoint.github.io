@@ -30,6 +30,7 @@ tracked in git, so build locally and commit them with the YAML.)
 | Not running `update_nav.py` after the build | Every existing catalog page shows as modified, with the builder's older navigation | Run it straight after the build |
 | The story starts in Act A but `act_a_is_story` is not set | Readers see Act B alone, from the middle | Keep Act A as analysis, or set `act_a_is_story: true` |
 | No `challenges:` line | The idea page has no "Challenges That Bind It" panel and the Home page box cannot match on it | Add two to four slugs from `cards/cards.json`, most binding first |
+| The story says "the platform" without introducing it | A reader takes it for the forum or directory the characters already tried | In the story itself, introduce it as a new system, distinct from what they used before, and show in a line or two what it does differently. It need not name DeeperPoint |
 
 ---
 
