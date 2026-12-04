@@ -902,6 +902,8 @@ def buildIndexPage(scenarios):
 
     // -- Start: restore the reader's place when the address names an idea (catalog/#id) --
     var wanted = decodeURIComponent(location.hash.slice(1));
+    var howMade = document.getElementById('how-made');
+    if (howMade && wanted === 'how-made') { howMade.open = true; howMade.scrollIntoView(); }
     var saved = null, asked = '';
     try { saved = JSON.parse(sessionStorage.getItem(STATE)); } catch (e) {}
     try { asked = new URLSearchParams(location.search).get('q') || ''; } catch (e) {}
@@ -962,6 +964,26 @@ def buildIndexPage(scenarios):
         the method we could afford now: a low-cost check that the same reasoning holds up across
         unrelated sectors, each idea set out in enough detail to be argued with.
       </p>
+      <details class="more" id="how-made" style="max-width: 60rem; margin: 0 auto 1.5rem; text-align: left;">
+        <summary>How these ideas were made, and what they are evidence of</summary>
+        <div class="more__body">
+          <div class="story-body">
+            <p>Two pieces of general work came first, for all markets at once:</p>
+            <ol style="padding-left: 1.25rem; margin-bottom: 1rem;">
+              <li>An analysis of <a href="../market-physics.html">market physics</a>: the resistances that keep willing buyers and sellers from dealing.</li>
+              <li>A <a href="../platform.html">design for a system</a> that applies AI to reduce those resistances.</li>
+            </ol>
+            <p>Then, for the catalog:</p>
+            <ol start="3" style="padding-left: 1.25rem; margin-bottom: 1rem;">
+              <li>An AI model was asked to examine a general market setting and pick out thin markets in it that looked interesting.</li>
+              <li>Working from the analysis and the design, it wrote a story of how activity in that market might play out if the design were applied.</li>
+              <li>This was repeated across a large number and variety of settings.</li>
+            </ol>
+            <p><strong>What this is evidence of.</strong> If a story makes reasonable sense to someone who knows that market, that is evidence that the analysis and the design are plausible. It is evidence, not proof. That a story exists shows little by itself, since AI can write one about almost anything. The test is whether it holds up to a knowledgeable reader, and we have not yet put the stories to that test in any systematic way. If you know one of these markets, <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
+            <p><strong>Limits.</strong> The stories show the design as proposed, including parts that are not built yet. Twenty ideas added in November 2026 were written the same way, with two differences: they were chosen to cover five obstacles the others barely touched, and their facts were researched by AI against public sources. The others have not been checked that way, so treat their facts and figures as rough. A few ideas open a longer blog post, with more commentary around the story.</p>
+          </div>
+        </div>
+      </details>
 
       <!-- Search -->
       <div class="cat-search-wrap">
@@ -1237,7 +1259,7 @@ def section(label, inner):
       </div>"""
 
 
-def buildDetailPage(s, prev=None, nxt=None):
+def buildDetailPage(s, prev=None, nxt=None, listed=True):
     """One idea's page: the story first, with market analysis and funding folded below.
 
     An idea whose story is on the blog gets a link to it in the story's place,
@@ -1317,13 +1339,16 @@ def buildDetailPage(s, prev=None, nxt=None):
         root="../",
     )
     here = storyPath(s)
+    # Said of every catalog idea; unlisted pages are not part of the catalog.
+    made_note = "" if not listed else (' An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: '
+                                 '<a href="../catalog/index.html#how-made">how these were made</a>.')
     content = f"""
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
       {storyBar(sid, here, prev, nxt)}
       <div class="detail-label">{escHtml(sector)} &middot; {sub_sector}</div>
       <h1 class="detail-title">{escHtml(shortTitle(s))}</h1>
-      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.</p>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.{made_note}</p>
       {story_html}
       <details class="more" id="analysis"{" open" if slug else ""}>
         <summary>Market analysis</summary>
@@ -1437,7 +1462,7 @@ def main():
 
     unlisted = loadUnlisted()
     for s in unlisted:
-        (CATALOG_OUT / f"{s['id']}.html").write_text(buildDetailPage(s), encoding="utf-8")
+        (CATALOG_OUT / f"{s['id']}.html").write_text(buildDetailPage(s, listed=False), encoding="utf-8")
         print(f"  Wrote: catalog/{s['id']}.html (unlisted)")
 
     redirect_count = buildRedirects({s.get("id") for s in scenarios + unlisted})
