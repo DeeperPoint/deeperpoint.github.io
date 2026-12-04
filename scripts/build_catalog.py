@@ -979,7 +979,7 @@ def buildIndexPage(scenarios):
               <li>Working from the analysis and the design, it wrote a story of how activity in that market might play out if the design were applied.</li>
               <li>This was repeated across a large number and variety of settings. Every story assumes the same design.</li>
             </ol>
-            <p><strong>What this is evidence of.</strong> There is one design, and all {total} stories assume it. If the stories hold together under scrutiny from readers who know those markets, there are {total} plausible reasons to believe that the design is generalizable. It is evidence, not proof. The stories have not yet had that scrutiny in any systematic way: if you know one of these markets, <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
+            <p><strong>What this is evidence of.</strong> There is one design, and all {total} stories assume it. If a reasonable number of stories hold up under scrutiny from users who know those markets, that would be a plausible reason to believe that the design is generalizable. It is evidence, not proof. The stories have not yet had that scrutiny in any systematic way: if you know one of these markets, <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
             <p><strong>Limits.</strong> The stories use the whole design, planned parts included.</p>
           </div>
         </div>
