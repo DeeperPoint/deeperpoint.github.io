@@ -961,8 +961,8 @@ def buildIndexPage(scenarios):
         <strong>Why ideas, and so many of them?</strong> The best evidence for this approach would be a
         collection of working, commercial marketplaces built with it. Assembling that would be costly
         and would take years. Working the approach through hundreds of different markets on paper was
-        the method we could afford now: a low-cost check that the same reasoning holds up across
-        unrelated sectors, each idea set out in enough detail to be argued with.
+        the method we could afford now: a low-cost way to set one design against many unrelated
+        sectors, each idea set out in enough detail to be argued with.
       </p>
       <details class="more" id="how-made" style="max-width: 60rem; margin: 0 auto 1.5rem; text-align: left;">
         <summary>How these ideas were made, and what they are evidence of</summary>
@@ -971,16 +971,16 @@ def buildIndexPage(scenarios):
             <p>Two pieces of general work came first, for all markets at once:</p>
             <ol style="padding-left: 1.25rem; margin-bottom: 1rem;">
               <li>An analysis of <a href="../market-physics.html">market physics</a>: the resistances that keep willing buyers and sellers from dealing.</li>
-              <li>A <a href="../platform.html">design for a system</a> that applies AI to reduce those resistances.</li>
+              <li>One <a href="../platform.html">design for a system</a> that applies AI to reduce those resistances. Parts of it are built and parts are planned.</li>
             </ol>
             <p>Then, for the catalog:</p>
             <ol start="3" style="padding-left: 1.25rem; margin-bottom: 1rem;">
               <li>An AI model was asked to examine a general market setting and pick out thin markets in it that looked interesting.</li>
               <li>Working from the analysis and the design, it wrote a story of how activity in that market might play out if the design were applied.</li>
-              <li>This was repeated across a large number and variety of settings.</li>
+              <li>This was repeated across a large number and variety of settings. Every story assumes the same design.</li>
             </ol>
-            <p><strong>What this is evidence of.</strong> If a story makes reasonable sense to someone who knows that market, that is evidence that the analysis and the design are plausible. It is evidence, not proof. That a story exists shows little by itself, since AI can write one about almost anything. The test is whether it holds up to a knowledgeable reader, and we have not yet put the stories to that test in any systematic way. If you know one of these markets, <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
-            <p><strong>Limits.</strong> The stories show the design as proposed, including parts that are not built yet. Twenty ideas added in November 2026 were written the same way, with two differences: they were chosen to cover five obstacles the others barely touched, and their facts were researched by AI against public sources. The others have not been checked that way, so treat their facts and figures as rough. A few ideas open a longer blog post, with more commentary around the story.</p>
+            <p><strong>What this is evidence of.</strong> There is one design, and all {total} stories assume it. If the stories hold together under scrutiny from readers who know those markets, there are {total} plausible reasons to believe that the design is generalizable. It is evidence, not proof. The stories have not yet had that scrutiny in any systematic way: if you know one of these markets, <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
+            <p><strong>Limits.</strong> The stories use the whole design, planned parts included. Twenty ideas added in November 2026 were written the same way, with two differences: they were chosen to cover five obstacles the others barely touched, and their facts were researched by AI against public sources. The others have not been checked that way, so treat their facts and figures as rough. A few ideas open a longer blog post, with more commentary around the story.</p>
           </div>
         </div>
       </details>
