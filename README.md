@@ -11,7 +11,7 @@ DeeperPoint is a self-funded, open research and engineering project exploring ho
 ├── index.html                  # Landing page: hero, then one full-width band per question, in the order problem, solution, cost, examples, documentation (images in images/home/)
 ├── your-market.js              # Not loaded by any page since 2026-11-24, when the Home band "What about my market?" was removed. It was that band's sentence box: matches a visitor's sentence against the catalog in the browser; index in catalog/idea-index.json, written by scripts/build_idea_index.py at every catalog build
 ├── market-physics.html         # Why Markets Stay Thin — thin market theory, a strip of the cards, the AI interventions
-├── cards/                      # The fifteen resistance cards: synced from DeeperPointComms/library/resistance-cards, never edited here
+├── cards/                      # The resistance cards: synced from DeeperPointComms/library/resistance-cards, never edited here
 ├── platform.html               # Platform — the open-source engine, deal pipeline, Deal Brief
 ├── marketforge.html            # The Project — MarketForge integration overview
 ├── domain-wiki.html            # The Knowledge a Market Runs On: the domain wiki, what it feeds
@@ -57,7 +57,7 @@ the same list in their templates and must be changed with it.
 | Link | Page | Answers |
 |------|------|---------|
 | **Home** | `index.html` | The hook, the definition of a thin market, and one tile per question below |
-| **Why Markets Don't Form** | `market-physics.html` | What a thin market is and why it stays thin: the theory, the fifteen cards (`cards/`), the intervention matrix, the whitepaper |
+| **Why Markets Don't Form** | `market-physics.html` | What a thin market is and why it stays thin: the theory, the resistance cards (`cards/`), the intervention matrix, the whitepaper |
 | **What We're Building** | `platform.html` | The open-source engine and everything under it: how it works, the demo, Cosolvent, CommonContext, MarketForge, the domain wiki, ClientSynth |
 | **Catalog** | `catalog/index.html` | The Catalog of Market Ideas (called the opportunity catalog until 2026-11-21): ideas for thin markets, none built; restored to the nav on 2026-11-05 at the owner's request |
 | **Library** | `library.html` | The documents (whitepaper, cards and deck, matrix, ebook with its précis and pitch deck beneath it, mission essay, search) and the worked examples (test beds, MarketMaps, scenario stories, diagnostic, demo); Examples merged in on 2026-11-05 |

@@ -10,7 +10,7 @@ loads, catalog/idea-index.json:
              frictions its write-up leans on most (indexes into `frictions`)
   postings   term -> [doc, weight, doc, weight, ...]; the weight is the finished BM25 score
              of that term in that idea, so the browser only adds numbers up
-  frictions  the fifteen cards (slug, title, definition) with the word list that marks each
+  frictions  the resistance cards (slug, title, definition) with the word list that marks each
 
 Two things here are rules of thumb, and the page says so:
 
@@ -18,7 +18,7 @@ Two things here are rules of thumb, and the page says so:
     must stay identical; `python scripts/build_idea_index.py --stems` prints a sample the
     JavaScript can be checked against.
   * An idea's frictions are its `challenges:` tags (added 2026-11-24, by Claude Opus 5.5
-    against the fifteen cards). An idea without tags falls back to a count of its own text
+    against the resistance cards). An idea without tags falls back to a count of its own text
     against the LEXICON below. The LEXICON also catches a friction the visitor names outright.
 
 Run by scripts/build_catalog.py at the end of every catalog build, and on its own:
@@ -196,8 +196,14 @@ def build(ideas):
         for row in friction_raw:
             row[i] = (row[i] - mean) / sd
     slug_index = {f["slug"]: i for i, f in enumerate(frictions)}
+    # A named form (6a) also counts under its parent resistance.
+    by_title = {c["title"]: c["slug"] for c in cards}
+    parent = {c["slug"]: by_title[c["facet_of"]] for c in cards if c.get("facet_of")}
     for d, doc, row in zip(ideas, docs, friction_raw):
-        tagged = [slug_index[s] for s in (d.get("challenges") or []) if s in slug_index]
+        slugs = []
+        for s in d.get("challenges") or []:
+            slugs += [x for x in (parent.get(s), s) if x and x not in slugs]
+        tagged = [slug_index[s] for s in slugs if s in slug_index]
         if tagged:                       # the idea's own tags win over the word count
             doc["frictions"] = tagged[:3]
             continue

@@ -284,7 +284,7 @@
                     <li><a href="#executive-summary">Executive Summary</a></li>
                     <li><a href="#thin-market-problem">The Thin Market Problem</a></li>
                     <li><a href="#part-i">Part I: Market Structures</a></li>
-                    <li><a href="#part-ii">Part II: Market Physics and Challenges</a></li>
+                    <li><a href="#part-ii">Part II: Market Physics and Resistances</a></li>
                     <li><a href="#part-iii">Part III: The Cold Start Problem</a></li>
                     <li><a href="#part-iv">Part IV: Traditional Market Engineering</a></li>
                     <li><a href="#part-v">Part V: The AI Revolution in Market Engineering</a></li>
@@ -310,7 +310,7 @@
                     can function — and <strong>market engineering</strong> — the interventions that can overcome
                     friction and enable thick market behavior even in challenging terrain. The framework distinguishes
                     between <strong>market characteristics</strong> (the structural features that define a market's
-                    identity), <strong>market challenges</strong> (the forces that prevent thickness),
+                    identity), <strong>market resistances</strong> (the forces that prevent thickness),
                     <strong>traditional engineering interventions</strong> (pre-AI solutions), and <strong>AI-driven
                         engineering interventions</strong> (capabilities that represent qualitative breaks from what was
                     previously possible).
@@ -355,7 +355,7 @@
                     practitioners who have built marketplaces know better: <strong>real markets have friction.</strong>
                 </p>
                 <p>This insight is not new. A century of economic research has established why markets fail and what can be done about it. <strong>Coase</strong> (1937) showed that transaction costs determine whether economic activity is organized through markets or within firms. <strong>Williamson</strong> (1975, 1985) formalized this into Transaction Cost Economics, demonstrating that when assets are relationship-specific and uncertainty is high, market governance breaks down and firms vertically integrate. <strong>Stigler</strong> (1961) established that information is costly to acquire. <strong>Akerlof</strong> (1970) showed that quality uncertainty can destroy markets entirely. <strong>Simon</strong> (1955) demonstrated that human rationality is bounded by cognitive limits. And <strong>Roth</strong> (2002) articulated the shift from analyzing markets to <em>engineering</em> them.</p>
-                <p>This whitepaper accepts these findings as its foundation. The challenges catalogued in Part II are the same forces this literature identified, expressed in practitioner language. The traditional interventions in Part IV are the responses the literature predicted. What Part V explores is whether AI can now relax or overcome the hard tradeoffs that this body of work treated as permanent constraints — an empirical question that DeeperPoint is building software to test.</p>
+                <p>This whitepaper accepts these findings as its foundation. The resistances catalogued in Part II are the same forces this literature identified, expressed in practitioner language. The traditional interventions in Part IV are the responses the literature predicted. What Part V explores is whether AI can now relax or overcome the hard tradeoffs that this body of work treated as permanent constraints — an empirical question that DeeperPoint is building software to test.</p>
                 <table>
                     <thead>
                         <tr>
@@ -401,7 +401,7 @@
                 <h2>Part I: Market Structures</h2>
                 <p>Market characteristics are the <strong>structural features</strong> that define a market's identity.
                     They are descriptive rather than prescriptive — they tell you what kind of market you are dealing
-                    with before you assess its challenges or design interventions.</p>
+                    with before you assess its resistances or design interventions.</p>
 
                 <h3>Counterparty Arrangement</h3>
                 <table>
@@ -511,10 +511,10 @@
 
             <!-- Part II -->
             <div id="part-ii" class="reveal">
-                <h2>Part II: Market Physics and Challenges</h2>
-                <p>Market challenges are the <strong>forces that prevent thickness</strong>. We divide them into two
-                    categories: <strong>existential challenges</strong> that can prevent a market from forming at all,
-                    and <strong>resistance challenges</strong> that reduce efficiency without necessarily preventing all
+                <h2>Part II: Market Physics and Resistances</h2>
+                <p>Market resistances are the <strong>forces that prevent thickness</strong>. There are fourteen, in two
+                    groups: five <strong>existential resistances</strong> that can prevent a market from forming at all,
+                    and nine <strong>operational resistances</strong> that reduce efficiency without necessarily preventing all
                     transactions.</p>
 
                 <h3>Desire to Exchange</h3>
@@ -535,7 +535,7 @@
                     second-hand relay, and often arrive flagged as pressure tactics. Only structural desire, carried by
                     evidence that travels, reliably survives the internal approval gauntlet.</p>
 
-                <h3>Existential Threats</h3>
+                <h3>Existential Resistances</h3>
                 <h4>Risk</h4>
                 <p>In thin markets, risk is amplified because fewer comparable transactions make fair value assessment
                     harder, limited counterparty options reduce diversification, and infrequent trading means
@@ -550,12 +550,20 @@
                     stakeholders within the prospective participants — can determine whether an organization joins a new
                     market at all, regardless of the gains on paper.</p>
 
-                <h4>Laws and Regulations</h4>
+                <h4>Regulatory Friction</h4>
                 <p>Legal frameworks can fragment markets so severely that they <strong>prevent formation
                         entirely</strong>. Data sovereignty, professional licensing, trade restrictions, and product
                     standards all create hard boundaries.</p>
 
-                <h3>Resistance Challenges</h3>
+                <h4>Geopolitical &amp; Trade Volatility</h4>
+                <p>Sudden tariffs, trade disputes, border delays and blocked shipping routes can make waiting the
+                    safest choice, even for parties who trust each other and agree on price.</p>
+
+                <h4>Macro &amp; FX Exposure</h4>
+                <p>Swings in exchange rates or input costs between contract and delivery can wipe out a margin, which
+                    freezes long-term deals.</p>
+
+                <h3>Operational Resistances</h3>
 
                 <h4>Offering Complexity</h4>
                 <p>How many distinct details matter for each offering. High complexity fragments markets into millions
@@ -578,7 +586,7 @@
                         withholding</strong>. Both parties need information to evaluate fit, but revealing that
                     information feels risky. <em>Deals die not because they wouldn't work, but because neither party
                         will share enough to determine if they would work.</em></p>
-                <p><strong>Decision-process opacity:</strong> the visible counterparty is usually a front for a hidden
+                <p><strong>Decision-process opacity</strong> (6a, a named form of Opacity): the visible counterparty is usually a front for a hidden
                     coalition, and <strong>veto is cheaper than advocacy</strong> — a skeptic stalls a deal by
                     withholding assent, while hidden influencers judge it on second-hand, often distorted information.
                     The same forces operate one level higher: internal constituencies can veto an organization's
@@ -589,14 +597,25 @@
                     progressive and revocable disclosure, and reputation surfaced through accountable intermediation
                     rather than public registries.</p>
 
+                <h4>Cold Start</h4>
+                <p>Buyers are needed to attract sellers, and sellers to attract buyers. Part III treats it in full.</p>
+
                 <h4>Cognitive Bandwidth</h4>
                 <p>Real humans experience choice overload. Counterintuitively, <strong>too much thickness can cause
                         market failure</strong>. This explains why curated marketplaces often outperform open ones.</p>
 
-                <h4>Fulfillment and Settlement Constraints</h4>
+                <h4>Fulfillment</h4>
                 <p>A market can have perfect matching and complete trust but still fail if goods cannot actually be
                     delivered. For services, fulfillment is constrained not by shipping radius but by <strong>provider
                         availability</strong>.</p>
+
+                <h4>Participant Fragmentation</h4>
+                <p>Participants are willing and able to trade, but each is too small to meet minimum commercial
+                    thresholds or carry the cost of reaching the market.</p>
+
+                <h4>Technological Obsolescence</h4>
+                <p>When technology changes quickly, buyers hold back from custom investments that may be worthless
+                    before they are paid for.</p>
 
                 <h3>Friction Multipliers</h3>
                 <p>While endogenous and exogenous frictions represent atomic barriers, thin market physics must also account for <strong>Friction Multipliers (M)</strong>. Multipliers are relational and environmental coefficients that do not generate transaction costs independently, but instead scale the baseline severity of existing frictions:</p>
@@ -725,11 +744,11 @@
 
             <div id="part-vi" class="reveal">
                 <h2>Part VI: The Intervention Matrix</h2>
-                <p>The pattern: <strong>AI interventions address more challenges simultaneously than any single
+                <p>The pattern: <strong>AI interventions address more resistances simultaneously than any single
                         traditional intervention</strong>, and they do so at lower marginal cost and higher scale.</p>
-                <p>The full Intervention Matrix maps every market challenge against every engineering intervention —
-                    7 traditional and 6 AI-powered. Each cell explains the mechanism by which the intervention
-                    addresses (or fails to address) the challenge.</p>
+                <p>The full Intervention Matrix maps every market resistance against every engineering intervention —
+                    7 traditional and 7 AI-powered. Each cell explains the mechanism by which the intervention
+                    addresses (or fails to address) the resistance.</p>
                 <div class="crosslink" style="border-left-color: var(--dp-emerald); background: rgba(16, 185, 129, 0.05); margin-top: 1.5rem;">
                     <div class="crosslink__text">
                         <h3 style="color: var(--dp-emerald);">Explore the Interactive Intervention Matrix</h3>

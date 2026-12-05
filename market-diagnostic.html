@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Market Diagnostic — DeeperPoint</title>
     <meta name="description"
-        content="Walk through a structured diagnostic of your market's thin market challenges. Based on the DeeperPoint whitepaper framework.">
+        content="Walk through a structured diagnostic of your market's thin-market resistances. Based on the DeeperPoint whitepaper framework.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -279,7 +279,7 @@
                     Tool</span>
                 <h1 class="section__title">Market Engineer's Diagnostic</h1>
                 <p class="section__desc section__desc--centered">Walk through a comprehensive assessment of your
-                    market's thin market challenges — covering structure, desire, existential threats, resistance
+                    market's thin-market resistances — covering structure, desire, existential and operational resistances
                     forces, and the cold start problem. Based on the framework in our <a href="whitepaper.html"
                         style="color:var(--dp-cyan);">whitepaper</a>.</p>
             </div>
@@ -289,11 +289,11 @@
             <div class="diag-step active" data-step="0">
                 <div class="diag-card">
                     <h2>Before You Begin</h2>
-                    <p>This diagnostic walks you through the key structural, existential, and resistance factors that
+                    <p>This diagnostic walks you through the key structural, existential, and operational factors that
                         determine whether a market is thin, <em>why</em> it is thin, and where engineering interventions
                         can make the greatest difference.</p>
                     <p>There are <strong>7 sections</strong> with approximately 45 questions. You can skip any question
-                        — incomplete answers still produce a useful profile. At the end you'll get a visual challenge
+                        — incomplete answers still produce a useful profile. At the end you'll get a visual resistance
                         profile with severity ratings and suggested engineering responses.</p>
                     <p style="color:var(--dp-muted);font-size:.875rem;">Your answers stay in your browser. Nothing is
                         sent to any server.</p>
@@ -308,7 +308,7 @@
             <div class="diag-step" data-step="1">
                 <div class="diag-card">
                     <h2>1. Market Structure</h2>
-                    <p>Before assessing challenges, characterize the market you are dealing with.</p>
+                    <p>Before assessing resistances, characterize the market you are dealing with.</p>
 
                     <h3>Counterparty Arrangement</h3>
                     <div class="diag-q">
@@ -507,7 +507,7 @@
             <!-- Step 3: Existential — Risk -->
             <div class="diag-step" data-step="3">
                 <div class="diag-card">
-                    <h2>3. Existential Threats — Risk</h2>
+                    <h2>3. Existential Resistances — Risk</h2>
                     <p>These are binary below a threshold: if not adequately addressed, the market <strong>cannot
                             function at all</strong>.</p>
 
@@ -602,7 +602,7 @@
             <!-- Step 4: Trust & Regulation -->
             <div class="diag-step" data-step="4">
                 <div class="diag-card">
-                    <h2>4. Existential Threats — Trust & Regulation</h2>
+                    <h2>4. Existential Resistances — Trust & Regulation</h2>
 
                     <h3>Trust</h3>
                     <div class="diag-q">
@@ -721,7 +721,7 @@
             <!-- Step 5: Complexity & Distance -->
             <div class="diag-step" data-step="5">
                 <div class="diag-card">
-                    <h2>5. Resistance — Complexity & Distance</h2>
+                    <h2>5. Operational Resistances — Complexity & Distance</h2>
                     <p>These don't prevent all transactions, but they reduce efficiency and thickness.</p>
 
                     <h3>Offering Complexity</h3>
@@ -865,7 +865,7 @@
             <!-- Step 6: Opacity, Cognition, Fulfillment & Fragmentation -->
             <div class="diag-step" data-step="6">
                 <div class="diag-card">
-                    <h2>6. Resistance — Opacity, Cognition, Fulfillment & Fragmentation</h2>
+                    <h2>6. Operational Resistances — Opacity, Cognition, Fulfillment & Fragmentation</h2>
 
                     <h3>Opacity</h3>
                     <div class="diag-q">
@@ -942,7 +942,7 @@
                         </select>
                     </div>
 
-                    <h3>Fulfillment & Settlement</h3>
+                    <h3>Fulfillment</h3>
                     <div class="diag-q">
                         <label><strong>Physical goods:</strong> Are there cold chain, perishability, or shipping radius
                             constraints?</label>
@@ -1007,10 +1007,10 @@
             <div class="diag-step" data-step="7">
                 <div class="diag-card">
                     <h2>7. The Cold Start Problem</h2>
-                    <p>The chicken-and-egg challenge of getting both sides of the market activated simultaneously.</p>
+                    <p>The chicken-and-egg problem of getting both sides of the market activated simultaneously.</p>
 
                     <div class="diag-q">
-                        <label><strong>How severe is the cold start challenge for this market?</strong></label>
+                        <label><strong>How severe is cold start in this market?</strong></label>
                         <select id="q-cold-start">
                             <option value="">Select...</option>
                             <option value="na">Not applicable — existing relationships, not building a new platform
@@ -1353,12 +1353,12 @@
                 </div>`;
             }
 
-            h += '<h3 style="color:#fff;margin-top:var(--space-lg);">Challenge Assessment</h3><div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;"><thead><tr style="border-bottom:1px solid var(--glass-border);"><th style="text-align:left;padding:.75rem;color:var(--dp-muted);font-size:.8125rem;text-transform:uppercase;letter-spacing:.03em;">Dimension</th><th style="text-align:left;padding:.75rem;color:var(--dp-muted);font-size:.8125rem;text-transform:uppercase;letter-spacing:.03em;">Severity</th><th style="text-align:left;padding:.75rem;color:var(--dp-muted);font-size:.8125rem;text-transform:uppercase;letter-spacing:.03em;">Suggested Interventions</th></tr></thead><tbody>';
+            h += '<h3 style="color:#fff;margin-top:var(--space-lg);">Resistance Assessment</h3><div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:.9375rem;"><thead><tr style="border-bottom:1px solid var(--glass-border);"><th style="text-align:left;padding:.75rem;color:var(--dp-muted);font-size:.8125rem;text-transform:uppercase;letter-spacing:.03em;">Dimension</th><th style="text-align:left;padding:.75rem;color:var(--dp-muted);font-size:.8125rem;text-transform:uppercase;letter-spacing:.03em;">Severity</th><th style="text-align:left;padding:.75rem;color:var(--dp-muted);font-size:.8125rem;text-transform:uppercase;letter-spacing:.03em;">Suggested Interventions</th></tr></thead><tbody>';
             dims.forEach(d => { const show = d.severity !== 'None' && d.severity !== 'Low' && d.severity !== 'Not assessed'; h += '<tr style="border-bottom:1px solid rgba(255,255,255,.04);"><td style="padding:.75rem;color:#fff;font-weight:500;">' + d.label + '</td><td style="padding:.75rem;"><span class="severity-badge severity-' + d.severity.toLowerCase().replace(' ', '-') + '">' + d.severity + '</span></td><td style="padding:.75rem;color:var(--dp-silver);font-size:.875rem;">' + (show ? d.interventions : '\u2014') + '</td></tr>'; });
             h += '</tbody></table></div>';
             
-            if (dom.length) h += '<div style="margin-top:var(--space-lg);padding:1rem;background:rgba(239,68,68,.06);border:1px solid rgba(239,68,68,.15);border-radius:var(--radius-md);"><h4 style="color:#fca5a5;margin-bottom:.5rem;">\u26A0\uFE0F Dominant Challenges</h4><p style="color:var(--dp-silver);font-size:.9375rem;margin:0;">' + dom.map(d => '<strong>' + d.label + '</strong>').join(', ') + ' \u2014 these require priority attention and likely AI-driven engineering interventions.</p></div>';
-            if (arr === 'many-to-many' && par === 'O2O') h += '<div style="margin-top:var(--space-md);padding:1rem;background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.15);border-radius:var(--radius-md);"><h4 style="color:var(--dp-emerald);margin-bottom:.5rem;">\u2705 Good Fit for DeeperPoint Tools</h4><p style="color:var(--dp-silver);font-size:.9375rem;margin:0;">Your market profile (many-to-many, O2O) aligns with DeeperPoint\u2019s primary focus. The <a href="cosolvent.html" style="color:var(--dp-emerald);">MarketForge ecosystem</a> is designed for this challenge.</p></div>';
+            if (dom.length) h += '<div style="margin-top:var(--space-lg);padding:1rem;background:rgba(239,68,68,.06);border:1px solid rgba(239,68,68,.15);border-radius:var(--radius-md);"><h4 style="color:#fca5a5;margin-bottom:.5rem;">\u26A0\uFE0F Dominant Resistances</h4><p style="color:var(--dp-silver);font-size:.9375rem;margin:0;">' + dom.map(d => '<strong>' + d.label + '</strong>').join(', ') + ' \u2014 these require priority attention and likely AI-driven engineering interventions.</p></div>';
+            if (arr === 'many-to-many' && par === 'O2O') h += '<div style="margin-top:var(--space-md);padding:1rem;background:rgba(16,185,129,.06);border:1px solid rgba(16,185,129,.15);border-radius:var(--radius-md);"><h4 style="color:var(--dp-emerald);margin-bottom:.5rem;">\u2705 Good Fit for DeeperPoint Tools</h4><p style="color:var(--dp-silver);font-size:.9375rem;margin:0;">Your market profile (many-to-many, O2O) aligns with DeeperPoint\u2019s primary focus. The <a href="cosolvent.html" style="color:var(--dp-emerald);">MarketForge ecosystem</a> is designed for this kind of market.</p></div>';
             h += '<div style="margin-top:var(--space-lg);padding:1rem;background:rgba(139,92,246,.06);border:1px solid rgba(139,92,246,.15);border-radius:var(--radius-md);"><h4 style="color:var(--dp-violet);margin-bottom:.5rem;">\uD83D\uDCD6 Learn More</h4><p style="color:var(--dp-silver);font-size:.9375rem;margin:0;">See the <a href="whitepaper.html" style="color:var(--dp-violet);">whitepaper</a> for detailed explanations, or explore real-world applications on the <a href="testbeds.html" style="color:var(--dp-violet);">test beds</a> page.</p></div>';
             document.getElementById('summary-content').innerHTML = h;
             highestStep = TOTAL_STEPS;

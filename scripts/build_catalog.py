@@ -1090,8 +1090,20 @@ def loadBlogStory(blog_slug):
 _CARDS = None
 
 
+def withParents(slugs, cards):
+    """A named form (6a) also counts under its parent: put the parent's tag just before it."""
+    by_title = {c["title"]: slug for slug, c in cards.items()}
+    out = []
+    for slug in slugs:
+        parent = by_title.get((cards.get(slug) or {}).get("facet_of"))
+        for s in (parent, slug):
+            if s and s not in out:
+                out.append(s)
+    return out
+
+
 def challengesPanel(slugs):
-    """The idea's challenge tags (the `challenges:` list in its YAML), each linked to its card,
+    """The idea's resistance tags (the `challenges:` list in its YAML), each linked to its card,
     with the interventions the matrix rates against them. The interventions are read from
     cards/cards.json, never stored on the idea, so they cannot drift from the canon."""
     global _CARDS
@@ -1103,7 +1115,7 @@ def challengesPanel(slugs):
         _CARDS = {c["slug"]: c for c in cards}
     link = 'style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;"'
     chips, answers = [], []
-    for slug in slugs:
+    for slug in withParents(slugs, _CARDS):
         c = _CARDS.get(slug)
         if not c:
             continue
@@ -1117,11 +1129,11 @@ def challengesPanel(slugs):
         return ""
     return f"""
       <div class="panel-section">
-        <div class="panel-section__label">Challenges That Bind It</div>
+        <div class="panel-section__label">Resistances That Bind It</div>
         <p style="margin-bottom:0.5rem;">{"".join(chips)}</p>
         <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
         <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
-        {escHtml(", ".join(answers))}. Tagged by an AI model against the fifteen cards; most binding first.</p>
+        {escHtml(", ".join(answers))}. Tagged by an AI model against the resistance cards; most binding first.</p>
       </div>"""
 
 

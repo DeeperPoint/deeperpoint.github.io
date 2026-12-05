@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Intervention Matrix — DeeperPoint</title>
   <meta name="description"
-    content="Interactive matrix comparing how traditional and AI-powered engineering interventions address thin-market challenges. Click any cell to see the mechanism.">
+    content="Interactive matrix comparing how traditional and AI-powered engineering interventions address thin-market resistances. Click any cell to see the mechanism.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -471,18 +471,18 @@
 
   <section class="section" style="padding-top: calc(var(--nav-height, 80px) + var(--space-xl, 2rem));">
     <div class="im">
-      <h1>Thin Market Challenges and Responses</h1>
-      <p class="subtitle">How engineering interventions address thin-market challenges. Click any <strong>row
+      <h1>Thin Market Resistances and Responses</h1>
+      <p class="subtitle">How engineering interventions address thin-market resistances. Click any <strong>row
           header</strong> or <strong>column header</strong> for its definition. Click any <strong>cell</strong> to see
         how the mechanism works.</p>
 
       <!-- Reference banner -->
       <div style="margin: 0 0 1rem; padding: 0.75rem 1rem; background: rgba(78,202,139,0.06); border: 1px solid rgba(78,202,139,0.2); border-radius: 8px; font-size: 0.875rem; color: #8aa0b8;">
-        📎 This is the <strong style="color:#c0cee0;">full reference matrix</strong> &mdash; every challenge crossed
+        📎 This is the <strong style="color:#c0cee0;">full reference matrix</strong> &mdash; every resistance crossed
         with every intervention. For the guided version of this material, start at
         <a href="market-physics.html" style="color:#4eca8b;">Market Physics</a>, or take it one reason at a time
-        with the <a href="cards/index.html" style="color:#4eca8b;">fifteen cards</a>: one for each of the
-        fourteen challenges here, and one more for decision-process opacity, a facet of Opacity that has no row of its own.
+        with the <a href="cards/index.html" style="color:#4eca8b;">resistance cards</a>: one for each of the
+        fourteen resistances here, and one (6a) for Decision-Process Opacity, a named form of Opacity with no row of its own.
       </div>
 
       <!-- Thesis (spine) -->
@@ -504,12 +504,12 @@
       <!-- ══ TABLE A: Traditional Interventions ══ -->
       <h2><span class="badge badge-trad">Traditional</span> Traditional Responses</h2>
       <p class="table-subtitle">How conventional market engineering tools — standardization, brokers, market makers,
-        storage, co-location, and clearinghouses — address each thin-market challenge.</p>
+        storage, co-location, and clearinghouses — address each thin-market resistance.</p>
       <div class="table-wrap">
         <table id="trad-table">
           <thead>
             <tr>
-              <th class="ch">Challenge</th>
+              <th class="ch">Resistance</th>
               <th data-def="standardization">Standardization<span class="hint">click for definition</span></th>
               <th data-def="human-broker">Human Broker<span class="hint">click for definition</span></th>
               <th data-def="market-maker">Market Maker<span class="hint">click for definition</span></th>
@@ -522,7 +522,7 @@
           </thead>
           <tbody>
             <tr class="grp">
-              <td colspan="8" data-def="existential">Existential Challenges</td>
+              <td colspan="8" data-def="existential">Existential Resistances</td>
             </tr>
             <tr>
               <td class="ch-cell" data-def="risk">Risk</td>
@@ -575,7 +575,7 @@
               <td class="v" data-cell="inst-macro">Partially</td>
             </tr>
             <tr class="grp">
-              <td colspan="8" data-def="resistance">Resistance Challenges</td>
+              <td colspan="8" data-def="resistance">Operational Resistances</td>
             </tr>
             <tr>
               <td class="ch-cell" data-def="opacity">Opacity</td>
@@ -676,13 +676,13 @@
         <h2><span class="badge badge-ai">AI-Enabled</span> AI-Powered Interventions</h2>
         <p class="table-subtitle">How the seven AI-native interventions — semantic matching, confidential intermediation, input
           translation, persistent memory, AI-enabled aggregation, risk insulation and synthetic bootstrapping — address the
-          same fourteen challenges, often more broadly. Effects follow the canonical Intervention Matrix v4.0.</p>
+          same fourteen resistances, often more broadly. Effects follow the canonical Intervention Matrix v4.0.</p>
       </div>
       <div class="table-wrap">
         <table id="ai-table">
           <thead>
             <tr>
-              <th class="ch">Challenge</th>
+              <th class="ch">Resistance</th>
               <th data-def="ai-matching">AI Matching<span class="hint">click for definition</span></th>
               <th data-def="ai-intermediary">AI Trusted Intermediary<span class="hint">click for definition</span></th>
               <th data-def="ai-input">AI Input Translation<span class="hint">click for definition</span></th>
@@ -694,7 +694,7 @@
           </thead>
           <tbody>
             <tr class="grp">
-              <td colspan="8" data-def="existential">Existential Challenges</td>
+              <td colspan="8" data-def="existential">Existential Resistances</td>
             </tr>
             <tr>
               <td class="ch-cell" data-def="trust">Trust</td>
@@ -747,7 +747,7 @@
               <td class="n" data-cell="synth-macro">Neutral</td>
             </tr>
             <tr class="grp">
-              <td colspan="8" data-def="resistance">Resistance Challenges</td>
+              <td colspan="8" data-def="resistance">Operational Resistances</td>
             </tr>
             <tr>
               <td class="ch-cell" data-def="opacity">Opacity</td>
@@ -843,9 +843,9 @@
         </table>
       </div>
 
-      <div class="pattern"><strong>The pattern:</strong> AI interventions address more challenges simultaneously than
+      <div class="pattern"><strong>The pattern:</strong> AI interventions address more resistances simultaneously than
         any single traditional intervention, at lower marginal cost and higher scale. AI Memory in particular addresses
-        challenges — cold start, trust, temporal distance — that have been especially resistant to traditional
+        resistances — cold start, trust, temporal distance — that have been especially hard to traditional
         solutions.</div>
 
       <!-- Continue the story -->
@@ -869,23 +869,23 @@
 
     <script>
       const DEFS = {
-        // ── Challenge (row) definitions ──
-        "existential": { cat: "Category", badge: "tt-exist", title: "Existential Challenges", body: "These are threshold problems (Binary Gates). Below a critical level, the market cannot function at all — no amount of optimization helps." },
-        "resistance": { cat: "Category", badge: "tt-resist", title: "Resistance Challenges", body: "These are gradient forces. They do not prevent all transactions, but they reduce efficiency and thickness. The higher the resistance, the thinner the market." },
-        "risk": { cat: "Existential Challenge", badge: "tt-exist", title: "Risk", body: "The possibility that a transaction results in loss rather than gain. In thin markets, risk is amplified by fewer comparable transactions (making fair value assessment harder), limited counterparty options, and infrequent trading that prevents quick exit from bad positions. This produces the liquidity premium: participants demand better prices because they cannot exit quickly. Risk is binary below a threshold — if participants perceive unacceptable risk, they exit regardless of potential profit." },
-        "trust": { cat: "Existential Challenge", badge: "tt-exist", title: "Trust", body: "Whether participants feel secure enough to engage. Thin markets lack the repeated interactions that naturally build trust in thick markets. The chicken-and-egg problem applies: trades do not happen without trust, but trust does not develop without successful trades. In O2O and professional-services markets, trust has an additional dimension — can the marketplace be trusted with confidential information? Without it, participants either avoid the platform or share so little that matching becomes impossible." },
-        "regulatory": { cat: "Existential Challenge", badge: "tt-exist", title: "Regulatory Friction", body: "Legal and institutional frameworks that fragment or entirely prevent market formation. Fragmentation occurs through securities law, data sovereignty rules (e.g., GDPR), professional licensing restrictions, tariffs and trade sanctions, capital controls, and incompatible product standards. Beyond formal regulation, institutional context matters: reliability of contract enforcement, corruption levels, banking infrastructure, and cultural norms around commerce. A market that appears globally thick may actually be many legally separated thin markets." },
-        "opacity": { cat: "Resistance Challenge", badge: "tt-resist", title: "Opacity", body: "All the ways information is hidden, distorted, or costly to obtain. Includes search friction (how hard it is to find the right match), inspection and verification costs, strategic information withholding (buyers hiding budgets; sellers hiding capacity), and bargaining costs. High opacity creates the classic \"market for lemons\" dynamic: buyers assume average quality, price accordingly, and good sellers exit." },
-        "geo-distance": { cat: "Resistance Challenge", badge: "tt-resist", title: "Geographic Distance", body: "How far apart counterparties are in physical or virtual space. Transportation costs create natural market boundaries. Communication friction persists even when delivery is digital, because geographic distance correlates with language differences, cultural norms, and legal systems. For digital goods, physical distance collapses but is replaced by virtual distance: platform fragmentation, data sovereignty, payment system incompatibilities, and standards mismatches." },
-        "temporal": { cat: "Resistance Challenge", badge: "tt-resist", title: "Temporal Distance", body: "The time gap between when one party is ready to transact and when a suitable counterparty is available. Operates at multiple scales — hours to days (time-zone differences), weeks to months (project cycles, seasonal production), and years (capital projects, career markets). For services there is no inventory buffer: capacity is consumed at delivery and cannot be stockpiled, making temporal distance a fundamentally harder problem for service markets." },
-        "complexity": { cat: "Resistance Challenge", badge: "tt-resist", title: "Offering Complexity", body: "How many distinct details matter for each offering. High complexity fragments markets: if every item is unique, there is no single market but millions of micro-markets. Complexity also raises cognitive load on buyers. Historically, the only solution was standardization — sacrificing nuance to pool liquidity — creating an unavoidable tradeoff between thickness and relevance. AI is the first intervention capable of resolving this tradeoff." },
-        "cold-start": { cat: "Resistance Challenge", badge: "tt-resist", title: "Cold Start", body: "The chicken-and-egg problem that plagues every new marketplace: buyers are needed to attract sellers, and sellers are needed to attract buyers. In thin markets this is especially acute because natural participant density is already low. The cold start is most severe in many-to-many markets where both sides must reach critical mass simultaneously — a structural coordination failure, not merely a marketing challenge." },
-        "cognitive": { cat: "Resistance Challenge", badge: "tt-resist", title: "Cognitive Bandwidth", body: "The human limits on processing complex information. Classical economics assumes infinite processing power; real participants experience choice overload. Too much apparent thickness can cause market failure: a dating app with millions of profiles or a supermarket with fifty jam varieties can paralyze decision-making. Curated marketplaces often outperform open ones precisely because they respect these limits." },
-        "fulfillment": { cat: "Resistance Challenge", badge: "tt-resist", title: "Fulfillment", body: "The physical and logistical obstacles to delivering goods and services once a match is made. For physical goods, the economic shipping radius defines natural market boundaries (ready-mix concrete: under 30 km; semiconductors: global). Cold chain and perishable logistics affect what markets are even possible. For services, fulfillment constraints are primarily temporal: provider availability and scheduling coordination replace the spatial constraints of physical goods." },
-        "fragmentation": { cat: "Resistance Challenge", badge: "tt-resist", title: "Participant Fragmentation", body: "The condition where individual market participants are too small to meet minimum commercial thresholds for trading, logistics, or financing. Even if a perfect match exists conceptually, the sheer lack of scale prevents the transaction. This forces participants into dependency on extractive middlemen who pool volume but capture most of the margin." },
-        "geopolitical": { cat: "Existential Challenge", badge: "tt-exist", title: "Geopolitical & Trade Volatility", body: "The risk of sudden, systemic disruptions to specific trade corridors. This includes tariff adjustments, trade wars, customs border processing delays, and transportation route blocks (e.g., shipping canal closures). Even when buyers and sellers agree on price and fit, high geopolitical volatility triggers a massive Option Value of Delay where participants choose to hoard capital rather than risk corridor lockouts." },
-        "macro-fx": { cat: "Existential Challenge", badge: "tt-exist", title: "Macro & FX Exposure", body: "The exposure of transaction margins to macroeconomic shifts over the fulfillment window. Key vectors include extreme exchange rate (FX) fluctuations and sudden spikes in raw input commodity costs (e.g., steel, energy, grain). In markets with long contract-to-fulfillment lead times, macro volatility can completely wipe out corporate profit margins before settlement, freezing long-term deal-making." },
-        "tech-obsolescence": { cat: "Resistance Challenge", badge: "tt-resist", title: "Technological Obsolescence", body: "The risk that a purchased solution, asset, or integration will be rendered economically obsolete by a newer alternative before its capital costs are recovered. Driven by extremely rapid technology cycles and framework/API churn, a high pace of technological obsolescence prevents buyers from making relationship-specific custom investments (high asset specificity), paralyzing long-term tech procurement." },
+        // ── Resistance (row) definitions ──
+        "existential": { cat: "Category", badge: "tt-exist", title: "Existential Resistances", body: "These are threshold problems (Binary Gates). Below a critical level, the market cannot function at all — no amount of optimization helps." },
+        "resistance": { cat: "Category", badge: "tt-resist", title: "Operational Resistances", body: "These are gradient forces. They do not prevent all transactions, but they reduce efficiency and thickness. The higher the resistance, the thinner the market." },
+        "risk": { cat: "Existential Resistance", badge: "tt-exist", title: "Risk", body: "The possibility that a transaction results in loss rather than gain. In thin markets, risk is amplified by fewer comparable transactions (making fair value assessment harder), limited counterparty options, and infrequent trading that prevents quick exit from bad positions. This produces the liquidity premium: participants demand better prices because they cannot exit quickly. Risk is binary below a threshold — if participants perceive unacceptable risk, they exit regardless of potential profit." },
+        "trust": { cat: "Existential Resistance", badge: "tt-exist", title: "Trust", body: "Whether participants feel secure enough to engage. Thin markets lack the repeated interactions that naturally build trust in thick markets. The chicken-and-egg problem applies: trades do not happen without trust, but trust does not develop without successful trades. In O2O and professional-services markets, trust has an additional dimension — can the marketplace be trusted with confidential information? Without it, participants either avoid the platform or share so little that matching becomes impossible." },
+        "regulatory": { cat: "Existential Resistance", badge: "tt-exist", title: "Regulatory Friction", body: "Legal and institutional frameworks that fragment or entirely prevent market formation. Fragmentation occurs through securities law, data sovereignty rules (e.g., GDPR), professional licensing restrictions, tariffs and trade sanctions, capital controls, and incompatible product standards. Beyond formal regulation, institutional context matters: reliability of contract enforcement, corruption levels, banking infrastructure, and cultural norms around commerce. A market that appears globally thick may actually be many legally separated thin markets." },
+        "opacity": { cat: "Operational Resistance", badge: "tt-resist", title: "Opacity", body: "All the ways information is hidden, distorted, or costly to obtain. Includes search friction (how hard it is to find the right match), inspection and verification costs, strategic information withholding (buyers hiding budgets; sellers hiding capacity), and bargaining costs. High opacity creates the classic \"market for lemons\" dynamic: buyers assume average quality, price accordingly, and good sellers exit." },
+        "geo-distance": { cat: "Operational Resistance", badge: "tt-resist", title: "Geographic Distance", body: "How far apart counterparties are in physical or virtual space. Transportation costs create natural market boundaries. Communication friction persists even when delivery is digital, because geographic distance correlates with language differences, cultural norms, and legal systems. For digital goods, physical distance collapses but is replaced by virtual distance: platform fragmentation, data sovereignty, payment system incompatibilities, and standards mismatches." },
+        "temporal": { cat: "Operational Resistance", badge: "tt-resist", title: "Temporal Distance", body: "The time gap between when one party is ready to transact and when a suitable counterparty is available. Operates at multiple scales — hours to days (time-zone differences), weeks to months (project cycles, seasonal production), and years (capital projects, career markets). For services there is no inventory buffer: capacity is consumed at delivery and cannot be stockpiled, making temporal distance a fundamentally harder problem for service markets." },
+        "complexity": { cat: "Operational Resistance", badge: "tt-resist", title: "Offering Complexity", body: "How many distinct details matter for each offering. High complexity fragments markets: if every item is unique, there is no single market but millions of micro-markets. Complexity also raises cognitive load on buyers. Historically, the only solution was standardization — sacrificing nuance to pool liquidity — creating an unavoidable tradeoff between thickness and relevance. AI is the first intervention capable of resolving this tradeoff." },
+        "cold-start": { cat: "Operational Resistance", badge: "tt-resist", title: "Cold Start", body: "The chicken-and-egg problem that plagues every new marketplace: buyers are needed to attract sellers, and sellers are needed to attract buyers. In thin markets this is especially acute because natural participant density is already low. The cold start is most severe in many-to-many markets where both sides must reach critical mass simultaneously — a structural coordination failure, not merely a marketing resistance." },
+        "cognitive": { cat: "Operational Resistance", badge: "tt-resist", title: "Cognitive Bandwidth", body: "The human limits on processing complex information. Classical economics assumes infinite processing power; real participants experience choice overload. Too much apparent thickness can cause market failure: a dating app with millions of profiles or a supermarket with fifty jam varieties can paralyze decision-making. Curated marketplaces often outperform open ones precisely because they respect these limits." },
+        "fulfillment": { cat: "Operational Resistance", badge: "tt-resist", title: "Fulfillment", body: "The physical and logistical obstacles to delivering goods and services once a match is made. For physical goods, the economic shipping radius defines natural market boundaries (ready-mix concrete: under 30 km; semiconductors: global). Cold chain and perishable logistics affect what markets are even possible. For services, fulfillment constraints are primarily temporal: provider availability and scheduling coordination replace the spatial constraints of physical goods." },
+        "fragmentation": { cat: "Operational Resistance", badge: "tt-resist", title: "Participant Fragmentation", body: "The condition where individual market participants are too small to meet minimum commercial thresholds for trading, logistics, or financing. Even if a perfect match exists conceptually, the sheer lack of scale prevents the transaction. This forces participants into dependency on extractive middlemen who pool volume but capture most of the margin." },
+        "geopolitical": { cat: "Existential Resistance", badge: "tt-exist", title: "Geopolitical & Trade Volatility", body: "The risk of sudden, systemic disruptions to specific trade corridors. This includes tariff adjustments, trade wars, customs border processing delays, and transportation route blocks (e.g., shipping canal closures). Even when buyers and sellers agree on price and fit, high geopolitical volatility triggers a massive Option Value of Delay where participants choose to hoard capital rather than risk corridor lockouts." },
+        "macro-fx": { cat: "Existential Resistance", badge: "tt-exist", title: "Macro & FX Exposure", body: "The exposure of transaction margins to macroeconomic shifts over the fulfillment window. Key vectors include extreme exchange rate (FX) fluctuations and sudden spikes in raw input commodity costs (e.g., steel, energy, grain). In markets with long contract-to-fulfillment lead times, macro volatility can completely wipe out corporate profit margins before settlement, freezing long-term deal-making." },
+        "tech-obsolescence": { cat: "Operational Resistance", badge: "tt-resist", title: "Technological Obsolescence", body: "The risk that a purchased solution, asset, or integration will be rendered economically obsolete by a newer alternative before its capital costs are recovered. Driven by extremely rapid technology cycles and framework/API churn, a high pace of technological obsolescence prevents buyers from making relationship-specific custom investments (high asset specificity), paralyzing long-term tech procurement." },
         // ── Intervention (column) definitions ──
         "standardization": { cat: "Traditional", badge: "tt-trad", title: "Standardization", body: "Forcing heterogeneous goods into standard categories to create fungibility — the property that makes one unit interchangeable with another. Standardization pools liquidity and enables other tools (market makers, futures, automated matching) to function. The tradeoff is lossy: nuance that matters to specific buyers is stripped away. This tension between thickness (standardization) and relevance (preserving uniqueness) defined marketplace design for centuries — until AI." },
         "human-broker": { cat: "Traditional", badge: "tt-trad", title: "Human Broker", body: "A trusted intermediary who builds long-term relationships with buyers and sellers, develops deep knowledge of inventory and needs, verifies quality through experience and reputation, and manually matches counterparties. Brokers capture value through commissions (typically 3–20%). Their primary limitation is scale: each broker has finite capacity, geographic reach, and — critically — when a broker retires, decades of accumulated market memory are lost." },
@@ -903,11 +903,11 @@
         "ai-synth": { cat: "AI-Enabled", badge: "tt-ai", title: "AI Synthetic Bootstrapping", body: "Generates realistic artificial participants — buyers, sellers, and intermediaries — from public data, domain schemas, and behavioral models, in order to populate a new marketplace before any real users join. Unlike AI Memory, which accumulates genuine transaction history, synthetic bootstrapping manufactures plausible artificial liquidity to: (1) prove to early sponsors and investors that the market's matching physics work before real capital is committed; (2) stress-test the matching engine and pricing dynamics in a controlled environment; and (3) seed credible activity on one side of the market to attract the other, converting the cold-start coordination failure into a solvable engineering problem. Synthetic profiles must always be strictly segregated from real participants. ClientSynth is DeeperPoint's implementation." }
       };
 
-      // ── Cell-level explanations: HOW each intervention addresses each challenge ──
+      // ── Cell-level explanations: HOW each intervention addresses each resistance ──
       const CELLS = {
         // ═══ TRADITIONAL INTERVENTIONS ═══
 
-        // Standardization × Challenges
+        // Standardization × Resistances
         "std-risk": { title: "Standardization → Risk", body: "Certified categories (Grade A wheat, AAA bonds) create accountability chains. If a graded product fails to meet its standard, the certifier's brand is at stake. Buyers can rely on the grade rather than independently verifying every transaction." },
         "std-trust": { title: "Standardization → Trust", body: "Shared vocabulary and grading systems create predictable expectations. Both parties know what 'Grade A' means, eliminating ambiguity and reducing the need to trust an individual counterparty's claims." },
         "std-reg": { title: "Standardization → Regulatory", body: "Standards can be designed to align with regulatory requirements — organic certification meets USDA/EU rules, ISO standards satisfy quality regulations. But standards can also conflict with local regulations or create barriers for non-certified participants." },
@@ -920,7 +920,7 @@
         "std-fulfill": { title: "Standardization → Fulfillment", body: "Standardized packaging, labeling, and handling requirements streamline logistics. The shipping container is the defining example: by standardizing the unit of transport, it made global shipping a commodity and dramatically lowered fulfillment costs." },
         "std-frag": { title: "Standardization → Participant Fragmentation", body: "Does not increase the size of individual participants or pool their volume." },
 
-        // Human Broker × Challenges
+        // Human Broker × Resistances
         "broker-risk": { title: "Human Broker → Risk", body: "Brokers stake their personal reputation on every deal they facilitate. A broker who connects a buyer with a bad seller loses future business. This creates a powerful incentive to pre-screen counterparties and only facilitate deals likely to succeed." },
         "broker-trust": { title: "Human Broker → Trust", body: "Long-term relationships are the broker's core asset. A grain broker who has worked with the same farmers for 15 years can vouch for their reliability in ways no database can. Trust transfers from the broker to the counterparty." },
         "broker-reg": { title: "Human Broker → Regulatory", body: "Experienced brokers develop deep expertise in the regulatory landscape of their niche — which certifications matter, which customs procedures apply, which jurisdictions have compatible rules. They navigate complexity that would overwhelm individual participants." },
@@ -933,7 +933,7 @@
         "broker-fulfill": { title: "Human Broker → Fulfillment", body: "Brokers coordinate logistics between parties — arranging shipping, scheduling delivery windows, resolving customs paperwork. They facilitate but do not fundamentally change the physical constraints of delivery." },
         "broker-frag": { title: "Human Broker → Participant Fragmentation", body: "Brokers can piece together multiple small orders manually, but this carries high transaction costs and doesn't fundamentally change the participants' scale." },
 
-        // Market Maker × Challenges
+        // Market Maker × Resistances
         "maker-risk": { title: "Market Maker → Risk", body: "Market makers do not reduce counterparty risk for the participants — they absorb it themselves. The market maker bears inventory risk (prices may move while they hold goods) and adverse selection risk (they may be trading against better-informed parties). For participants, the risk profile is unchanged." },
         "maker-trust": { title: "Market Maker → Trust", body: "Market makers provide a standing offer to buy or sell, but they do not vouch for counterparty reliability. Trust in the market maker's solvency matters, but the market maker does not build trust between end participants." },
         "maker-reg": { title: "Market Maker → Regulatory", body: "Operating as a market maker typically requires licensing and regulatory compliance — securities registration, capital adequacy requirements, reporting obligations. The intervention itself creates a regulatory burden." },
@@ -946,7 +946,7 @@
         "maker-fulfill": { title: "Market Maker → Fulfillment", body: "Market makers hold physical or financial inventory, providing immediate delivery from their stock. This eliminates the wait for a natural seller to deliver but ties up capital in holding goods." },
         "maker-frag": { title: "Market Maker → Participant Fragmentation", body: "Market makers may buy from small participants, acting as the aggregator themselves, but they capture the margin in doing so rather than empowering the participants." },
 
-        // Futures/Storage × Challenges
+        // Futures/Storage × Resistances
         "fut-risk": { title: "Futures/Storage → Risk", body: "Futures contracts allow participants to hedge against price movements. A farmer locks in next year's price today, eliminating the risk that prices drop between planting and harvest. The risk is transferred to speculators who are willing to bear it in exchange for potential profit." },
         "fut-trust": { title: "Futures/Storage → Trust", body: "Futures exchanges operate through clearinghouses that guarantee both sides of every contract. This institutional guarantee substitutes for interpersonal trust — you do not need to trust your counterparty because the exchange guarantees performance." },
         "fut-reg": { title: "Futures/Storage → Regulatory", body: "Futures markets are among the most heavily regulated financial instruments. Operating a futures exchange requires government authorization, margin requirements, position limits, and extensive reporting. The regulatory infrastructure is substantial." },
@@ -959,7 +959,7 @@
         "fut-fulfill": { title: "Futures/Storage → Fulfillment", body: "Storage infrastructure physically holds goods between production and consumption. Grain elevators, warehouses, and cold chains are the literal mechanism by which temporal distance is bridged for physical products. Storage is a fulfillment intervention." },
         "fut-frag": { title: "Futures/Storage → Participant Fragmentation", body: "Does not pool sub-scale participants." },
 
-        // Geographic Concentration × Challenges
+        // Geographic Concentration × Resistances
         "geo-risk": { title: "Geographic Concentration → Risk", body: "When participants trade repeatedly at the same location — the same trade fair, the same market square — they develop reputations. Cheaters are identified and excluded. Reputation effects reduce risk, but only within the concentrated community." },
         "geo-trust": { title: "Geographic Concentration → Trust", body: "Repeated face-to-face interaction at the same location builds personal relationships. A carpet dealer at the Grand Bazaar who has traded from the same stall for 20 years carries enormous trust capital — earned through thousands of visible transactions." },
         "geo-reg": { title: "Geographic Concentration → Regulatory", body: "Concentrating activity within a single jurisdiction simplifies regulatory compliance — one set of rules applies. But it also means the market is subject to that jurisdiction's specific regulations, which may not align with participants from elsewhere." },
@@ -972,7 +972,7 @@
         "geo-fulfill": { title: "Geographic Concentration → Fulfillment", body: "Co-locating goods simplifies logistics — delivery distances shrink to walking distance within the venue or cluster. Industry clusters (like Dalton, Georgia for carpets) benefit from shared logistics infrastructure that emerges naturally from geographic density." },
         "geo-frag": { title: "Geographic Concentration → Participant Fragmentation", body: "Physical co-location makes it easier for small participants to be found, but does not group their offerings together for scale." },
 
-        // Clearinghouse/Escrow × Challenges
+        // Clearinghouse/Escrow × Resistances
         "clear-risk": { title: "Clearinghouse → Risk", body: "This is the clearinghouse's defining function. By guaranteeing both sides of every transaction, it eliminates counterparty risk entirely. The buyer does not need to worry whether the seller will deliver; the clearinghouse guarantees it. This is the strongest risk reduction mechanism in traditional market engineering." },
         "clear-trust": { title: "Clearinghouse → Trust", body: "Institutional guarantee substitutes for interpersonal trust. Participants do not need to trust each other — they only need to trust the clearinghouse. Letters of credit serve the same function in international trade: a bank's guarantee replaces the need for the buyer and seller to know each other." },
         "clear-reg": { title: "Clearinghouse → Regulatory", body: "Clearinghouses themselves require regulatory approval and ongoing supervision. Capital adequacy, risk management, reporting requirements, and governance standards must be met. The regulatory infrastructure needed to operate a clearinghouse is substantial." },
@@ -985,7 +985,7 @@
         "clear-fulfill": { title: "Clearinghouse → Fulfillment", body: "Clearinghouses guarantee that settlement occurs — payment is made, goods are delivered as contracted. They enforce the terms of the deal. For financial instruments, settlement is the fulfillment. For physical goods, the clearinghouse guarantees financial settlement while physical delivery logistics remain separate." },
         "clear-frag": { title: "Clearinghouse → Participant Fragmentation", body: "Neutral." },
 
-        // Institutional Aggregation × Challenges
+        // Institutional Aggregation × Resistances
         "inst-risk": { title: "Institutional Aggregation → Risk", body: "Spreads risk across the collective pool, protecting individuals from catastrophic failure on single transactions." },
         "inst-trust": { title: "Institutional Aggregation → Trust", body: "Creates a formal entity that buyers can trust with its own brand and governance structure, rather than relying on individual small producers." },
         "inst-reg": { title: "Institutional Aggregation → Regulatory", body: "Pools compliance costs. The cooperative can hire the experts needed to navigate certifications that would bankrupt an individual." },
@@ -1000,7 +1000,7 @@
 
         // ═══ AI INTERVENTIONS (effects and mechanisms from the canonical Intervention Matrix v4.0) ═══
 
-        // AI Matching × Challenges
+        // AI Matching × Resistances
         "match-trust": { title: "AI Matching → Trust", body: "Lowers. Transparent matching criteria build trust in the platform." },
         "match-risk": { title: "AI Matching → Risk", body: "Neutral. Matching finds counterparties but does not reduce transaction risk." },
         "match-reg": { title: "AI Matching → Regulatory Friction", body: "Lowers. Maintains separate matching rules per jurisdiction." },
@@ -1016,7 +1016,7 @@
         "match-frag": { title: "AI Matching → Participant Fragmentation", body: "Partially. Matches small buyers with sellers willing to do small runs, though doesn't directly pool volume." },
         "match-tech": { title: "AI Matching → Technological Obsolescence", body: "Neutral. Does not prevent asset depreciation." },
 
-        // AI Trusted Intermediary × Challenges
+        // AI Trusted Intermediary × Resistances
         "interm-trust": { title: "AI Trusted Intermediary → Trust", body: "Strongest. Breaks the strategic information withholding deadlock — both sides share confidentially, AI determines fit." },
         "interm-risk": { title: "AI Trusted Intermediary → Risk", body: "Lowers. Holds confidential performance data; assesses counterparty risk behind a confidentiality wall." },
         "interm-reg": { title: "AI Trusted Intermediary → Regulatory Friction", body: "Lowers. Compartmentalizes information by jurisdiction; enforces disclosure rules automatically." },
@@ -1032,7 +1032,7 @@
         "interm-frag": { title: "AI Trusted Intermediary → Participant Fragmentation", body: "Lowers. Enables confidential multi-party negotiations to form syndicates without revealing strategy." },
         "interm-tech": { title: "AI Trusted Intermediary → Technological Obsolescence", body: "Neutral. Does not affect technology cycles." },
 
-        // AI Input Translation × Challenges
+        // AI Input Translation × Resistances
         "input-trust": { title: "AI Input Translation → Trust", body: "Neutral. About access, not credibility." },
         "input-risk": { title: "AI Input Translation → Risk", body: "Neutral. Converts unstructured information to structured data; does not verify truthfulness." },
         "input-reg": { title: "AI Input Translation → Regulatory Friction", body: "Lowers. Translates compliance requirements; extracts compliance attributes from uploaded documentation via schema-guided extraction." },
@@ -1048,7 +1048,7 @@
         "input-frag": { title: "AI Input Translation → Participant Fragmentation", body: "Neutral. Facilitates onboarding but does not group participants." },
         "input-tech": { title: "AI Input Translation → Technological Obsolescence", body: "Neutral. Does not affect technology churn." },
 
-        // AI Memory × Challenges
+        // AI Memory × Resistances
         "mem-trust": { title: "AI Memory → Trust", body: "Strongest. Trust-as-a-Service: evidence-based trust scores from accumulated transaction history." },
         "mem-risk": { title: "AI Memory → Risk", body: "Lowers. Maintains verified performance dossiers — 200 tracked transactions beats one self-reported reference." },
         "mem-reg": { title: "AI Memory → Regulatory Friction", body: "Lowers. Tracks compliance history across jurisdictions; compliance memory persists." },
@@ -1064,7 +1064,7 @@
         "mem-frag": { title: "AI Memory → Participant Fragmentation", body: "Partially. Remembers historical patterns to predict which small participants naturally align." },
         "mem-tech": { title: "AI Memory → Technological Obsolescence", body: "Supporting. Tracks asset deprecation cycles and usage performance over time." },
 
-        // AI-Enabled Aggregation × Challenges
+        // AI-Enabled Aggregation × Resistances
         "agg-trust": { title: "AI-Enabled Aggregation → Trust", body: "Neutral. Requires baseline trust among the grouped participants." },
         "agg-risk": { title: "AI-Enabled Aggregation → Risk", body: "Lowers. Shared risk through collective group size; better terms achieved through volume." },
         "agg-reg": { title: "AI-Enabled Aggregation → Regulatory Friction", body: "Lowers. Spreads compliance costs across the aggregate group." },
@@ -1080,7 +1080,7 @@
         "agg-frag": { title: "AI-Enabled Aggregation → Participant Fragmentation", body: "Strongest. Directly resolves sub-scale size by fabricating fluid, on-demand collective counterparties." },
         "agg-tech": { title: "AI-Enabled Aggregation → Technological Obsolescence", body: "Neutral. Does not affect technology cycles." },
 
-        // AI Risk Insulation × Challenges
+        // AI Risk Insulation × Resistances
         "risk-trust": { title: "AI Risk Insulation → Trust", body: "Supporting. Programmatic escrow and clear dynamic contract triggers build structural transaction confidence." },
         "risk-risk": { title: "AI Risk Insulation → Risk", body: "Strongest. Dynamically hedges and mitigates transaction loss through currency collars and pricing caps." },
         "risk-reg": { title: "AI Risk Insulation → Regulatory Friction", body: "Strongest. Integrates with regulatory registries (oracles) to trigger automatic fallbacks or compliant exit clauses." },
@@ -1096,7 +1096,7 @@
         "risk-frag": { title: "AI Risk Insulation → Participant Fragmentation", body: "Supporting. Allows aggregated groups to pool and hedge their risk collectively." },
         "risk-tech": { title: "AI Risk Insulation → Technological Obsolescence", body: "Strongest. Mitigates obsolescence risk by factoring asset salvage values and depreciation cycles into contract options." },
 
-        // AI Synthetic Bootstrapping × Challenges
+        // AI Synthetic Bootstrapping × Resistances
         "synth-trust": { title: "AI Synthetic Bootstrapping → Trust", body: "Neutral. Artificial profiles cannot generate genuine trust signals." },
         "synth-risk": { title: "AI Synthetic Bootstrapping → Risk", body: "Neutral. Synthetic participants reveal matching logic but cannot reduce real risk." },
         "synth-reg": { title: "AI Synthetic Bootstrapping → Regulatory Friction", body: "Neutral. Operates in a test environment; regulatory constraints are simulated." },
@@ -1112,7 +1112,7 @@
         "synth-frag": { title: "AI Synthetic Bootstrapping → Participant Fragmentation", body: "Partially. Models synthetic aggregated groups to stress-test collective volumes." },
         "synth-tech": { title: "AI Synthetic Bootstrapping → Technological Obsolescence", body: "Neutral. Does not affect technology churn." },
 
-        // ═══ TRADITIONAL INTERVENTIONS × EXOGENOUS CHALLENGES (the former EMU row, now one row per challenge) ═══
+        // ═══ TRADITIONAL INTERVENTIONS × EXOGENOUS Resistances (the former EMU row, now one row per resistance) ═══
         "std-geopol": { title: "Standardization → Geopolitical & Trade Volatility", body: "Standardizing compliance documents simplifies cross-border paperwork but does not insulate margins from tariff or FX shocks." },
         "std-macro": { title: "Standardization → Macro & FX Exposure", body: "Standardizing compliance documents simplifies cross-border paperwork but does not insulate margins from tariff or FX shocks." },
         "std-tech": { title: "Standardization → Technological Obsolescence", body: "Neutral. No traditional market tool addresses obsolescence directly: buyers lease, buy the proven generation late, or wait, and each of those fails once the customer wants the newer generation." },
