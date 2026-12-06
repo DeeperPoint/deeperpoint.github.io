@@ -196,6 +196,11 @@ The validation build runs on a Thursday. Priya schedules it between a Tuesday ae
 
 The 10-unit validation set passes. OrthoFlow's quality engineer accepts the documentation package. Production starts the following month.
 
+<figure class="blog-figure">
+  <img src="../images/blog/machine-between-shifts-strip.jpg" alt="Four panels: a woman in a teal work jacket walks past two idle metal 3D printers at dusk; a bearded man fits a white plastic guide onto a knee-bone model in a bright lab; the woman shows a powder canister to an older woman taking notes in a binder; the woman holds a build plate of grey titanium parts while the man leans in to look." loading="lazy">
+  <figcaption>AI-generated illustration, four panels. Top left: Hamilton, evening; Priya passes Arcline's idle metal printers. Top right: Waterloo; Mehdi checks a plastic prototype of the cutting guide he cannot get made in titanium. Bottom left: OrthoFlow's quality engineer audits Arcline's powder lots. Bottom right: the validation build, titanium guides still on the build plate.</figcaption>
+</figure>
+
 ---
 
 ### 6. What Makes This a Shadow Capacity Story
