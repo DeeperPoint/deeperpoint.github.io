@@ -318,10 +318,7 @@ PAGE_HEAD = """<!-- Copyright (c) 2026 Mustafa Uzumeri. All rights reserved. -->
       font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
       color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .cat-lead__num {
-      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
-      letter-spacing: -.02em; margin-bottom: .35rem;
-    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
@@ -405,7 +402,6 @@ PAGE_HEAD = """<!-- Copyright (c) 2026 Mustafa Uzumeri. All rights reserved. -->
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
-      .cat-lead__num { font-size: 3.6rem; }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
