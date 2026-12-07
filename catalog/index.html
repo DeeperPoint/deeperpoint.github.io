@@ -237,6 +237,12 @@
       font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
     .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
 
     /* --- Lead number --- */
     .cat-lead {
@@ -381,42 +387,34 @@
         ideas for thin markets that nobody has built yet, across <strong>29 sectors</strong>
       </p>
       <p class="cat-desc">
-        Each entry is an idea: a thin market that the right matching infrastructure could open up.
-        Any single idea can be argued with. The point is how many plausible ones there are, across
-        unrelated sectors, places and kinds of participant. Click a title to read its story.
+        Each comes with a story of how the same design could open that market up.
+        Click a title to read it.
       </p>
-      <p class="idea-note" style="max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left;">
-        <strong>These are ideas, not built markets.</strong> None of the marketplaces described here
-        exists yet. The story attached to each idea is fiction: its people and firms are invented to
-        show how a match could work, and the market figures are estimates.
-      </p>
-      <p class="idea-note" style="max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left;">
-        <strong>Why ideas, and so many of them?</strong> The best evidence for this approach would be a
-        collection of working, commercial marketplaces built with it. Assembling that would be costly
-        and would take years. Working the approach through hundreds of different markets on paper was
-        the method we could afford now: a low-cost way to set one design against many unrelated
-        sectors, each idea set out in enough detail to be argued with.
-      </p>
-      <details class="more" id="how-made" style="max-width: 60rem; margin: 0 auto 1.5rem; text-align: left;">
-        <summary>How these ideas were made, and what they are evidence of</summary>
-        <div class="more__body">
-          <div class="story-body">
-            <p>Two pieces of general work came first, for all markets at once:</p>
-            <ol style="padding-left: 1.25rem; margin-bottom: 1rem;">
-              <li>An analysis of <a href="../market-physics.html">market physics</a>: the resistances that keep willing buyers and sellers from dealing.</li>
-              <li>One <a href="../platform.html">design for a system</a> that applies AI to reduce those resistances. Parts of it are built and parts are planned.</li>
-            </ol>
-            <p>Then, for the catalog:</p>
-            <ol start="3" style="padding-left: 1.25rem; margin-bottom: 1rem;">
-              <li>An AI model was asked to examine a general market setting and pick out thin markets in it that looked interesting.</li>
-              <li>Working from the analysis and the design, it wrote a story of how activity in that market might play out if the design were applied.</li>
-              <li>This was repeated across a large number and variety of settings. Every story assumes the same design.</li>
-            </ol>
-            <p><strong>What this is evidence of.</strong> There is one design, and all 274 stories assume it. If a reasonable number of stories hold up under scrutiny from users who know those markets, that would be a plausible reason to believe that the design is generalizable. It is evidence, not proof. The stories have not yet had that scrutiny in any systematic way: if you know one of these markets, <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
-            <p><strong>Limits.</strong> The stories use the whole design, planned parts included.</p>
-          </div>
-        </div>
-      </details>
+      <div class="idea-note idea-note--why" id="how-made">
+        <p><strong>Why a catalog of stories?</strong></p>
+        <p>Much of what DeeperPoint is building is new. Our diagnosis is that many different thin
+        markets, in unrelated sectors, are held back by the same set of
+        <a href="../market-physics.html">resistances</a>. Our <a href="../platform.html">design</a>
+        uses today&rsquo;s AI to reduce those resistances with one standard system.</p>
+        <p>That is hard to prove in the real world. Every new market starts cold: it has to recruit
+        both sides before it can show any results, and one working market would say little about the
+        rest. Our strategy is to conceive, design and mock up the system first. Until real markets can
+        be built, this long catalog of plausible stories is the best evidence we can assemble that the
+        diagnosis is valid and the design feasible. It comes from repeating a simple process:</p>
+        <ol>
+          <li>Pick a general setting where thin markets might be energized.</li>
+          <li>Ask an AI model to write a plausible story of how the design might work in one market there.</li>
+          <li>Repeat across many unrelated sectors, always with the same design.</li>
+          <li>Read the stories and judge how many are believable.</li>
+        </ol>
+        <p>If most of them ring true, the diagnosis and the design make sense across a wide range of
+        markets. That would not prove the design works, but it would give reason to hope that it might.</p>
+        <p>The stories are fiction. Their people and firms are invented, their market figures are
+        estimates, they assume the whole design including the parts not yet built, and none of these
+        marketplaces exists yet. The reading in step 4 has only begun, and people who know a market are
+        its best judges: if you know one of these,
+        <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
+      </div>
 
       <!-- Search -->
       <div class="cat-search-wrap">
@@ -3838,7 +3836,7 @@
     // -- Start: restore the reader's place when the address names an idea (catalog/#id) --
     var wanted = decodeURIComponent(location.hash.slice(1));
     var howMade = document.getElementById('how-made');
-    if (howMade && wanted === 'how-made') { howMade.open = true; howMade.scrollIntoView(); }
+    if (howMade && wanted === 'how-made') { howMade.scrollIntoView(); }
     var saved = null, asked = '';
     try { saved = JSON.parse(sessionStorage.getItem(STATE)); } catch (e) {}
     try { asked = new URLSearchParams(location.search).get('q') || ''; } catch (e) {}
