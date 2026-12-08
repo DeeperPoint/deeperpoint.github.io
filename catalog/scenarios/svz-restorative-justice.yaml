@@ -55,7 +55,7 @@ sponsor_opportunities:
 story:
   title: "The Seventy-Two Hours"
   status: published
-  summary: "Marcus is released from a federal institution on a Thursday. He has $200 in gate money, a phone with two days of data, no fixed address, a parole appointment on Monday, and no functional knowledge of which of Toronto's 200+ reintegration-relevant social services can actually help him in the next 72 hours. The system expects him to figure it out."
+  summary: "Marcus is released from a federal institution on a Thursday. He has $200 in gate money, a phone with two days of data, no fixed address, a parole appointment on Monday, and no working knowledge of which of Toronto's 200+ services relevant to his return can actually help him in the next 72 hours. The system expects him to figure it out. A reintegration navigation service, prepared with his case coordinator before release, texts him a first-week plan."
   characters:
     - "Marcus — recently released from federal institution, Toronto, Thursday morning"
     - "Carla — reintegration case coordinator, community organization, East Toronto"
@@ -65,49 +65,49 @@ story:
 
     Thursday morning. The gate opens.
 
-    Marcus has a health card that lapsed in 2021. An Ontario Works case file that was suspended when he was sentenced. A phone with a cracked screen and two days of data on a prepaid plan. $200 in gate money. He is due at his parole officer's office Monday morning at 9 AM. He does not have a fixed address.
+    Marcus has a health card that lapsed in 2021, an Ontario Works file suspended when he was sentenced, a phone with a cracked screen and two days of prepaid data, and $200 in gate money. He is due at his parole officer's office at 9 AM Monday. He has no fixed address.
 
-    His statutory release plan says: find housing, report to parole officer, do not associate with known criminals, seek employment. It does not say where to find housing that accepts people with his conviction type. It does not say that Ontario Works will take six to eight weeks to reinstate even though he is immediately eligible. It does not say that the RAAM clinic that provides walk-in addiction support has a two-week intake waitlist except on Tuesday mornings, when walk-in is available until capacity is reached.
+    His statutory release plan says: find housing, report to your parole officer, do not associate with known criminals, seek employment. It does not say where to find housing that accepts his conviction type. It does not say that Ontario Works will take six to eight weeks to reinstate his benefits though he is eligible at once, or that the RAAM clinic, which offers walk-in addiction treatment, has a two-week intake waitlist except on Tuesday mornings, when it takes walk-ins until it is full.
 
-    Toronto has more than 200 organizations that provide services relevant to Marcus's reintegration. He knows the names of three of them from other people he met inside. One has moved. One has a waitlist he cannot get on without a fixed address. One provides services to women only.
+    Toronto has more than 200 organizations with services relevant to Marcus's return. He knows the names of three, from people he met inside. One has moved. One has a waitlist he cannot join without a fixed address. One serves women only.
 
-    The social service system is not withholding services. The services exist. The system is simply not designed to route Marcus to the right ones, in the right order, within the 72-hour window that research consistently identifies as the highest-risk period for reincarceration.
+    The services exist. The system is simply not built to route Marcus to the right ones, in the right order, within the first 72 hours, which research consistently identifies as the period of highest risk of going back to prison.
 
-    The following is a fictional account of how a MarketForge-powered reintegration navigation platform changes this outcome.
+    The following is a fictional account of how a reintegration navigation service could change this outcome.
 
     ---
 
     ## Act B — The Story
 
-    **Carla** is a reintegration case coordinator at a community organization in East Toronto. She has a caseload of fourteen active files. Three months ago, her organization began using a reintegration navigation platform as part of a pilot program with the Correctional Service of Canada.
+    **Carla** is a reintegration case coordinator at a community organization in East Toronto, with fourteen active files. Three months ago her organization began using a reintegration navigation service in a pilot with the Correctional Service of Canada.
 
-    The platform was introduced to Marcus six weeks before his release. At a voluntary pre-release session, Marcus answered a structured intake: housing situation (no fixed address at release), priority needs (housing, Ontario Works reinstatement, addiction support continuation), conviction category (eligible for supported housing without restrictions), employment history (skilled trades — journeyman electrician, licensed in 2015, license lapsed). He reviewed and signed a data minimization consent: his information is used only for service matching, retained for 90 days, not shared with employers or housing providers without his explicit per-referral consent.
+    Marcus met the service six weeks before his release, at a voluntary pre-release session, where he answered a structured intake: no fixed address at release; housing, Ontario Works reinstatement and continued addiction support as priorities; a conviction category eligible for supported housing without restrictions; skilled trades, a journeyman electrician licensed in 2015 whose licence has lapsed. He read and signed a consent that limits his data: used only to match him with services, kept for 90 days, and shared with an employer or housing provider only with his consent for each referral.
 
     ---
 
-    The platform's CommonContext layer indexed, in the six weeks before Marcus's release:
-    - Transitional housing availability in East Toronto accepting his conviction category (two vacancies at Thursday release date)
-    - Ontario Works expedited reinstatement process for individuals released from federal institutions (possible to initiate pre-release; Carla can file the pre-authorization three weeks before release)
-    - RAAM clinic Tuesday walk-in access (no waitlist required)
-    - Legal Aid Ontario duty counsel availability for parole compliance questions
-    - Journeyman electrician licence reinstatement process through the Electrical Safety Authority (two-step process, $150 fee, possible within 30 days of release given active licence history)
+    In the six weeks before his release, the service gathered what he would need:
+    - transitional housing in East Toronto that accepts his conviction category (two vacancies on his release date)
+    - the expedited Ontario Works reinstatement for people leaving federal institutions, which Carla can start by filing a pre-authorization three weeks before release
+    - the RAAM clinic's Tuesday walk-in, with no waitlist
+    - Legal Aid Ontario duty counsel for questions about his parole conditions
+    - reinstating his electrician's licence through the Electrical Safety Authority (two steps, a $150 fee, possible within 30 days of release given his licence history)
 
-    At 9 AM Thursday — the moment Marcus is released — he receives a text message:
+    At 9 AM Thursday, the moment he is released, Marcus gets a text:
 
     *"Good morning, Marcus. Carla has prepared your first week plan. Text YES to receive it."*
 
-    He texts YES. He receives:
-    - Address of the transitional housing with a room available today; Carla has pre-notified the intake coordinator
-    - Ontario Works walk-in time at the nearest office that can process his reinstatement with the pre-authorization Carla filed
-    - RAAM clinic address and Tuesday walk-in hours
-    - Parole office address and Monday 9 AM confirmation
-    - ESA licence reinstatement link and the $150 fee (a community fund covers this for clients in the pilot)
+    He texts YES and receives:
+    - the address of transitional housing with a room free today, whose intake coordinator Carla has told to expect him
+    - a walk-in time at the nearest Ontario Works office that can process his reinstatement with the pre-authorization Carla filed
+    - the RAAM clinic's address and Tuesday walk-in hours
+    - the parole office address and confirmation of Monday at 9 AM
+    - the licence reinstatement link and the $150 fee, which a community fund covers for clients in the pilot
 
     ---
 
-    Marcus arrives at the transitional housing by noon. His Ontario Works file is active by Friday afternoon. He attends RAAM on Tuesday. He keeps his Monday parole appointment.
+    Marcus reaches the housing by noon, and his Ontario Works file is active by Friday afternoon. He keeps his Monday parole appointment and goes to RAAM on Tuesday.
 
-    At 90 days, Marcus has his electrician licence reinstated. He is employed within 60 days through the ban-the-box employer network.
+    Within 60 days he has a job through the ban-the-box employer network (employers who have dropped the criminal-record question from their applications), and at 90 days his electrician's licence is reinstated.
 
     He does not return to a federal institution.
 
@@ -115,12 +115,12 @@ story:
 
     ## Act C — Why This Market Stays Broken Without Infrastructure
 
-    The reintegration system is not broken because services don't exist. It is broken because the information and coordination required to access those services in the right order, within the right window, is too demanding for a person in the most destabilizing transition of their life.
+    The reintegration system fails because the information and coordination needed to reach existing services in the right order, within the right window, ask too much of a person in the most destabilizing transition of their life.
 
-    The 72-hour window matters because it is when housing insecurity, untreated withdrawal, and social isolation are most acute — and most predictive of recidivism. A system that cannot route a person to available housing and benefit reinstatement within 72 hours of release is not a reintegration system. It is a reincarceration pipeline with good intentions.
+    The 72 hours matter because that is when housing insecurity, untreated withdrawal and isolation are most acute, and most predictive of reoffending. A system that cannot route a person to housing and benefits within 72 hours of release works, for all its good intentions, as a pipeline back to prison.
 
-    What [thin market infrastructure](../../thin-markets.html) does is encode the service landscape — capacity, eligibility, access procedures — in a form that can be matched to an individual's specific situation and delivered through a channel (a text message) that is accessible even on a cracked-screen prepaid phone with two days of data.
+    [Thin market infrastructure](../../thin-markets.html) records the service landscape (capacity, eligibility, how to get in) in a form that can be matched to one person's situation and sent by text message, which works even on a cracked prepaid phone with two days of data.
 
-    The ethical requirements are stringent and non-negotiable: explicit, per-referral consent; data minimization; no profiling. The platform must be designed around the dignity and agency of the person being served, not the convenience of the service system.
+    The ethical requirements are strict and non-negotiable: explicit consent for each referral, data minimization, no profiling. The service must be designed around the dignity and agency of the person it serves, not the convenience of the service system.
 
     *Marcus and Carla are fictional. The services described — Ontario Works, RAAM clinics, Legal Aid Ontario, Electrical Safety Authority licensure, ban-the-box employment — are real Toronto institutions. [DeeperPoint](../../marketforge.html) is building the infrastructure this story describes.*
