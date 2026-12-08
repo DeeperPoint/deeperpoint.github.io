@@ -47,36 +47,36 @@ story:
     - "Dr. Okafor — DRDC Suffield environmental scientist; lead developer of RealPuff, a real-time atmospheric CBRN dispersion model that runs on commercial hardware and has been validated in 14 field trials; his mandate is defence research and he has no commercialization pathway"
     - "Nadia — co-founder of a Calgary environmental monitoring startup that sells industrial incident response tools to oil and gas operators; has been trying to license a validated atmospheric dispersion model for two years; has found only US products with export restrictions"
     - "RealPuff — $40M in development investment, 14 validation trials, classified at PROTECTED B; the unclassified capability description is not published; Nadia doesn't know it exists"
-  summary: "Dr. Okafor has a validated atmospheric dispersion model that Nadia has been trying to find for two years. RealPuff is described in classified documents. The unclassified capability summary exists. Nadia has never seen it because DRDC does not publish technology catalogues for civilian industry."
+  summary: "Dr. Okafor has a validated atmospheric dispersion model that Nadia has spent two years trying to find. RealPuff is described in classified documents, and an unclassified capability summary exists, but Nadia has never seen it because DRDC does not publish technology catalogues for civilian industry."
   body: |
     ## Act One: The US Product That Wouldn't License
 
-    Nadia had spent eighteen months trying to license HYSPLIT from NOAA for commercial use. The technical performance was adequate. The licensing terms for commercial applications in Canada referenced an ITAR-adjacent restricted use provision that her lawyer said was unenforceable in Canada but that no Canadian downstream customer in the oil and gas sector would accept on their liability insurance. She had tried three other US atmospheric dispersion models with similar results.
+    **Nadia**, co-founder of a Calgary startup that sells incident response tools to oil and gas operators, had spent eighteen months trying to license HYSPLIT, the US NOAA's atmospheric dispersion model (software that predicts where a toxic release will drift), for commercial use. Its terms for commercial use in Canada carried an ITAR-adjacent restriction that her lawyer thought unenforceable here but that no Canadian oil and gas customer would accept on its liability insurance. Three other US models had the same problem.
 
-    The Canadian industrial incident response market needed a validated model she could integrate into her platform, provide real-time outputs to emergency response teams, and license commercially without a US government restriction chain attached to it.
+    She needed a validated model she could build into her product, giving emergency teams real-time results, licensable without US government restrictions attached.
 
-    She had asked NRC. She had asked Environment and Climate Change Canada. She had posted in an environmental modelling forum. Nobody had mentioned DRDC.
+    She had asked the National Research Council and Environment and Climate Change Canada, and posted in an environmental modelling forum. No one mentioned DRDC, the Department of National Defence's research agency.
 
     ---
 
     ## Act Two: The Capability Description
 
-    Dr. Okafor had written the unclassified capability description of RealPuff at the request of a DND communications officer who wanted a public-facing technology brief for an IDEaS publication. He had submitted it eight months ago. He had not heard back about whether it had been published. His primary work was continuing validation testing for Phase 4 of the defence procurement program that had funded RealPuff's development.
+    **Dr. Okafor**, an environmental scientist at DRDC Suffield, led the development of RealPuff, a real-time model of how chemical, biological, radiological or nuclear (CBRN) releases spread through the air, validated in 14 field trials and running on commercial hardware. Eight months ago, at a DND communications officer's request, he had written an unclassified description of it for an IDEaS publication, and he had not heard whether it was published. His main work was validation testing for Phase 4 of the defence program that funded RealPuff.
 
-    The unclassified description was accurate: real-time atmospheric CBRN dispersion modelling, validated to NATO ATP-45 standard, operational on commercial computing hardware, applicable to industrial hazardous material release scenarios as well as military CBRN event response.
+    The description was accurate: real-time CBRN dispersion modelling, validated to NATO's ATP-45 standard, running on commercial computers, applicable to industrial hazardous material releases as well as military events.
 
-    The description had been uploaded to the DRDC public research portal in a sub-directory for unclassified capability summaries that generated approximately 200 page views per month, almost all from defence researchers and contractors who already knew what they were looking at.
+    It had been uploaded to a sub-directory of DRDC's public research portal that drew about 200 page views a month, almost all from defence researchers and contractors who already knew what they were looking at.
 
     ---
 
     ## Act Three: The Match
 
-    The platform's matching engine had catalogued the DRDC capability description when it was published — scanning the DRDC unclassified portal through its knowledge aggregation pipeline and tagging the RealPuff description with domain keywords: atmospheric dispersion, industrial hazmat, CBRN, real-time modelling, commercial hardware, validated model.
+    A matching service that reads public technical documents had picked the description up when it was posted, noting what RealPuff can do: atmospheric dispersion, industrial hazardous materials, CBRN, real-time modelling, commercial hardware, validated.
 
-    Nadia's technology search profile — validated atmospheric dispersion model, commercial licensing available, industrial application, Canadian-origin preferred — generated a match notification the following spring.
+    Nadia's description of what she was looking for (a validated atmospheric dispersion model, licensable commercially, for industrial use, Canadian origin preferred) brought a match the following spring, with the reasons it fit.
 
-    Her first call with the DRDC technology transfer office was awkward — DRDC's licensing process required a Crown IP assessment and a PSPC contracting structure she had never encountered. The platform's Knowledge Slot gave her the DRDC licensing framework documents and the name of a Canadian IP firm with Crown IP experience that had successfully structured two previous DRDC technology licenses.
+    Her first call with DRDC's technology transfer office was awkward: licensing required an assessment of the Crown's intellectual property and a contracting structure through Public Services and Procurement Canada, both new to her. The service gave her DRDC's licensing framework documents and the name of a Canadian IP firm with Crown IP experience that had structured two earlier DRDC technology licences.
 
-    The licensing agreement was signed eleven months later. The IP complexity was real. But it was solvable, and it would not have been attempted if Nadia had not known that RealPuff existed.
+    The licence was signed eleven months later. The IP work was real but solvable, and it would never have begun if Nadia had not known RealPuff existed.
 
     *Characters are fictional. DRDC Suffield's CBRN research program, the HYSPLIT atmospheric dispersion model, NRC-IRAP, and DRDC's Crown IP licensing framework are real. [DeeperPoint](../../marketforge.html) is building the matching infrastructure this market requires.*
