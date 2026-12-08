@@ -231,22 +231,32 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
       font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
     .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
 
     /* --- Lead number --- */
     .cat-lead {
       font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
       color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .cat-lead__num {
-      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
-      letter-spacing: -.02em; margin-bottom: .35rem;
-    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
@@ -330,7 +340,6 @@
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
-      .cat-lead__num { font-size: 3.6rem; }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
@@ -368,7 +377,7 @@
         <li><a href="../library.html" class="nav__link">Library</a></li>
         <li><a href="../about.html" class="nav__link">About</a></li>
         <li><a href="../contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
-        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">🔍</a></li>
+        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">&#x1f50d;</a></li>
       </ul>
     </div>
   </nav>
@@ -383,14 +392,14 @@
       <article class="story-lead">
         <h2 class="story-title">The Michif Voice</h2>
         <ul class="story-cast"><li>Claire — publisher, Toronto</li><li>Danielle — translator, Winnipeg</li></ul>
-        <div class="story-body"><p><strong>Claire</strong> had been trying to find a translator for the novel for three months. She had contacted the Literary Translators' Association directory, searched Canada Council grant recipient lists, and asked six colleagues for recommendations. Every name that came back was Montreal-based, experienced in Québécois literary translation, and unfamiliar with Michif or Prairie French dialect.</p>
-<p>She had considered commissioning a standard translation and hiring a Michif cultural consultant to review it — but the author had explicitly requested that the translator understand the linguistic space from the inside, not as a cultural overlay.</p>
-<p>She entered the platform's publisher brief: French-to-English literary translation, Métis subject matter, Michif-influenced Prairie French dialect, debut novel, 60,000 words, Canada Council translation grant budget.</p>
-<p><strong>Danielle</strong> had translated two Québécois novels into English for a Winnipeg small press. She had grown up in St. Boniface speaking the same register the novel was written in — formal French at school, Prairie French at home, Michif phrases woven through both. She had applied to the Literary Translators' Association but her two published translations were with a press too small to register in the Toronto-Montreal referral network.</p>
-<p>Her platform profile included two translation samples — one showing her handling of Quebec joual, the other showing her rendering of Michif-influenced dialogue — and a natural language description of her linguistic range.</p>
-<p>The match algorithm ranked her first. Claire read both samples and recognized immediately that Danielle heard the novel the way the author heard it.</p>
+        <div class="story-body"><p><strong>Claire</strong>, a Toronto publisher, had spent three months looking for a translator for a Métis author's debut novel, written in Prairie French laced with Michif, the Métis language that blends French and Cree. The Literary Translators' Association directory, the Canada Council's lists of translation-grant recipients and six colleagues all gave her Montreal names, none of them familiar with Michif or Prairie French.</p>
+<p>A standard translation checked by a Michif consultant would not do. The author wanted a translator who knew the language from the inside.</p>
+<p>So Claire tried a matching service that works from descriptions instead of referrals, and wrote her brief: French to English, Métis subject matter, Michif-influenced Prairie French, a 60,000-word debut novel, a Canada Council translation grant for the budget.</p>
+<p><strong>Danielle</strong> had translated two Québécois novels into English for a small Winnipeg press. She grew up in St. Boniface, Winnipeg's French-speaking district, speaking the novel's register: formal French at school, Prairie French at home, Michif phrases through both. She had applied to the translators' association, but her press was too small to register in the Toronto–Montreal referral network.</p>
+<p>Her profile held two samples, one in Quebec joual (Montreal's working-class French) and one rendering Michif-influenced dialogue, and her own description of her range.</p>
+<p>The service ranked her first. Claire read both samples and saw at once that Danielle heard the novel the way the author heard it.</p>
 <hr />
-<p>The translation took eight months. When the English edition was published, three reviewers noted that the translation preserved the novel's linguistic texture — that the English prose carried the Michif cadence without exoticizing it.</p>
+<p>The translation took eight months. Three reviewers of the English edition noted that it carried the Michif cadence into English without exoticizing it.</p>
 <p>The author said it was the first time she had read her own voice in English.</p></div>
         <div class="story-note"><p><em>Characters are fictional. The Literary Translators' Association of Canada membership structure, Canada Council translation grant volumes, Michif as a living language in Manitoba Métis communities, and St. Boniface as a centre of Francophone Prairie culture are real. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
       </article>
@@ -403,9 +412,9 @@
       </div>
       <div class="panel-section">
         <div class="panel-section__label">The Dialect Gap</div>
-        <div class="story-body"><p>Literary translation in Canada operates on a referral network that maps almost perfectly onto the Toronto-Montreal publishing axis. When a Toronto publisher needs a French-to-English literary translator, she calls the three translators she has worked with before — all based in Montreal, all trained in standard metropolitan French literary prose.</p>
-<p>But the novel on her desk is not written in standard metropolitan French. It is a Métis author's debut, set in St. Boniface, written in a prose register that shifts between formal French, Prairie French, Michif phrases, and English code-switching within single paragraphs. The dialect is the voice. A translator who renders it into standard literary English will erase precisely the thing that makes the book important.</p>
-<p>The publisher needs a translator who lives in that linguistic space — who hears the Michif cadence and knows which English register carries it. That translator is not in Montreal.</p></div>
+        <div class="story-body"><p>Literary translation in Canada runs on referrals, and the referrals follow the Toronto–Montreal publishing axis. A Toronto publisher who needs a French-to-English literary translator calls the three she has worked with before, all in Montreal and all trained in standard literary French.</p>
+<p>The novel on her desk is a Métis author's debut, set in St. Boniface. Its prose shifts between formal French, Prairie French, Michif phrases and English, sometimes within one paragraph. The dialect is the voice. A translator who renders it into standard literary English will erase what makes the book important.</p>
+<p>She needs a translator who lives in that language and knows which English register carries its cadence. That translator is not in Montreal.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -420,9 +429,9 @@
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
-        <div class="story-body"><p>Danielle's two published translations were publicly available. Her linguistic range — standard French, Prairie French, Michif-influenced prose — was audible in her published work. Her location in Winnipeg, in the same cultural geography as the novel, was her strongest qualification.</p>
-<p>She was invisible to Claire because the referral network that governs Canadian literary translation is geographically concentrated in exactly the two cities where Danielle does not live. The Literary Translators' Association directory does not encode dialect specialization. Canada Council grant records do not surface translator linguistic range.</p>
-<p><a href="../thin-markets.html">Thin market infrastructure</a> encodes the translator's linguistic identity — not just "French-to-English" but "Michif-influenced Prairie French to literary English" — and surfaces the match at the moment when the publisher's brief demands exactly that specificity.</p></div>
+        <div class="story-body"><p>Danielle's two translations were in print, and her range could be heard in them. Living in Winnipeg, in the novel's own cultural geography, was her strongest qualification.</p>
+<p>She was invisible to Claire because Canadian literary translation runs on referrals concentrated in the two cities where she does not live. The association's directory does not record dialect specialization, and Canada Council grant records do not show a translator's linguistic range.</p>
+<p><a href="../thin-markets.html">Thin market infrastructure</a> records a translator's range in her own terms, "Michif-influenced Prairie French to literary English" instead of "French to English", and finds her when a publisher's brief asks for exactly that.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>

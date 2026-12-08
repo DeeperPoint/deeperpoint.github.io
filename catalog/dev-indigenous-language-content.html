@@ -231,22 +231,32 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
       font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
     .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
 
     /* --- Lead number --- */
     .cat-lead {
       font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
       color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .cat-lead__num {
-      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
-      letter-spacing: -.02em; margin-bottom: .35rem;
-    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
@@ -330,7 +340,6 @@
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
-      .cat-lead__num { font-size: 3.6rem; }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
@@ -368,7 +377,7 @@
         <li><a href="../library.html" class="nav__link">Library</a></li>
         <li><a href="../about.html" class="nav__link">About</a></li>
         <li><a href="../contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
-        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">🔍</a></li>
+        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">&#x1f50d;</a></li>
       </ul>
     </div>
   </nav>
@@ -383,39 +392,19 @@
       <article class="story-lead">
         <h2 class="story-title">The Last Teacher of the Valley</h2>
         <ul class="story-cast"><li>Doña Rosa Jiménez - Zapotec elder and fluent speaker, Teotitlán del Valle, Oaxaca</li><li>Dr. Andrés Zárate - linguistics professor, UNAM Mexico City</li><li>Carmen López - Oaxacan-American parent, Los Angeles</li></ul>
-        <div class="story-body"><p><strong>Dr. Andrés Zárate</strong> has been documenting Valley Zapotec for eleven years. He needs a
-fluent speaker of the Teotitlán variant specifically — a dialect with a distinctive tonal
-pattern he cannot capture from the San Marcos variant he has primarily documented. His
-contact at the Oaxaca state cultural institute gave him three names. One had died. One had
-moved to the United States. One did not want to work with researchers anymore.</p>
-<p>He registered his need on the platform: Valley Zapotec, Teotitlán variant, full oral
-fluency, willing to work on recorded documentation sessions, video is acceptable, paid
-engagement.</p>
-<p><strong>Doña Rosa Jiménez</strong> was registered by her granddaughter, a university student in Oaxaca
-City who had seen the platform through the state INALI office. Doña Rosa is 80 years old.
-She grew up speaking Zapotec before Spanish. She is fully fluent in the Teotitlán variant —
-the tonal system, the ceremonial vocabulary, the agricultural terminology that is disappearing
-from younger generations. She has never been asked to be paid for her knowledge.</p>
-<p>The platform's matching logic identifies a structural correspondence: Andrés requires
-Teotitlán variant oral fluency; Rosa provides documented native speaker status in exactly
-that variant. The match confidence is high.</p>
-<p>The Generative Match Story presents the connection as a structured research partnership:
-six recorded sessions over two months, $150 USD per session, video format. CommonContext
-provides a documentation session framework adapted from ELDP (Endangered Language Documentation
-Programme) protocols.</p>
-<p><strong>Carmen López</strong> in Los Angeles found the platform three weeks later. She is the parent
-of two children who have no Zapotec. She wanted Zapotec language instruction — not Duolingo,
-but a real speaker, a real tradition. She saw, through the platform's demand matching, that
-a documented Teotitlán practitioner was active. She contacted the platform.</p>
-<p>The platform created a three-party coordination: Andrés's research sessions, Rosa's
-instruction sessions with Carmen's children over video (two evenings per week, $60 per
-session), and a content development strand — Rosa narrating Teotitlán stories and songs
-for a CommonContext archive that both Andrés's university and the INALI can access.</p>
-<p>Doña Rosa earns $900/month. She had never earned money for speaking the language her
-grandmother taught her.</p></div>
-        <div class="story-note"><p><em>Characters are fictional. Zapotec language endangerment, the Oaxacan diaspora community in
-the United States, and the INALI language documentation ecosystem are real.
-<a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
+        <div class="story-body"><p><strong>Dr. Andrés Zárate</strong>, a linguist at UNAM, Mexico's national university, has been documenting Valley Zapotec for eleven years. He needs a fluent speaker of the Teotitlán variant, whose tonal pattern he cannot capture from the San Marcos variant he has mostly recorded. His contact at the Oaxaca state cultural institute had given him three names: one had died, one had moved to the United States, and one no longer wanted to work with researchers.</p>
+<p>He turned to a matching service where people describe in their own words what they need or can offer. He wrote: Valley Zapotec, Teotitlán variant, full oral fluency, recorded documentation sessions, video acceptable, paid.</p>
+<p><strong>Doña Rosa Jiménez</strong>, 80, was signed up by her granddaughter, a student in Oaxaca City who had heard of the service through the state office of INALI, Mexico's institute of Indigenous languages. Rosa spoke Zapotec before Spanish and is fully fluent in the Teotitlán variant: its tones, its ceremonial vocabulary, the farming terms younger speakers are losing. No one had ever offered to pay her for what she knows.</p>
+<p>The service matched them and told each why: he needs exactly the variant she speaks natively. It proposed six recorded video sessions over two months at $150 US each, run to a framework adapted from the Endangered Languages Documentation Programme.</p>
+<p>Three weeks later <strong>Carmen López</strong>, a Los Angeles parent whose two children speak no Zapotec, came to the service looking for lessons from a real speaker, not Duolingo. It showed her that a documented Teotitlán speaker was active, and she asked to be connected.</p>
+<p>The service then arranged three strands of work for Rosa: the research sessions, video lessons for Carmen's children two evenings a week at $60 a session, and recordings of Teotitlán stories and songs for an archive that Andrés's university and INALI can both use.</p>
+<figure class="story-figure">
+  <img src="../images/catalog/dev-indigenous-language-content-strands.png" alt="Diagram: Doña Rosa, in Teotitlán del Valle, at the centre, linked to three strands of paid work: recorded research sessions with Dr. Andrés Zárate of UNAM in Mexico City, six sessions over two months at $150 US each; video lessons for Carmen López's children in Los Angeles, two evenings a week at $60 a session; and recordings of stories and songs for an archive shared by UNAM and INALI. Payments go to her granddaughter's mobile money account." loading="lazy">
+  <figcaption>The three strands of paid work the matching service arranged around Doña Rosa.</figcaption>
+</figure>
+
+<p>Doña Rosa earns $900 a month. She had never earned money for speaking the language her grandmother taught her.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. Zapotec language endangerment, the Oaxacan diaspora community in the United States, and the INALI language documentation ecosystem are real. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
       </article>
       <details class="more" id="analysis">
         <summary>Market analysis</summary>
@@ -426,18 +415,9 @@ the United States, and the INALI language documentation ecosystem are real.
       </div>
       <div class="panel-section">
         <div class="panel-section__label">The Market Structure</div>
-        <div class="story-body"><p>Zapotec is not one language. It is a family of closely related languages and dialects,
-dozens of them, spoken across the valleys of Oaxaca. By UNESCO's documentation, the majority
-of Zapotec variants are endangered. Fluent speakers are aging. The children of Zapotec
-communities in Los Angeles, Chicago, and New York — the largest diaspora populations
-of any indigenous Mexican group in the United States — often speak no Zapotec at all.</p>
-<p>Linguists who study Zapotec cannot work from textbooks. They need living speakers. The
-speakers are in the valleys, largely without internet access, and have no way to signal
-their availability to researchers in Mexico City, let alone to diaspora cultural organizations
-in California.</p>
-<p>A university in Mexico City, a community organization in Los Angeles, and an 80-year-old
-elder in Teotitlán del Valle want the same thing. They have never been in the same room
-because no mechanism exists to put them there.</p></div>
+        <div class="story-body"><p>Zapotec is a family of closely related languages, dozens of them, spoken across the valleys of Oaxaca in southern Mexico. UNESCO counts most Zapotec variants as endangered. Fluent speakers are aging. The children of Zapotec communities in Los Angeles, Chicago and New York, the largest diaspora of any Indigenous Mexican group in the United States, often speak no Zapotec at all.</p>
+<p>Linguists who study Zapotec need living speakers. The speakers are in the valleys, mostly without internet access, with no way to tell researchers in Mexico City, let alone diaspora organizations in California, that they are available.</p>
+<p>A university in Mexico City, a community organization in Los Angeles and an 80-year-old elder in Teotitlán del Valle want the same thing, and nothing exists to bring them together.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -452,16 +432,9 @@ because no mechanism exists to put them there.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
-        <div class="story-body"><p>The knowledge is present. The demand is present. In Teotitlán, in Los Angeles, and in
-Mexico City, there are people who want exactly what Doña Rosa knows and can provide.</p>
-<p>The market fails because there is no mechanism to make her visible — no phonebook for
-living language carriers, no credential that certifies "Teotitlán Zapotec, full oral
-fluency," no payment channel that makes a small international transaction viable for
-an 80-year-old woman in a valley without a bank branch.</p>
-<p>The platform resolves all three: a profile system that makes her visible, a matching engine
-that finds the right match among the noise of generic "Zapotec teacher" requests, and a
-payment channel connected to her granddaughter's mobile money account.</p>
-<p>The market was always there. It was just invisible.</p></div>
+        <div class="story-body"><p>The knowledge and the demand are both present, in Teotitlán, in Los Angeles and in Mexico City.</p>
+<p>The market fails because nothing makes Doña Rosa visible. There is no directory of living speakers, no credential that certifies "Teotitlán Zapotec, full oral fluency," and no payment channel that makes a small international payment workable for an 80-year-old woman in a valley without a bank branch.</p>
+<p>The service supplies all three: a profile that makes her visible, matching that picks her out from generic requests for a "Zapotec teacher," and payment into her granddaughter's mobile money account.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>

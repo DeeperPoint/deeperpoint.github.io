@@ -231,22 +231,32 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
       font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
     .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
 
     /* --- Lead number --- */
     .cat-lead {
       font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
       color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .cat-lead__num {
-      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
-      letter-spacing: -.02em; margin-bottom: .35rem;
-    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
@@ -330,7 +340,6 @@
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
-      .cat-lead__num { font-size: 3.6rem; }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
@@ -368,7 +377,7 @@
         <li><a href="../library.html" class="nav__link">Library</a></li>
         <li><a href="../about.html" class="nav__link">About</a></li>
         <li><a href="../contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
-        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">🔍</a></li>
+        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">&#x1f50d;</a></li>
       </ul>
     </div>
   </nav>

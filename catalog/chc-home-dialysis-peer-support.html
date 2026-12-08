@@ -231,22 +231,32 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
       font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
     .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
 
     /* --- Lead number --- */
     .cat-lead {
       font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
       color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .cat-lead__num {
-      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
-      letter-spacing: -.02em; margin-bottom: .35rem;
-    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
@@ -330,7 +340,6 @@
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
-      .cat-lead__num { font-size: 3.6rem; }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
@@ -368,7 +377,7 @@
         <li><a href="../library.html" class="nav__link">Library</a></li>
         <li><a href="../about.html" class="nav__link">About</a></li>
         <li><a href="../contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
-        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">🔍</a></li>
+        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">&#x1f50d;</a></li>
       </ul>
     </div>
   </nav>
@@ -384,37 +393,28 @@
         <h2 class="story-title">The 3 AM Alarm</h2>
         <ul class="story-cast"><li>Priya — 47-year-old accountant in Brampton, nocturnal automated PD for fourteen months</li><li>Lena — experienced PD peer mentor in Victoria, 6 years on nocturnal APD</li><li>Dr. Ananya Singh — renal dietitian in Mississauga</li></ul>
         <div class="story-body"><h2>Act One: E47 at 3 AM</h2>
-<p>The cycler had been running for three hours when the alarm woke her. Code E47. The machine voice said: "Treatment
-interrupted. Check drain line." Priya had checked the drain line. Nothing was kinked, nothing was blocked. She
-pressed resume. E47 again.</p>
-<p>Her dialysis binder was in the kitchen. The troubleshooting section for E47 said: "Contact your home dialysis nurse."
-At 3 AM.</p>
-<p>The on-call line answered in two minutes and put her on hold for twenty-two. She sat in her bedroom chair in the dark
-with the cycler alarming every forty seconds, running through everything she had been told about what happens if a
-cycle isn't completed.</p>
+<p>The cycler had been running for three hours when the alarm woke her. Code E47. The machine's voice said: "Treatment interrupted. Check drain line." Priya checked the drain line. Nothing was kinked or blocked. She pressed resume. E47 again.</p>
+<p>The cycler does Priya's dialysis at home, running fluid in and out of her abdomen while she sleeps.</p>
+<p>The troubleshooting page for E47 in her dialysis binder said: "Contact your home dialysis nurse." At 3 AM.</p>
+<p>The on-call line answered in two minutes and put her on hold for twenty-two. She sat in her bedroom chair in the dark, the alarm sounding every forty seconds, remembering what she had been told about unfinished cycles.</p>
+<figure class="story-figure">
+  <img src="../images/catalog/chc-home-dialysis-peer-support-3am.jpg" alt="A woman sits in a chair in a dark bedroom at night with a phone to her ear, beside a bedside dialysis machine whose small alarm light glows; a thin clear tube runs from the machine to her." loading="lazy">
+  <figcaption>AI-generated illustration. 3 AM: Priya on hold with the on-call line while her cycler alarms.</figcaption>
+</figure>
+
 <hr />
 <h2>Act Two: Lena's Four Minutes</h2>
-<p>She had created the platform account six weeks ago at the suggestion of her dialysis nurse, who had said the peer
-community was "quite active." She had not used it until now.</p>
-<p>She opened the app and searched: APD, E47, nocturnal. There was a peer thread and a mentor available — listed as
-online now at 3:08 AM. Lena, Victoria. Six years APD. "Comfortable with technical troubleshooting," her profile said.</p>
-<p>Lena answered the message in forty seconds. She had seen E47 three times. The drain line check was right but
-insufficient: the actual cause was pressure from the patient sleeping on the drain tubing segment near the mattress
-edge. She described the fix — repositioning the tube eighteen inches along the mattress edge — in two messages.</p>
-<p>Priya repositioned the tube. The cycle resumed. She was back in bed by 3:16 AM.</p>
+<p>Six weeks earlier her nurse had suggested a peer-support service for home dialysis patients. Priya had signed up and never used it.</p>
+<p>She described the problem in the app in her own words: overnight dialysis, alarm E47, drain line clear, resume not working. The service compares what a patient writes with what experienced patients have written about their own treatment. At 3:08 AM it showed her one mentor online, and why she fit: Lena, in Victoria, six years on overnight dialysis, "comfortable with technical troubleshooting."</p>
+<p>Lena answered within forty seconds. She had seen E47 three times: Priya was lying on the drain tubing near the edge of the mattress. In two messages Lena told her to move the tube eighteen inches along the edge.</p>
+<p>Priya moved it. The cycle resumed. She was back in bed by 3:16.</p>
 <hr />
 <h2>Act Three: The Dietary Appointment</h2>
-<p>The same morning, Priya looked at the dietitian listings. Her renal clinic dietitian saw her every three months and
-specialized in general renal diet; the appointment she had used for a South Asian home cooking question last year
-had produced a recommendation to avoid daal entirely.</p>
+<p>That morning she turned to a second problem. Her clinic's dietitian, seen every three months, covered the general renal diet, and when asked last year about South Asian home cooking had told Priya to avoid daal entirely.</p>
 <p>Daal entirely was not an option.</p>
-<p>Dr. Singh's listing described South Asian PD and vegetarian PD diet specialization. Her telehealth calendar had an
-opening the following Tuesday.</p>
-<p>In forty-five minutes, they redesigned Priya's weekly meal plan around low-potassium lentil preparation methods and
-phosphorus management in South Asian cooking — practical information her renal clinic had no capacity to provide.</p></div>
-        <div class="story-note"><p><em>Characters are fictional. Home dialysis epidemiology in Canada, the clinical outcomes data on home dialysis vs.
-in-centre hemodialysis, and the dietary complexity of peritoneal dialysis are real.
-<a href="../marketforge.html">DeeperPoint</a> is building the matching infrastructure this market requires.</em></p></div>
+<p>She described what she needed, a dialysis diet for a vegetarian South Asian kitchen, and was matched with Dr. Ananya Singh, a Mississauga renal dietitian who specializes in exactly that. Dr. Singh had a telehealth opening the following Tuesday.</p>
+<p>In forty-five minutes they rebuilt Priya's weekly meals around lentils prepared to keep potassium low and around managing phosphorus in South Asian cooking, help her renal clinic had no capacity to give.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. Home dialysis epidemiology in Canada, the clinical outcomes data on home dialysis vs. in-centre hemodialysis, and the dietary complexity of peritoneal dialysis are real. <a href="../marketforge.html">DeeperPoint</a> is building the matching infrastructure this market requires.</em></p></div>
       </article>
       <details class="more" id="analysis">
         <summary>Market analysis</summary>

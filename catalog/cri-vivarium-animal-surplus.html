@@ -231,22 +231,32 @@
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
       font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
     }
     .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
 
     /* --- Lead number --- */
     .cat-lead {
       font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
       color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
     }
-    .cat-lead__num {
-      display: block; font-size: 5rem; font-weight: 700; line-height: 1; color: #f59e0b;
-      letter-spacing: -.02em; margin-bottom: .35rem;
-    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
     .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
     .cat-wide { max-width: 1560px; }
 
@@ -330,7 +340,6 @@
     @media (max-width: 900px) {
       .cat-header { padding-top: calc(2rem + 80px); }
       .cat-desc { padding: 0; }
-      .cat-lead__num { font-size: 3.6rem; }
       .idea-groups { columns: auto; }
       .idea-group { margin-bottom: .2rem; }
       .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
@@ -368,7 +377,7 @@
         <li><a href="../library.html" class="nav__link">Library</a></li>
         <li><a href="../about.html" class="nav__link">About</a></li>
         <li><a href="../contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
-        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">🔍</a></li>
+        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">&#x1f50d;</a></li>
       </ul>
     </div>
   </nav>
@@ -383,9 +392,9 @@
       <article class="story-lead">
         <h2 class="story-title">The Surplus Colony</h2>
         <ul class="story-cast"><li>Dr. Roy - Immunologist tracking a specific T-cell receptor</li><li>Dr. Ali - Neuroscientist studying aging</li></ul>
-        <div class="story-body"><p><strong>Dr. Roy</strong> needs female mice of a specific genetic background for her immunology assay. Her colony has recently produced overwhelming numbers of males, which she must pay $1.50 per day to house until the ethics protocol mandates culling. </p>
-<p><strong>Dr. Ali</strong>, two floors down, needs males of that exact genetic background to start a behavioral trial. He is preparing to order them from a commercial breeder, which will take weeks.</p>
-<p>The institutional platform queries vivarium census data. A notification alerts the Facility Manager and both PIs that a perfect internal match exists. The platform verifies that both labs have active ethics protocols covering this genotype and generates a seamless transfer request. Dr. Roy avoids the housing costs and the ethical burden of culling, and Dr. Ali starts his trial the next day.</p></div>
+        <div class="story-body"><p><strong>Dr. Roy</strong> needs female mice of one genetic background for an immunology assay. Her colony keeps producing males she cannot use, which cost $1.50 a day to house until her ethics protocol requires that they be culled.</p>
+<p><strong>Dr. Ali</strong>, two floors down, needs males of that same background to start a behavioural trial. He is about to order them from a commercial breeder, which will take weeks.</p>
+<p>The institution runs a matching service on the census of its animal facility, the record of every animal housed there. It spots the match neither lab knew of, alerts the facility manager and both lead researchers, checks that both labs' ethics approvals cover this genotype, and drafts the transfer request. Dr. Roy is spared the housing costs and the culling; Dr. Ali starts his trial the next day.</p></div>
         <div class="story-note"><p><em>Characters are fictional. Animal research inefficiencies are real. DeeperPoint is building the infrastructure this story describes.</em></p></div>
       </article>
       <details class="more" id="analysis">
@@ -397,7 +406,7 @@
       </div>
       <div class="panel-section">
         <div class="panel-section__label">The Market Structure</div>
-        <div class="story-body"><p>Vivariums operate as tightly sealed silos for profound pathogen and ethical reasons. Consequently, a massive information asymmetry exists: Researcher A culls dozens of wild-type control mice to maintain their specific mutation line, while Researcher B purchases those exact wild-type mice from a commercial vendor at exorbitant markup. The market failure is the lack of a secure, compliant internal marketplace bridging the silos.</p></div>
+        <div class="story-body"><p>University animal facilities, called vivariums, keep their animals sealed off, both to stop disease spreading and because every use of an animal must be ethically approved. One lab's surplus is invisible to the next. Researcher A culls dozens of wild-type control mice (ordinary, unmodified animals) while maintaining a mutant line; Researcher B buys the same wild-type mice from a commercial vendor at a steep markup. What is missing is a secure way, within the rules, for labs to find each other's surplus.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -412,7 +421,7 @@
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
-        <div class="story-body"><p>Without structural compliance oversight, researchers are forbidden from simply handing cages to each other. DeeperPoint maps the strict regulatory hierarchy over a dynamic matching engine, achieving the elusive goal of accelerating biological research while enhancing ethical compliance.</p></div>
+        <div class="story-body"><p>Researchers may not simply hand cages to each other; every transfer needs compliance oversight. DeeperPoint lays the institution's approval rules over a matching engine, so research can move faster while ethical compliance gets stronger.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
