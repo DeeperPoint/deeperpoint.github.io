@@ -313,11 +313,6 @@
     }
     .story-note p { margin: 0; }
     .story-note a { color: #818cf8; }
-    .story-read {
-      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
-      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
-    }
-    .story-read:hover { background: #4f46e5; }
     .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
     .more:first-of-type { margin-top: 2.5rem; }
     .more > summary {
@@ -384,21 +379,37 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <nav class="story-bar" data-here="blog/used-machinery-thin-market.html#story-start"><a href="../catalog/index.html#mfg-used-equipment">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">← Previous</a><a data-step="next" href="../catalog/muni-adaptive-recreation.html" title="Accessible Recreation &amp; Adaptive Equipment">Next →</a></span></nav>
+      <nav class="story-bar" data-here="catalog/mfg-used-equipment.html"><a href="../catalog/index.html#mfg-used-equipment">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">← Previous</a><a data-step="next" href="../catalog/muni-adaptive-recreation.html" title="Accessible Recreation &amp; Adaptive Equipment">Next →</a></span></nav>
       <div class="detail-label">Manufacturing &middot; Secondary Equipment Markets</div>
       <h1 class="detail-title">Used CNC and Machine Tools</h1>
       <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built. An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: <a href="../catalog/index.html#how-made">how these were made</a>. Where the story speaks of &ldquo;the platform&rdquo;, it means a new matching service based on that design, not the forums, directories or brokers people use today.</p>
       
       <article class="story-lead">
         <h2 class="story-title">The Machine Under the Tarp</h2>
-        <a class="story-read" href="../blog/used-machinery-thin-market.html#story-start">Read the story &rarr;</a>
+        <ul class="story-cast"><li>Frank Kowalski - plant manager, precision parts manufacturer, Stratford ON</li><li>Sofia Herrera - production engineer, automotive parts manufacturer, Windsor ON</li></ul>
+        <div class="story-body"><p><strong>Frank</strong> agrees to try the AMT-sponsored platform. The onboarding asks him a question no listing has ever asked: <em>What has this machine actually made?</em> He uploads the technical manual, maintenance logs, CMM inspection reports from six years of production runs, and finished-part photos. The platform builds a profile that captures not just what the machine was designed to do, but what it has proven it can do: ±0.015 mm on complex aluminum aerospace parts, documented and traceable.</p>
+<p><strong>Sofia</strong> in Windsor has a new turbocharger housing contract — five-axis aluminum at ±0.02 mm. She needs a machine in three months. New is $300,000–$400,000 with a six-month lead time. She has a spreadsheet with fourteen used-machine listings she cannot evaluate from the information provided.</p>
+<p>Her platform profile encodes her actual production requirements: spindle speed ≥ 20,000 RPM, work envelope ≥ 650mm, tool capacity ≥ 30, Mazatrol-compatible control, tolerance ±0.02 mm with documented service history.</p>
+<p>The semantic matching engine compares Frank's extracted technical profile against Sofia's requirements profile. Every parameter meets or exceeds. Match confidence: high.</p>
+<hr />
+<p>Sofia receives a capability match report — not a listing, but a side-by-side comparison of the machine's documented capabilities against her production requirements, with match/exceed/gap indicators for each parameter. Frank's CMM data shows ±0.015 mm on comparable aluminum geometry — tighter than Sofia's ±0.02 mm requirement. A new machine arrives with promises. Frank's Variaxis arrives with proof.</p>
+<p>Over five days: a ballbar circularity test (4.2 microns), coolant system verification, control software confirmation. The platform assembles the transaction structure — independent inspector in Stratford, rigging company, air-ride carrier, pricing guidance from the Knowledge Slot's valuation benchmarks ($120,000–$155,000 for a Variaxis at this condition).</p>
+<p>Frank sells for $138,000 — $98,000 more than the broker offered. Sofia has the machine on her floor and producing turbocharger housings within two weeks of arrival, three months ahead of new-machine lead time at 60% of the cost.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. The machines, platforms referenced, and market dynamics are real. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
       </article>
-      <details class="more" id="analysis" open>
+      <details class="more" id="analysis">
         <summary>Market analysis</summary>
         <div class="more__body"><p class="more__full">Secondary Industrial Equipment Matching (Used CNC &amp; Machine Tools). The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#22c55e;border:1px solid #22c55e44;">Easy</span><span class="blog-tag">manufacturing</span><span class="blog-tag">cnc</span><span class="blog-tag">equipment</span><span class="blog-tag">ontario</span><span class="blog-tag">thin-markets</span><span class="blog-tag">market-design</span><span class="blog-tag">ai</span><span class="blog-tag">cosolvent</span></div>
       <div class="panel-section">
         <div class="panel-section__label">The Thin Market Problem</div>
         <p>The secondary market for industrial CNC equipment and machine tools is profoundly opaque. Sellers list by model number on platforms like Machinio or EquipNet; buyers need machines that fit a specific set of production parameters — spindle speed, work envelope, tool changer capacity, control system compatibility, demonstrated tolerance capability. No keyword search resolves this. Buyers cannot evaluate condition from a photo and a model number. Sellers cannot reach the buyers who actually need their specific capability. Machines sit idle for years, losing value, while buyers either pay full price for new equipment or make do with poor fits. The information needed to match — operational history, CMM inspection data, maintenance records, actual production evidence — exists but is locked inside the seller&#x27;s quality management system, inaccessible to any listing platform.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Machine That Couldn&#x27;t Be Sold</div>
+        <div class="story-body"><p>If you've ever managed a manufacturing plant, you know the machine. It's the one at the back of the floor, pushed against the wall after the last retooling, covered with a tarp that's been gathering dust for fourteen months. It works. There's nothing wrong with it. It just doesn't fit the new process.</p>
+<p>Frank Kowalski's machine is a Mazak Variaxis i-700 — a five-axis CNC machining center worth $130,000–$150,000 on the secondary market. He listed it on Machinio eight months ago. Three inquiries — two brokers, one buyer in Turkey who disappeared after asking for the manual. Nobody who actually needed a five-axis machine for their production process.</p>
+<p>The problem isn't demand. The problem is that the secondary market for CNC equipment matches on category and keyword. It cannot determine whether Frank's machine fits Sofia's requirement. For that, you'd need to read 184 pages of technical documentation, cross-reference it against a specific production process, and then trust the seller's condition claims. Nobody does that speculatively.</p>
+<p>So the machine stays under the tarp.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -410,6 +421,12 @@
         <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
         <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
         AI Matching, AI Trusted Intermediary, AI Memory, AI-Enabled Aggregation. Tagged by an AI model against the resistance cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>The documentation that makes a used machine valuable — CMM data, maintenance records, production history — exists in every well-run manufacturing operation. The buyer who would pay a premium for certainty exists too. The bottleneck is not condition; it is structured information exchange.</p>
+<p>Generic listing platforms match on category. They cannot ingest a 184-page technical manual and extract the parameters that determine whether a specific machine fits a specific production process. They cannot match on demonstrated tolerance capability. They cannot facilitate the inspection and logistics coordination that transforms a match into a completed transaction.</p>
+<p><a href="../thin-markets.html">Thin market infrastructure</a> doesn't create more used CNC machines. It makes the ones that exist findable — and it makes their documented operational history legible to buyers who would otherwise never know they existed.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
@@ -448,7 +465,7 @@
         <div class="opp-card__revenue">&#128181; Annual subscription per appraisal firm or lender ($1,500–$3,500/year); per-appraisal report generation ($75–$150)</div>
       </div></div>
       </details>
-      <nav class="story-bar story-bar--end" data-here="blog/used-machinery-thin-market.html#story-start" data-names="1"><a data-step="prev" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">← Tariff-Displaced Fabrication Capacity</a><a data-step="next" href="../catalog/muni-adaptive-recreation.html" title="Accessible Recreation &amp; Adaptive Equipment">Accessible Recreation &amp; Adaptive Equipment →</a></nav>
+      <nav class="story-bar story-bar--end" data-here="catalog/mfg-used-equipment.html" data-names="1"><a data-step="prev" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">← Tariff-Displaced Fabrication Capacity</a><a data-step="next" href="../catalog/muni-adaptive-recreation.html" title="Accessible Recreation &amp; Adaptive Equipment">Accessible Recreation &amp; Adaptive Equipment →</a></nav>
     </div>
   </section>
 

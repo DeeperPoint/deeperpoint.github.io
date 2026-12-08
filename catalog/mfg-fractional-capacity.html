@@ -313,11 +313,6 @@
     }
     .story-note p { margin: 0; }
     .story-note a { color: #818cf8; }
-    .story-read {
-      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
-      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
-    }
-    .story-read:hover { background: #4f46e5; }
     .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
     .more:first-of-type { margin-top: 2.5rem; }
     .more > summary {
@@ -384,21 +379,35 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <nav class="story-bar" data-here="blog/manufacturing-scenarios-capacity.html#story-start"><a href="../catalog/index.html#mfg-fractional-capacity">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../blog/manufacturing-scenarios-testing.html" title="Fractional Testing Lab Access">← Previous</a><a data-step="next" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">Next →</a></span></nav>
+      <nav class="story-bar" data-here="catalog/mfg-fractional-capacity.html"><a href="../catalog/index.html#mfg-fractional-capacity">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/mfg-fractional-testing.html" title="Fractional Testing Lab Access">← Previous</a><a data-step="next" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">Next →</a></span></nav>
       <div class="detail-label">Manufacturing &middot; Fractional Capacity Markets</div>
       <h1 class="detail-title">Manufacturing Capacity Exchange</h1>
       <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built. An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: <a href="../catalog/index.html#how-made">how these were made</a>. Where the story speaks of &ldquo;the platform&rdquo;, it means a new matching service based on that design, not the forums, directories or brokers people use today.</p>
       
       <article class="story-lead">
         <h2 class="story-title">The Idle Shift</h2>
-        <a class="story-read" href="../blog/manufacturing-scenarios-capacity.html#story-start">Read the story &rarr;</a>
+        <ul class="story-cast"><li>Priya Anand - operations director, Meridian Precision, Hamilton ON</li><li>Jonas Tremblay - co-founder, AxionTech robotics integration, Kitchener ON</li></ul>
+        <div class="story-body"><p>Priya Anand runs Meridian Precision in Hamilton, Ontario. Since she lost a helicopter component program to Mexico, her two Makino five-axis machining centers (computer-controlled mills that cut from almost any angle) run one shift instead of two, at $14,500 per machine per month. She cannot advertise the spare shift: her bank, customers and competitors would read it as trouble.</p>
+<p>In Kitchener, Jonas Tremblay has signed AxionTech's biggest contract, a $480,000 robotic deburring cell needing four titanium parts cut on a five-axis machine to within 0.025 mm. AxionTech has no such machine, and buying one for six weeks of work would cost $400,000. Word of mouth found no one, and he cannot announce that he can't fill his own order.</p>
+<p><strong>CME (Canadian Manufacturers &amp; Exporters)</strong>, the industry association, runs a confidential capacity exchange: members tell it what they have or need, and nothing is posted.</p>
+<p>Priya registers aerospace and medical certifications (AS9100D, ISO 13485), experience with titanium (Ti-6Al-4V), Inconel and 7075-T6 aluminium, a demonstrated tolerance of ±0.01 mm, and an operator free on second shift. Jonas registers five-axis titanium work to ±0.025 mm, 40–50 machine hours near Kitchener-Waterloo, an automotive Tier 1 quality system and a start within two weeks. Only the matching software sees the entries, not other members or CME staff.</p>
+<p>Priya's titanium work beats Jonas's tolerance, 65 km away, with an operator free now. Each gets an anonymous notice saying why they fit: Jonas learns of a Hamilton shop with more titanium experience than he needs, Priya of a robotics integrator needing 40–50 hours of five-axis titanium machining.</p>
+<hr />
+<p>Both opt in. Jonas puts his 3D models in a secure data room and Priya's operator confirms the parts can be machined. Only then are their names revealed.</p>
+<p>The deal: 45 hours of second-shift Makino time, Tomasz operating, with AxionTech supplying models, drawings and titanium, for $11,400. Priya recovers $7,200 of overhead; Jonas pays a fraction of what a new machine would cost. The contract promises capacity in return later, and over time the exchange grows into a lasting alliance between the shops.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. The manufacturing dynamics and market forces are real. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
       </article>
-      <details class="more" id="analysis" open>
+      <details class="more" id="analysis">
         <summary>Market analysis</summary>
         <div class="more__body"><p class="more__full">Manufacturing Capacity Exchange (Fractional CNC Time Brokerage) and Cosolvent-Powered Specialty Machining. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#22c55e;border:1px solid #22c55e44;">Easy</span><span class="blog-tag">manufacturing</span><span class="blog-tag">cnc</span><span class="blog-tag">capacity</span><span class="blog-tag">ontario</span><span class="blog-tag">thin-markets</span><span class="blog-tag">ai</span><span class="blog-tag">cosolvent</span><span class="blog-tag">market-design</span></div>
       <div class="panel-section">
         <div class="panel-section__label">The Thin Market Problem</div>
         <p>In Canadian manufacturing, admitting you have idle machines signals business distress — customers read it as revenue decline, banks read it as covenant risk, competitors read it as opportunity. Simultaneously, a manufacturer with a capability gap will never publicly announce they cannot fill their own order. Both sides are deliberately hiding. The result is that a five-axis machining center in Hamilton runs one shift while a robotics integrator in Kitchener books $400,000 of new machine capital for six weeks of work — because the confidential intermediary that would let them exchange capacity without disclosure does not exist. Unlike commodity spot markets, manufacturing capacity cannot be advertised openly without strategic cost. The platform must protect secrets, not merely reduce search friction.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Strategic Concealment Problem</div>
+        <div class="story-body"><p>In manufacturing, admitting you have idle machines is like admitting you're losing customers, and no shop will announce that it can't fill its own order. Both sides hide on purpose. This is active concealment, not passive opacity, so the remedy must be a confidential intermediary rather than a listing platform.</p>
+<p>Priya would gladly rent her second shift to another manufacturer, the way an airline leases gate space off-peak. Jonas's options were word of mouth (three calls, no match), directories (seventeen cold calls), or offshore (twelve time zones of risk on his first major contract). Priya has exactly what Jonas needs, sixty kilometres away. Neither knows the other exists.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -410,6 +419,10 @@
         <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
         <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
         AI Trusted Intermediary, AI Memory, AI Matching. Tagged by an AI model against the resistance cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>A listing platform cannot solve this: once spare capacity is listed publicly, the cost of being seen destroys the deal. Keeping secrets is the exchange's main job. <a href="../thin-markets.html">Thin market infrastructure</a> lets a shop tell a trusted intermediary what it would never tell competitors, customers or lenders.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
@@ -448,7 +461,7 @@
         <div class="opp-card__revenue">&#128181; Group procurement coordination margin on raw material and consumable tooling orders aggregated across matched capacity exchange partners (8–14%); preferred supplier network subscription; platform earns procurement revenue from every active capacity exchange relationship it maintains</div>
       </div></div>
       </details>
-      <nav class="story-bar story-bar--end" data-here="blog/manufacturing-scenarios-capacity.html#story-start" data-names="1"><a data-step="prev" href="../blog/manufacturing-scenarios-testing.html" title="Fractional Testing Lab Access">← Fractional Testing Lab Access</a><a data-step="next" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">Regional-Content Sourcing for Auto Parts →</a></nav>
+      <nav class="story-bar story-bar--end" data-here="catalog/mfg-fractional-capacity.html" data-names="1"><a data-step="prev" href="../catalog/mfg-fractional-testing.html" title="Fractional Testing Lab Access">← Fractional Testing Lab Access</a><a data-step="next" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">Regional-Content Sourcing for Auto Parts →</a></nav>
     </div>
   </section>
 

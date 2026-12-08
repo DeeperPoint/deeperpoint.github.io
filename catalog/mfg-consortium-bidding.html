@@ -313,11 +313,6 @@
     }
     .story-note p { margin: 0; }
     .story-note a { color: #818cf8; }
-    .story-read {
-      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
-      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
-    }
-    .story-read:hover { background: #4f46e5; }
     .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
     .more:first-of-type { margin-top: 2.5rem; }
     .more > summary {
@@ -384,21 +379,39 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <nav class="story-bar" data-here="blog/ontario-roadmap-part3-pocket.html"><a href="../catalog/index.html#mfg-consortium-bidding">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">← Previous</a><a data-step="next" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">Next →</a></span></nav>
+      <nav class="story-bar" data-here="catalog/mfg-consortium-bidding.html"><a href="../catalog/index.html#mfg-consortium-bidding">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">← Previous</a><a data-step="next" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">Next →</a></span></nav>
       <div class="detail-label">Manufacturing &middot; Manufacturing Consortium Assembly</div>
       <h1 class="detail-title">SMB Consortium Contract Bidding</h1>
       <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built. An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: <a href="../catalog/index.html#how-made">how these were made</a>. Where the story speaks of &ldquo;the platform&rdquo;, it means a new matching service based on that design, not the forums, directories or brokers people use today.</p>
       
       <article class="story-lead">
         <h2 class="story-title">The Virtual Tier-One</h2>
-        <a class="story-read" href="../blog/ontario-roadmap-part3-pocket.html">Read the story &rarr;</a>
+        <ul class="story-cast"><li>Mae Chen - business development manager, precision machining shop, Mississauga ON</li><li>Carlos Reyes - owner, custom electrical enclosure fabricator, Hamilton ON</li><li>Ingrid Larsson - structural steel fabrication manager, Cambridge ON</li></ul>
+        <div class="story-body"><p><strong>Mae</strong> uploads the RFP and enters her shop's capability profile: five-axis machining, aerospace aluminum and stainless steel, AS9100D certification, Mississauga. The platform extracts the contract's full capability requirements from the RFP document and maps them against her shop's coverage. Gap: electrical enclosure fabrication, structural steel, AAMA 2605 coating.</p>
+<p>The platform initiates a consortium search. It has the capability profiles of 340 registered Ontario manufacturing shops — certifications, equipment, process capabilities, quality system status, and consortium availability flags.</p>
+<p><strong>Carlos Reyes</strong> in Hamilton registered his custom electrical enclosure shop six months ago: UL 508A panel shop certification, NEMA enclosure ratings, sheet metal fabrication, powder coating in-house. His consortium availability flag is active.</p>
+<p><strong>Ingrid Larsson</strong> in Cambridge manages structural steel fabrication for a mid-size shop: CSA W47.1 fusion welding certification, structural steel fabrication to CSA S16, heavy steel forming. Consortium: available.</p>
+<p>The platform matches capability gaps against registered profiles. In 72 hours, a capability-complete three-shop consortium is assembled and all parties have confirmed participation. The platform generates a consortium teaming agreement (standard CME template, pre-reviewed by legal counsel), an integrated project schedule mapping each shop's work package to the contract deliverables, and a Virtual Tier-One capability brief presenting the assembled team as a unified manufacturing entity.</p>
+<hr />
+<p>The capability brief is the critical document. It does not present three separate shops. It presents a single manufacturing operation with integrated quality management, unified project oversight, and demonstrated combined capability for every specification in the RFP. Mae's shop is the prime. Carlos and Ingrid are named teaming partners with verified capability profiles attached.</p>
+<p>The consortium submits the bid on day 28.</p>
+<p>Three weeks later, the evaluation committee shortlists two bids: a vertically integrated prime from Quebec and Mae's consortium. The committee's evaluation notes that the consortium's combined capability profile and integrated QMS documentation match the prime's offering at lower total cost.</p>
+<p>The consortium is awarded the contract.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. The Ontario clean-energy procurement landscape and SMB capability dynamics are real. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
       </article>
-      <details class="more" id="analysis" open>
+      <details class="more" id="analysis">
         <summary>Market analysis</summary>
         <div class="more__body"><p class="more__full">SMB Manufacturing Consortium for Large Contract Bidding. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#22c55e;border:1px solid #22c55e44;">Easy</span><span class="blog-tag">manufacturing</span><span class="blog-tag">consortium</span><span class="blog-tag">ontario</span><span class="blog-tag">clean-energy</span><span class="blog-tag">automotive</span><span class="blog-tag">thin-markets</span><span class="blog-tag">ai</span><span class="blog-tag">cosolvent</span><span class="blog-tag">market-design</span></div>
       <div class="panel-section">
         <div class="panel-section__label">The Thin Market Problem</div>
         <p>Large industrial procurement contracts — government infrastructure, Tier-1 supply chains, clean energy programs — routinely specify integrated manufacturing capability that exceeds what any single SMB can deliver. A $40M contract for battery storage enclosure systems might require five-axis precision machining, custom electrical enclosure fabrication, structural steel subframes, powder coating certified to AAMA 2605, and project-level quality documentation (ISO 9001, CSA Z462). Any one shop has two or three of these capabilities; none has all five. The theoretical solution — consortium bidding — fails in practice because assembling a consortium of unknown shops with unverified complementary capabilities, negotiating teaming agreements, and submitting a coherent RFP response within a 30-day window is impossible without pre-existing relationships. Large integrators win these contracts by default, not because they are more capable, but because they solved the coordination problem through vertical integration.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Contract Nobody Small Can Win Alone</div>
+        <div class="story-body"><p>The RFP lands on Mae Chen's desk on a Tuesday morning. Battery storage enclosure systems for a provincial clean-energy infrastructure program. 500 units over 18 months. Precision machined mounting hardware, custom electrical enclosures, structural steel subframes, AAMA 2605 powder coating. ISO 9001 required. Single-source accountability. $40M contract.</p>
+<p>Mae's shop does the precision machining. She cannot do the enclosures, the structural steel, or the coating. She cannot provide single-source accountability across five capability domains. She cannot write a unified QMS for capabilities she doesn't have.</p>
+<p>She has thirty days. The last time she tried to assemble a consortium, it took eight weeks to verify capabilities, negotiate teaming terms, and align quality systems — and the RFP had already closed.</p>
+<p>This time, she logs into the CME Consortium Assembly platform.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -410,6 +423,12 @@
         <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
         <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
         AI-Enabled Aggregation, AI Memory, AI Trusted Intermediary, AI Matching. Tagged by an AI model against the resistance cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>The capability to win this contract existed in Ontario before the platform. Mae, Carlos, and Ingrid collectively had everything the RFP required. The bottleneck was not capability — it was coordination speed.</p>
+<p>Without a platform that holds verified capability profiles, assembles capability-complete matches, generates teaming documentation, and produces a unified bid package, the coordination problem takes longer than the RFP window. Large integrators win by default.</p>
+<p><a href="../thin-markets.html">Thin market infrastructure</a> does not create manufacturing capability that doesn't exist. It assembles the capability that exists into configurations that can compete — within windows that previously made competition impossible.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
@@ -448,7 +467,7 @@
         <div class="opp-card__revenue">&#128181; Performance bond coordination margin (1–2% of bond value); consortium supply chain finance coordination margin connecting matched consortium members to milestone-based project financing (8–12% APR equivalent); platform earns finance coordination revenue from every awarded consortium contract it facilitates</div>
       </div></div>
       </details>
-      <nav class="story-bar story-bar--end" data-here="blog/ontario-roadmap-part3-pocket.html" data-names="1"><a data-step="prev" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">← Regional-Content Sourcing for Auto Parts</a><a data-step="next" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">Tariff-Displaced Fabrication Capacity →</a></nav>
+      <nav class="story-bar story-bar--end" data-here="catalog/mfg-consortium-bidding.html" data-names="1"><a data-step="prev" href="../catalog/mfg-regional-content-auto-parts-sourcing.html" title="Regional-Content Sourcing for Auto Parts">← Regional-Content Sourcing for Auto Parts</a><a data-step="next" href="../catalog/mfg-tariff-displaced-fabrication-capacity.html" title="Tariff-Displaced Fabrication Capacity">Tariff-Displaced Fabrication Capacity →</a></nav>
     </div>
   </section>
 

@@ -313,11 +313,6 @@
     }
     .story-note p { margin: 0; }
     .story-note a { color: #818cf8; }
-    .story-read {
-      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
-      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
-    }
-    .story-read:hover { background: #4f46e5; }
     .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
     .more:first-of-type { margin-top: 2.5rem; }
     .more > summary {
@@ -384,21 +379,37 @@
 
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
-      <nav class="story-bar" data-here="blog/manufacturing-scenarios-testing.html"><a href="../catalog/index.html#mfg-fractional-testing">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../blog/manufacturing-scenarios-skills.html#story-start" title="Fractional Manufacturing Specialist Skills">← Previous</a><a data-step="next" href="../blog/manufacturing-scenarios-capacity.html#story-start" title="Manufacturing Capacity Exchange">Next →</a></span></nav>
+      <nav class="story-bar" data-here="catalog/mfg-fractional-testing.html"><a href="../catalog/index.html#mfg-fractional-testing">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/mfg-fractional-skills.html" title="Fractional Manufacturing Specialist Skills">← Previous</a><a data-step="next" href="../catalog/mfg-fractional-capacity.html" title="Manufacturing Capacity Exchange">Next →</a></span></nav>
       <div class="detail-label">Manufacturing &middot; Testing and Certification Services</div>
       <h1 class="detail-title">Fractional Testing Lab Access</h1>
       <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built. An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: <a href="../catalog/index.html#how-made">how these were made</a>. Where the story speaks of &ldquo;the platform&rdquo;, it means a new matching service based on that design, not the forums, directories or brokers people use today.</p>
       
       <article class="story-lead">
         <h2 class="story-title">The Tensile Test That Almost Didn&#x27;t Happen</h2>
-        <a class="story-read" href="../blog/manufacturing-scenarios-testing.html">Read the story &rarr;</a>
+        <ul class="story-cast"><li>Marcus Webb - quality manager, steel fabrication shop, Sudbury ON</li><li>Dr. Anita Sousa - materials lab coordinator, college engineering department, North Bay ON</li></ul>
+        <div class="story-body"><p><strong>Marcus Webb</strong> manages quality at a structural steel fabrication shop in Sudbury. He's landed a contract to fabricate rail car underframe components — his largest project in three years. The contract is conditional on completing a CWB weld procedure qualification for Gr. 350W plate in the 1G and 2G positions before work begins.</p>
+<p>His usual testing lab in Sudbury has a six-week wait. The contract closes in three weeks. He spends two days calling every testing lab he can find listed. One has the capacity but is not CWB-accredited for the specific procedure scope. One has the accreditation but won't schedule external clients.</p>
+<p>He enters his requirement on a CWB Group-sponsored MarketForge platform: material grade (Gr. 350W, CSA W59), joint design, welding positions (1G, 2G), test types required (tensile, root bend, face bend), required accreditation (CWB-recognized test facility), available window (current week or next).</p>
+<hr />
+<p><strong>Dr. Anita Sousa</strong> coordinates the materials testing lab at a Northern Ontario college engineering department. The lab holds ISO 17025 accreditation and is a CWB-recognized test facility for structural steel procedure qualification. Their 200 kN universal testing machine and bend test fixture are booked two days this month. The other eighteen working days are available.</p>
+<p>The lab registered its accreditation scope, fixture inventory, and available calendar on the same platform six weeks ago. They haven't had an inquiry yet.</p>
+<p>The platform matches Marcus's test requirements against the lab's accreditation scope and available schedule. ISO 17025 accreditation: confirmed for the required test types. CWB recognition: confirmed. Available window: Thursday and Friday of this week. Location: 90 km south of Marcus's shop.</p>
+<p>Both parties receive the match. Marcus gets a capability brief including the lab's accreditation certificate reference, available time slots, and an outline of the documentation package the lab will produce. Dr. Sousa receives a test requirement summary and a request to confirm the Thursday slot.</p>
+<p>The qualification testing is completed Thursday. The documentation package — tensile test reports, bend test photographs, inspector sign-off — is assembled by Friday afternoon.</p>
+<p>Marcus submits the qualification dossier Monday. The contract proceeds.</p></div>
+        <div class="story-note"><p><em>Characters are fictional. The CWB qualification requirements and testing market dynamics are real. <a href="../marketforge.html">DeeperPoint</a> is building the infrastructure this story describes.</em></p></div>
       </article>
-      <details class="more" id="analysis" open>
+      <details class="more" id="analysis">
         <summary>Market analysis</summary>
         <div class="more__body"><p class="more__full">Fractional Destructive Testing and Certification Lab Access. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span><span class="blog-tag">manufacturing</span><span class="blog-tag">testing</span><span class="blog-tag">certification</span><span class="blog-tag">welding</span><span class="blog-tag">ontario</span><span class="blog-tag">thin-markets</span><span class="blog-tag">ai</span><span class="blog-tag">market-design</span></div>
       <div class="panel-section">
         <div class="panel-section__label">The Thin Market Problem</div>
         <p>Destructive testing for weld procedure qualification, material certification, and structural component validation requires certified equipment — universal tensile testers, Charpy impact pendulums, radiographic inspection, bend test fixtures — that most SMB fabricators cannot afford to own. This equipment sits in college materials labs, university research facilities, and independent testing houses at significant underutilization. But these institutions do not advertise test availability in channels that fabricators monitor, and fabricators do not know which facilities hold which certifications (ISO 17025, CWB, ASME) or have the specific test fixtures their procedure qualification requires. The result: shops source testing through word of mouth, travel hundreds of kilometres for a single test, or delay critical contracts while searching for a qualified lab.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Certification Bottleneck</div>
+        <div class="story-body"><p>Weld procedure qualification is not optional. Before a CWB-certified shop can weld a structural component to a new specification, they must develop a Welding Procedure Specification and qualify it through destructive testing — tensile tests, bend tests, sometimes Charpy impact tests — conducted in a certified laboratory and witnessed by a CWB inspector.</p>
+<p>The labs that can do this work exist. Most of them are running their testing equipment at a fraction of capacity. The shops that need this work done cannot find the labs — because institutional labs do not advertise testing availability in channels that fabricators monitor.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Dominant Forces</div>
@@ -410,6 +421,12 @@
         <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
         <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
         AI Matching, AI Trusted Intermediary, AI Memory, AI Input Translation, AI-Enabled Aggregation. Tagged by an AI model against the resistance cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>The testing lab and the fabrication shop are 90 km apart. The accreditation the shop needs is exactly what the lab holds. The schedule window the shop needs is exactly when the lab is available. This is a matching problem, not a supply problem.</p>
+<p>Without a platform that indexes accreditation scope, available schedule, and geographic accessibility together, the match does not happen. Marcus extends his search, the contract is delayed, and the college lab runs its equipment at 20% utilization for another month.</p>
+<p><a href="../thin-markets.html">Thin market infrastructure</a> does not create more certified labs. It makes the ones that exist findable to the shops that need them — before the contract window closes.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
@@ -448,7 +465,7 @@
         <div class="opp-card__revenue">&#128181; Annual subscription per shop ($99–$199/year); automated renewal reminder service per lab ($299–$499/year)</div>
       </div></div>
       </details>
-      <nav class="story-bar story-bar--end" data-here="blog/manufacturing-scenarios-testing.html" data-names="1"><a data-step="prev" href="../blog/manufacturing-scenarios-skills.html#story-start" title="Fractional Manufacturing Specialist Skills">← Fractional Manufacturing Specialist Skills</a><a data-step="next" href="../blog/manufacturing-scenarios-capacity.html#story-start" title="Manufacturing Capacity Exchange">Manufacturing Capacity Exchange →</a></nav>
+      <nav class="story-bar story-bar--end" data-here="catalog/mfg-fractional-testing.html" data-names="1"><a data-step="prev" href="../catalog/mfg-fractional-skills.html" title="Fractional Manufacturing Specialist Skills">← Fractional Manufacturing Specialist Skills</a><a data-step="next" href="../catalog/mfg-fractional-capacity.html" title="Manufacturing Capacity Exchange">Manufacturing Capacity Exchange →</a></nav>
     </div>
   </section>
 
