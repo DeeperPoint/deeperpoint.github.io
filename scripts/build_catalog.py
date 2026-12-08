@@ -14,6 +14,9 @@ Changes from v1:
   - 2026-12-03: a title opens its story directly. The reading panel, the card view
     and the tabs are gone. The story comes first on each entry page, with the market
     analysis and the funding possibilities folded below it.
+  - 2026-12-08: every entry shows its own story. Blog posts are legacy material and
+    independent of the catalog (owner): story.blog_slug no longer sends a reader to
+    the blog. build_blog.py still reads it, to link a post to its market analysis.
 
 YAML schema for each scenario file:
     id, title, sector, sub_sector, forge_tier, status, tags
@@ -32,9 +35,8 @@ YAML schema for each scenario file:
                           story, so it must stand on its own; Acts A and C go to the market
                           analysis. The closing italic "fictional" note ends Act C and is
                           shown under the story.
-      blog_slug: ...   <- optional; only set when promoted to blog
-      blog_story_heading: ...  <- optional; the id of the heading where the post's story starts,
-                          for a post that opens with analysis (e.g. act-b-the-story)
+      blog_slug: ...   <- legacy; the blog post written from this idea. Not used here.
+      blog_story_heading: ...  <- legacy; not used here.
 
 Usage:
     python scripts/build_catalog.py
@@ -56,7 +58,6 @@ SCENARIOS_DIR = SITE_ROOT / "catalog" / "scenarios"
 UNLISTED_DIR = SITE_ROOT / "catalog" / "unlisted"
 CATALOG_OUT = SITE_ROOT / "catalog"
 SITE_URL = "https://deeperpoint.com"
-BLOG_POSTS_DIR = SITE_ROOT / "blog" / "posts"
 REDIRECTS_FILE = CATALOG_OUT / "redirects.yaml"
 
 FORGE_TIER_COLORS = {1: "#22c55e", 2: "#f59e0b", 3: "#ec4899"}
@@ -382,11 +383,6 @@ PAGE_HEAD = """<!-- Copyright (c) 2026 Mustafa Uzumeri. All rights reserved. -->
     }
     .story-note p { margin: 0; }
     .story-note a { color: #818cf8; }
-    .story-read {
-      display: inline-flex; margin: .5rem 0 0; padding: .65rem 1.4rem; border-radius: 22px;
-      background: #6366f1; color: #fff; font-size: .92rem; font-weight: 600; text-decoration: none;
-    }
-    .story-read:hover { background: #4f46e5; }
     .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
     .more:first-of-type { margin-top: 2.5rem; }
     .more > summary {
@@ -1070,24 +1066,6 @@ def buildIndexPage(scenarios):
 # ---------------------------------------------------------------------------
 
 
-def loadBlogStory(blog_slug):
-    """Return (title, summary) from a blog post's frontmatter, or None if there is no such post.
-
-    Used when a catalog idea's story lives on the blog: the catalog then shows the
-    blog story's own title and summary, since the two versions can differ in
-    characters and setting.
-    """
-    path = BLOG_POSTS_DIR / f"{blog_slug}.md"
-    if not path.exists():
-        return None
-    match = re.search(r"^---\s*\n(.*?)\n---\s*\n", path.read_text(encoding="utf-8"), flags=re.DOTALL | re.MULTILINE)
-    if not match:
-        return None
-    meta = yaml.safe_load(match.group(1)) or {}
-    title = re.sub(r"^(?:Market Scenario|Workshop Notes)\s*[:\-\u2013\u2014]\s*", "", str(meta.get("title", "")))
-    return title, str(meta.get("summary", ""))
-
-
 _CARDS = None
 
 
@@ -1138,24 +1116,9 @@ def challengesPanel(slugs):
       </div>"""
 
 
-def blogSlug(s):
-    """The slug of the blog post carrying this idea's story, or "" if the story is inline."""
-    slug = (s.get("story") or {}).get("blog_slug", "")
-    return slug if slug and (BLOG_POSTS_DIR / f"{slug}.md").exists() else ""
-
-
 def storyPath(s):
-    """Where a title in the list goes, relative to the site root.
-
-    A blog post that opens with analysis names the heading where its story begins
-    (story.blog_story_heading). build_blog.py marks that spot #story-start, and the
-    link opens there.
-    """
-    slug = blogSlug(s)
-    if not slug:
-        return f"catalog/{s.get('id', 'unknown')}.html"
-    anchor = "#story-start" if (s.get("story") or {}).get("blog_story_heading") else ""
-    return f"blog/{slug}.html{anchor}"
+    """Where a title in the list goes, relative to the site root: the entry's own page."""
+    return f"catalog/{s.get('id', 'unknown')}.html"
 
 
 def shortTitle(s):
@@ -1273,11 +1236,7 @@ def section(label, inner):
 
 
 def buildDetailPage(s, prev=None, nxt=None, listed=True):
-    """One idea's page: the story first, with market analysis and funding folded below.
-
-    An idea whose story is on the blog gets a link to it in the story's place,
-    and the catalog list links straight to the post.
-    """
+    """One idea's page: the story first, with market analysis and funding folded below."""
     sid = s.get("id", "unknown")
     title = escHtml(s.get("title", "Untitled"))
     sector = sectorLabel(s.get("sector", "other"))
@@ -1286,20 +1245,10 @@ def buildDetailPage(s, prev=None, nxt=None, listed=True):
     me = s.get("market_example", {})
     opps = s.get("sponsor_opportunities", [])
     story = s.get("story") or {}
-    slug = blogSlug(s)
-    if story.get("blog_slug") and not slug:
-        print(f"  WARNING {sid}: story.blog_slug '{story['blog_slug']}' has no blog post; showing the inline story")
 
     # --- The story ---
     act_a = act_c = None
-    if slug:
-        blog_title = loadBlogStory(slug)[0] or story.get("title", "")
-        story_html = f"""
-      <article class="story-lead">
-        <h2 class="story-title">{escHtml(blog_title)}</h2>
-        <a class="story-read" href="../{storyPath(s)}">Read the story &rarr;</a>
-      </article>"""
-    elif story.get("body"):
+    if story.get("body"):
         body, act_a, act_c, note = storyParts(story["body"], story.get("act_a_is_story", False))
         cast = "".join(f"<li>{escHtml(str(c).split(';')[0].strip())}</li>" for c in story.get("characters", []))
         note_html = f'<div class="story-note">{markdownToHtml(note)}</div>' if note else ""
@@ -1365,7 +1314,7 @@ def buildDetailPage(s, prev=None, nxt=None, listed=True):
       <h1 class="detail-title">{escHtml(shortTitle(s))}</h1>
       <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.{made_note}</p>
       {story_html}
-      <details class="more" id="analysis"{" open" if slug else ""}>
+      <details class="more" id="analysis">
         <summary>Market analysis</summary>
         <div class="more__body">{analysis}</div>
       </details>
