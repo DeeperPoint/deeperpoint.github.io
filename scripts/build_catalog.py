@@ -300,6 +300,13 @@ PAGE_HEAD = """<!-- Copyright (c) 2026 Mustafa Uzumeri. All rights reserved. -->
       border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
       margin: 1rem 0; color: #94a3b8; font-style: italic;
     }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
     .idea-note {
       border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
       padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
