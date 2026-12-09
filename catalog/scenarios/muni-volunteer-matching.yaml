@@ -55,7 +55,7 @@ sponsor_opportunities:
 story:
   title: "The Class AZ License at 2 AM"
   status: published
-  summary: "A January ice storm has downed power lines in a northern Ontario municipality. The EOC needs two volunteers with Class AZ truck licenses and WHMIS certification to move emergency generator fuel within a restricted zone. The volunteer roster has 847 names. The Emergency Coordinator has no way to search it by license class."
+  summary: "A January ice storm has downed power lines in a northern Ontario municipality. The Emergency Operations Centre needs two volunteers with Class AZ truck licenses and WHMIS certification to move emergency generator fuel within a restricted zone. The volunteer roster has 847 names, and the coordinator has no way to search it by license class. A volunteer matching service that records licenses, certificates and availability returns the right name in four seconds."
   characters:
     - "Sandra — Emergency Operations Centre coordinator, northern Ontario municipality"
     - "Dale — retired transport logistics manager, volunteer with Class AZ license, same municipality"
@@ -70,29 +70,34 @@ story:
 
     Dale has all of those things. He retired from transport logistics three years ago. He's been on the volunteer roster for five years. He'd like to help. His entry in the spreadsheet says "transportation." The Emergency Coordinator doesn't know what Dale's license class is because no one asked.
 
-    The following is a fictional account of how MarketForge makes Dale findable at 2 AM.
+    The following is a fictional account of how a matching service could make Dale findable at 2 AM.
 
     ---
 
     ## Act B — The Story
 
-    **Sandra** is the Emergency Operations Centre coordinator for a northern Ontario municipality of 18,000 residents. It is 2:17 AM on a January Tuesday. An ice storm has disabled fourteen distribution transformers. The EOC is operational. Power restoration is expected in 36–48 hours. Emergency warming centres are being activated. The problem: the municipality's two emergency generators need to be refuelled from a restricted-access fuel storage yard, and the task requires a Class AZ license (air-brake equipped heavy vehicle) and a valid WHMIS certificate because the storage yard handles compressed gas cylinders.
+    **Sandra** is the Emergency Operations Centre (EOC) coordinator for a northern Ontario municipality of 18,000 residents. It is 2:17 AM on a Tuesday in January. An ice storm has disabled fourteen distribution transformers, and power is not expected back for 36 to 48 hours. The EOC is running and emergency warming centres are being opened. The municipality's two emergency generators need to be refuelled from a restricted-access fuel storage yard. The job requires a Class AZ license, for heavy vehicles with air brakes, and a valid WHMIS certificate in handling hazardous materials, because the yard also handles compressed gas cylinders.
 
-    Sandra opens the volunteer roster spreadsheet. 847 names. She filters by "transportation." 43 names. She does not know which of those 43 have an AZ license. She starts calling. It is now 2:24 AM.
-
-    ---
-
-    **Dale** is a 61-year-old retired transport logistics manager with thirty-two years of commercial vehicle experience. He holds a valid Ontario Class AZ license, a current WHMIS 2015 certificate, and has confined space entry certification from a prior career role. He has been a municipal volunteer for five years. He responded to the last major storm event and drove a municipal truck for twelve hours. He is awake at 2 AM reading — he doesn't sleep well.
-
-    In the alternate version of this story, Dale's volunteer profile on the MarketForge platform encodes his license class (AZ), his WHMIS certification and expiry date, his confined space entry certification, his pickup truck availability (yes, available), and his location (11 minutes from the fuel storage yard). His availability status is set to "Available" — he updated it when the storm warning was issued.
-
-    The EOC activation query — Class AZ license, WHMIS certification, fuel handling zone access, available right now, within 25 km — returns Dale's name in four seconds. Sandra's alternative: a text message is sent to Dale through the platform's SMS activation channel. Dale responds within three minutes.
+    Sandra opens the volunteer roster, a spreadsheet of 847 names whose only guide to skills is an "area of interest" column. She filters by "transportation" and gets 43 names. Nothing tells her which of the 43 hold an AZ license. She starts calling. It is now 2:24 AM.
 
     ---
 
-    The **Generative Match Story** doesn't apply in an emergency activation — the scenario is generated in real time for Sandra's screen, showing Dale's certification status, expiry dates, prior activation history, and the liability framework applicable to his deployment as a municipal volunteer under the Municipal Emergency Management Act. Sandra approves the activation. Dale is fuelling the generator by 3:10 AM.
+    **Dale** is 61, a retired transport logistics manager with thirty-two years of commercial vehicle experience. He holds a valid Ontario Class AZ license and a current WHMIS 2015 certificate, and has confined space entry certification from an earlier job. He has been a municipal volunteer for five years, and in the last major storm he drove a municipal truck for twelve hours. He is awake at 2 AM, reading; he doesn't sleep well. His line in the spreadsheet says "transportation."
 
-    Without the platform, Sandra calls through the transportation list for ninety minutes before finding someone with the right license at 3:48 AM. The warming centre on Maple Street runs out of generator power at 3:22 AM. Thirty-one elderly residents are bussed to the high school in the cold.
+    In another version of this night, the municipality keeps its volunteers in a matching service that can be searched by exact qualification. Dale's profile there records his license class (AZ), his WHMIS certificate and its expiry date, his confined space entry certification, that his pickup truck is available, and his location, 11 minutes from the fuel storage yard. His status reads "Available"; he set it when the storm warning was issued.
+
+    Sandra's activation query (Class AZ license, WHMIS certification, fuel handling zone access, available right now, within 25 km) returns Dale's name in four seconds. Instead of working down a call list, she has the service send him a text message, and he replies within three minutes.
+
+    ---
+
+    In an emergency there is no time for the fuller account the service normally writes about a match. It generates a summary for Sandra's screen on the spot: Dale's certifications and their expiry dates, his earlier activations, and the liability rules that cover him as a municipal volunteer under the Municipal Emergency Management Act. Sandra approves the activation. Dale is fuelling the generator by 3:10 AM.
+
+    Without the service, Sandra calls through the transportation list for ninety minutes and finds someone with the right license at 3:48 AM. The warming centre on Maple Street runs out of generator power at 3:22 AM, and thirty-one elderly residents are bussed to the high school in the cold.
+
+    <figure class="story-figure">
+      <img src="../images/catalog/muni-volunteer-matching-timeline.png" alt="Two timelines of the same night, from 2:00 to 4:00 AM. With the roster spreadsheet, Sandra starts calling at 2:24 and finds a licensed driver at 3:48, after the Maple Street warming centre lost generator power at 3:22. With the matching service, Dale is fuelling the generator by 3:10, before the power would have run out." loading="lazy">
+      <figcaption>Figure. The same night twice: the call list finds a driver 26 minutes after the warming centre loses power; the matching service has Dale fuelling 12 minutes before.</figcaption>
+    </figure>
 
     ---
 
