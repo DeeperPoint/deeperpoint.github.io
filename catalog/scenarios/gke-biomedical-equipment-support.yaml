@@ -53,14 +53,14 @@ story:
   characters:
     - "Festus — chief biomedical technician, national referral hospital, Accra; 15 years of medical equipment experience"
     - "Ingrid — retired biomedical engineer, former NHS Trust lead for medical imaging, now volunteer"
-  summary: "A Ghanaian hospital's 1.5T MRI scanner has been offline for eleven weeks with a gradient amplifier fault that Festus has correctly diagnosed but cannot resolve without firmware-level guidance specific to that amplifier generation. Ingrid spent twelve years maintaining the identical platform."
+  summary: "A Ghanaian hospital's 1.5T MRI scanner has been offline for eleven weeks with a gradient amplifier fault that Festus has correctly diagnosed but cannot resolve without firmware-level guidance specific to that amplifier generation. A matching service for equipment support finds Ingrid, who spent twelve years maintaining the identical platform."
   act_a_is_story: true
   body: |
     ## Act A — The Right Diagnosis, the Missing Depth
 
-    Festus has been working with medical imaging equipment for fifteen years. He trained in Ghana, completed advanced biomedical instrumentation courses through a WHO technical training program, and has maintained the hospital's equipment portfolio through the full range of routine faults — power supply failures, cooling system degradation, software licensing issues, detector calibration drift. He is not a novice. He is not a generalist asking for somebody to solve his problem. He is a specialist in medical imaging maintenance who has encountered a fault that requires knowledge he does not have — knowledge that is specific to a single component generation in a single scanner platform.
+    Festus is the chief biomedical technician at a national referral hospital in Accra, and he has worked with medical imaging equipment for fifteen years. He trained in Ghana, completed advanced biomedical instrumentation courses through a WHO technical training program, and has kept the hospital's equipment running through the full range of routine faults: power supply failures, cooling system degradation, software licensing issues, detector calibration drift. He is a specialist, not a novice, but the fault he faces now needs knowledge he does not have, specific to a single component generation in a single scanner platform.
 
-    The scanner is a Siemens MAGNETOM Avanto 1.5T, installed in 2014. The fault is in the gradient amplifier — an E10 error indicating overdrive interrupt on the X-gradient channel. Festus has isolated the fault to the amplifier board. He has replaced the most likely failure components based on the service manual. The fault persists. The next diagnostic steps require firmware-level diagnostics accessible only through Siemens' remote service interface, which requires a paid contract the hospital cannot afford, or through someone who has operated the Siemens NUMARIS/4 service environment on this amplifier generation.
+    The scanner is a Siemens MAGNETOM Avanto 1.5T MRI, installed in 2014. The fault is in the gradient amplifier, which drives the coils that let the scanner tell where in the body each signal comes from. It shows an E10 error, indicating an overdrive interrupt on the X-gradient channel. Festus has isolated the fault to the amplifier board and, following the service manual, replaced the components most likely to have failed. The fault persists. The next diagnostic steps are firmware-level, run through the scanner's own control software, and two routes lead there: Siemens' remote service interface, which requires a paid contract the hospital cannot afford, or someone who has worked in the Siemens NUMARIS/4 service environment on this amplifier generation.
 
     The scanner has been offline for eleven weeks. The hospital's neurology and oncology departments have no cross-sectional imaging.
 
@@ -68,13 +68,13 @@ story:
 
     ## Act B — The Story
 
-    Festus submitted the fault profile to the MarketForge biomedical equipment support platform: equipment model (MAGNETOM Avanto 1.5T), fault code (E10, X-gradient overdrive interrupt), diagnostic steps completed, firmware version (VA25A), local capability (trained biomedical technician, oscilloscope, multimeter, no remote service access). His profile included his diagnostic log with voltage readings and component replacement history.
+    Festus submitted the fault profile to a matching service that connects hospital technicians with engineers who know their exact equipment: equipment model (MAGNETOM Avanto 1.5T), fault code (E10, X-gradient overdrive interrupt), diagnostic steps completed, firmware version (VA25A), and local capability (trained biomedical technician, oscilloscope, multimeter, no remote service access). He attached his diagnostic log, with voltage readings and the history of the components he had replaced.
 
-    **Ingrid** retired from the NHS Trust's medical imaging biomedical team three years ago after twelve years as the lead engineer responsible for a fleet of Siemens 1.5T systems. She has navigated the NUMARIS/4 service environment on the Avanto platform through dozens of complex faults. She registered on the platform after receiving a newsletter from a medical volunteer organization; her profile listed her specific equipment experience by manufacturer, model, and firmware generation.
+    **Ingrid** retired three years ago from the medical imaging biomedical team of a British NHS Trust, after twelve years as the lead engineer responsible for a fleet of Siemens 1.5T systems. She has worked through dozens of complex faults in the NUMARIS/4 service environment on the Avanto platform. She registered with the service after receiving a newsletter from a medical volunteer organization, and her profile listed her equipment experience by manufacturer, model and firmware generation.
 
-    The platform surfaced Festus's fault request against her profile: MAGNETOM Avanto, VA25A firmware, gradient amplifier fault. Ingrid accepted the engagement request the same day.
+    The service matched Festus's fault request to her profile: MAGNETOM Avanto, VA25A firmware, gradient amplifier fault. Ingrid accepted the engagement the same day.
 
-    Their first video session lasted ninety minutes. Ingrid walked Festus through the NUMARIS/4 gradient diagnostic log interpretation — the specific register values that distinguish a driver transistor failure from a power bus ripple issue. Festus shared his oscilloscope readings. By the end of the session, they had identified the fault as a ripple capacitor bank failure in the DC bus filter — not a component Festus had replaced, because the service manual fault tree did not lead there without the firmware log interpretation.
+    Their first video session lasted ninety minutes. Ingrid walked Festus through reading the NUMARIS/4 gradient diagnostic log, and the register values that distinguish a failed driver transistor from ripple on the power bus. Festus shared his oscilloscope readings. By the end of the session they had traced the fault to a failed ripple capacitor bank in the DC bus filter. Festus had not replaced it, because the service manual's fault tree does not lead there without reading the firmware log.
 
     The capacitor bank cost $340 from a Siemens-compatible parts supplier. Festus sourced it within a week.
 
@@ -82,9 +82,9 @@ story:
 
     ---
 
-    Ingrid documented the diagnostic pathway in a structured technical note through the platform's knowledge capture tool. The note — MAGNETOM Avanto VA25A, E10 gradient overdrive, DC bus ripple capacitor failure — is now accessible to every facility in the platform's network.
+    Ingrid wrote up the diagnostic pathway as a structured technical note in the service's knowledge record. The note — MAGNETOM Avanto VA25A, E10 gradient overdrive, DC bus ripple capacitor failure — is now open to every facility in the service's network.
 
-    Three months later, a hospital in Nigeria with the identical fault found the note before posting a support request. Their technician resolved the fault in four days.
+    Three months later, a hospital in Nigeria with the identical fault found the note before posting a support request. Its technician resolved the fault in four days.
 
     ---
 

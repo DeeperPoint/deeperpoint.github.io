@@ -387,34 +387,38 @@
       <article class="story-lead">
         <h2 class="story-title">The Pool That Beat the Dark</h2>
         <ul class="story-cast"><li>Doña Carmen Ríos - tianguis fruit vendor, Coyoacán market rotation, Mexico City</li><li>Pedro García - tianguis vegetable vendor, same rotation circuit</li><li>Marcos Valdez - CEDA bodeguero, Pasillo 4 produce section</li></ul>
-        <div class="story-body"><p><strong>Doña Carmen</strong> sells fruit. Her daily CEDA list: 30 kg mangoes, 25 kg mamey, 15 kg
-guavas, 20 kg strawberries in season. She leaves at 2:30 AM three times a week.
-She is 58 years old.</p>
+        <div class="story-body"><p><strong>Doña Carmen</strong> sells fruit at a tianguis, one of Mexico City's street markets that move to a
+different neighborhood each day of the week. Like most vendors, she buys her stock alone at CEDA, the city's central wholesale market. Her
+list: 30 kg mangoes, 25 kg mamey, 15 kg guavas, 20 kg strawberries in season. She is 58 years
+old, and she leaves for CEDA at 2:30 AM three times a week.</p>
 <p><strong>Pedro</strong> sells vegetables from the stall beside her: 40 kg tomatoes, 25 kg avocados,
 15 kg nopal, 10 kg chiles, 20 kg zucchini. He makes the same trip.</p>
-<p>They have worked beside each other since 2016. They have never coordinated a CEDA trip.
-There was no mechanism to do it — no shared order system, no delivery option that served
-the tianguis pickup locations, no way to know that their combined order of 200 kg would
-qualify for <strong>Marcos Valdez</strong>'s minimum wholesale delivery of 180 kg to a neighborhood
-aggregation point.</p>
-<p>The platform changes this. A tianguis cooperative coordinator in the Coyoacán circuit
-registers 14 vendors with the platform, collects their standard daily product lists, and
-runs the pool matching algorithm.</p>
-<p>The platform identifies that Carmen and Pedro's combined produce list — plus three other
-vendors in their circuit who need tomatoes, mangoes, and avocados — totals 420 kg of
-overlapping CEDA categories. It constructs a buying pool of five vendors, calculates the
-combined order for Marcos's bodega in Pasillo 4, and presents the pool to all five vendors
-via WhatsApp at 10 PM the night before.</p>
-<p><strong>Marcos</strong>, who has a standing subscription with the platform, receives the organized order
-by 11 PM. His staff pre-pulls the order. At 3:30 AM, a platform-coordinated transport
-service delivers the assembled order to a Coyoacán neighborhood aggregation point —
-a security-controlled loading bay that the cooperative has arranged with a local business.</p>
-<p>Carmen and Pedro arrive at 4:30 AM. The produce is there. Pre-weighed. Tagged with
-each vendor's portion.</p>
-<p>Carmen does not get into her car until 4:00 AM. She is home by 5:30 instead of 7:00.
-Her produce has spent less time in transit. Her cost is 19% lower than her individual
-CEDA price because the pool order qualified for Marcos's wholesale tier.</p>
-<p>She is at her stall when the tianguis opens.</p></div>
+<p>They have worked beside each other since 2016 and have never coordinated a CEDA trip.
+Nothing let them: no shared order system, no delivery option that served the tianguis pickup
+locations, and no way to know that their combined order of 200 kg would meet the 180 kg minimum
+for delivery to a neighborhood collection point from <strong>Marcos Valdez</strong>, a bodeguero (a
+wholesaler with a warehouse stall) at CEDA.</p>
+<p>Then a tianguis cooperative coordinator in their Coyoacán circuit registers 14 vendors with a
+buying-pool service, collects their standard daily product lists, and has the service look for
+vendors whose orders can be combined.</p>
+<p>The service finds that Carmen's and Pedro's lists, with those of three other vendors in their
+circuit who need tomatoes, mangoes and avocados, come to 420 kg in overlapping CEDA categories.
+It forms a buying pool of the five, works out the combined order for Marcos's bodega in
+Pasillo 4, and sends the pool to all five vendors by WhatsApp at 10 PM the night before.</p>
+<p><strong>Marcos</strong>, who has a standing subscription with the service, receives the order by 11 PM,
+and his staff pull it in advance. At 3:30 AM, transport coordinated by the buying-pool service
+delivers it to a neighborhood collection point in Coyoacán: a security-controlled loading bay
+the cooperative has arranged with a local business.</p>
+<p>Carmen and Pedro arrive at 4:30 AM. The produce is there, pre-weighed and tagged with each
+vendor's portion.</p>
+<p>Carmen does not get into her car until 4:00 AM, and she is home by 5:30 instead of 7:00.
+Her produce has spent less time in transit. Her cost is 19% lower than her own CEDA price,
+because the pooled order qualified for Marcos's wholesale tier.</p>
+<p>She is at her stall when the tianguis opens.</p>
+<figure class="story-figure">
+  <img src="../images/catalog/dev-tianguis-supply-optimization-night.png" alt="A timeline from 10 PM to 7 AM. Before: Carmen drives to CEDA and back alone, leaving at 2:30 and home at 7:00. With the buying pool: the pool of five vendors, 420 kg, is sent by WhatsApp at 10 PM; the order is with Marcos at CEDA by 11 PM; it is delivered to a loading bay in Coyoacán at 3:30; Carmen leaves at 4:00, collects at 4:30 and is home by 5:30." loading="lazy">
+  <figcaption>Carmen's buying night, before and with the buying pool.</figcaption>
+</figure></div>
         <div class="story-note"><p><em>Characters are fictional. Mexico City's tianguis system, CEDA operations, and bodeguero
 pricing dynamics are real. <a href="../marketforge.html">DeeperPoint</a> is building the
 infrastructure this story describes.</em></p></div>
@@ -453,20 +457,18 @@ individual prices when they could be pooling orders, qualifying for volume prici
       </div>
       <div class="panel-section">
         <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
-        <div class="story-body"><p>Carmen and Pedro are not strangers. They have worked two meters apart for eight years.
-They have never coordinated their CEDA trips because no mechanism existed to do it:
-no shared order platform, no pooled payment system, no delivery option matched to their
-logistics reality.</p>
+        <div class="story-body"><p>Carmen and Pedro have worked two meters apart for eight years. They never coordinated their
+CEDA trips because there was no shared order platform, no pooled payment system and no delivery
+option matched to their logistics.</p>
 <p>The tianguis system feeds Mexico City because 50,000 small entrepreneurs absorb what a
-corporate distribution system would reject as uncommercially small. The platform does not
-replace that system. It makes it more efficient — reducing the procurement cost and physical
-burden that is slowly forcing aging tianguis operators out of the market.</p>
-<p>For Marcos in Pasillo 4, the pre-organized pool order means he knows his day's sales at
-midnight instead of guessing at 3 AM. His margins improve because he pre-pulls the right
-produce instead of scrambling to fill individual orders from bins that have been picked over
-by a hundred prior customers.</p>
-<p>The system continues. The participants are less exhausted and better paid. That is the
-whole goal.</p></div>
+corporate distribution system would reject as uncommercially small. The service leaves that
+system in place and makes it more efficient, reducing the buying cost and physical burden that
+are slowly forcing aging tianguis operators out of the market.</p>
+<p>For Marcos in Pasillo 4, the pooled order means he knows his day's sales at midnight instead
+of guessing at 3 AM. His margins improve because he pre-pulls the right produce instead of
+scrambling to fill individual orders from bins that have been picked over by a hundred prior
+customers.</p>
+<p>The system continues, and its participants are less exhausted and better paid.</p></div>
       </div>
       <div class="panel-section">
         <div class="panel-section__label">How DeeperPoint Helps</div>
