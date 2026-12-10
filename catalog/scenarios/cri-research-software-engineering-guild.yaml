@@ -42,7 +42,7 @@ story:
   characters:
     - "Dr. Lavoie - Climate Modeler, University of Victoria"
     - "Sam - Senior Backend Engineer & Fractional RSE"
-  summary: "A climate scientist needs a messy Fortran codebase containerized so standard peer-reviewers can actually run his simulation."
+  summary: "A climate scientist needs a messy Fortran codebase packaged so that standard peer reviewers can actually run his simulation. A matching service finds him a part-time research software engineer."
   body: |
     ## Act A - The Market Structure
     
@@ -51,15 +51,15 @@ story:
     ---
     
     ## Act B - The Story
-    
-    **Dr. Lavoie** has a breakthrough ice-shelf simulation model, but the reviewer at a major journal refuses to accept the paper until the code is proven to compile seamlessly on a standard Ubuntu build. Lavoie’s code currently only runs on his specific, heavily modified lab laptop. 
-    
-    **Sam** is a senior backend engineer in Vancouver who previously did a master's in computational physics. He enjoys science but works in fintech. He wants to pick up 10 hours of side work a week that actually matters.
-    
-    Dr. Lavoie posts his codebase on the academic platform. The matching engine aligns his Fortran/Python stack and climate domain with Sam’s profile. They are matched under a standard non-disclosure scope of work. Over two weekends, Sam refactors the codebase, writes comprehensive unit tests, drops it into a clean Docker container, and writes the README. The paper is accepted. 
-    
+
+    **Dr. Lavoie**, a climate modeller at the University of Victoria, has a breakthrough ice-shelf simulation model. The reviewer at a major journal refuses to accept the paper until the code is shown to compile cleanly on a standard build of Ubuntu, a common version of the Linux operating system. At present the code runs only on his own heavily modified lab laptop.
+
+    **Sam** is a senior backend engineer in Vancouver who earlier did a master's in computational physics. He enjoys science but works in fintech. He wants to pick up 10 hours a week of side work that actually matters, as a fractional, or part-time, research software engineer.
+
+    Dr. Lavoie posts his codebase on a matching service for academic research software. The service lines up his Fortran and Python code and his climate field with Sam's profile. The two are matched under a standard scope of work with non-disclosure terms. Over two weekends Sam restructures the code, writes comprehensive unit tests (small automated checks that each piece works), packages it in a clean Docker container, which bundles the code with everything it needs to run on any machine, and writes the README. The paper is accepted.
+
     ---
-    
+
     ## Act C - Why This Market Stays Broken Without Infrastructure
     
     Without an intermediary, Dr. Lavoie has no mechanism to find someone like Sam, and no administrative way to pay a fractional freelancer using highly restricted university grant funds. DeeperPoint provides the technical vetting and financial clearinghouse required to inject professional engineering standards into academic science.

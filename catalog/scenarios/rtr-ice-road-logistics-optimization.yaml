@@ -42,7 +42,7 @@ story:
   characters:
     - "Greg - Dispatcher for a Remote Diamond Mine"
     - "Leo - Independent Heavy-Haul Trucker"
-  summary: "A dispatcher urgently needs to move 50 loads of diesel before the ice melts, relying on verified independent truckers to surge capacity."
+  summary: "A dispatcher urgently needs to move 50 loads of diesel before the ice melts. A load-matching service that verifies drivers' ice-road certifications lets him surge capacity with independent truckers."
   body: |
     ## Act A - The Market Structure
     
@@ -51,15 +51,15 @@ story:
     ---
     
     ## Act B - The Story
-    
-    An unseasonably warm February threatens to close the ice roads two weeks early. **Greg**, a dispatcher for a remote diamond mine, realizes he needs 50 more loads of diesel moved immediately or the mine will have to shut down in October. His regular fleet is maxed out.
-    
-    **Leo**, a highly skilled independent trucker from Manitoba, just dropped a load at a northern municipal depot and is facing a costly 400km drive back to the staging area with an empty trailer.
-    
-    Greg broadcasts an urgent peak-pricing bid on the platform. The matching engine pings Leo, verifying via CommonContext that his ice-road certifications and insurance are up to date. The platform instantly matches Leo’s empty trailer with a fuel depot near his current location, routing him to pick up Greg’s diesel on his way. Leo maximizes his seasonal earnings, and Greg averts a catastrophic supply failure.
-    
+
+    An unseasonably warm February threatens to close the ice roads, the winter routes built over frozen lakes and ground, two weeks early. **Greg**, a dispatcher for a remote diamond mine, realizes he needs 50 more loads of diesel moved immediately, or the mine will have to shut down in October. His regular fleet is at its limit.
+
+    **Leo**, a highly skilled independent heavy-haul trucker from Manitoba, has just dropped a load at a northern municipal depot. He faces a costly 400 km drive back to the staging area with an empty trailer.
+
+    Greg posts an urgent bid at peak pricing on a load-matching service for ice-road haulage. The service alerts Leo, after verifying against its records that his ice-road certifications and insurance are up to date. It matches Leo's empty trailer with a fuel depot near where he is and routes him to pick up Greg's diesel on his way. Leo makes the most of his season's earnings, and Greg averts a catastrophic supply failure.
+
     ---
-    
+
     ## Act C - Why This Market Stays Broken Without Infrastructure
     
     During highly compressed seasonal windows, there is no time for manual vetting, phone negotiations, or white-board dispatching. The demand for instant, verified matching is critical. DeeperPoint’s architecture handles the computational heavy lifting of merging dynamic routing with immutable safety credentials, making a high-risk market function smoothly.
