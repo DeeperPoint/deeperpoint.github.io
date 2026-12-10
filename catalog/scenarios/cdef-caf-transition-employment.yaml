@@ -134,86 +134,36 @@ story:
     candidate
   - The resume — two pages describing the most qualified avionics candidate Sarah
     has ever not hired, in a language her ATS software does not speak
-  summary: The Warrant has maintained fly-by-wire avionics on operational CF-18s for
-    fourteen years. Sarah has been searching for a fly-by-wire avionics technician
-    for four months. His resume has never survived her ATS screen because 'AVS Tech
-    4' does not match 'AME-M' or 'Avionics Technician — Fixed Wing.'
-  body: '## Act One: The Screen
+  summary: "The Warrant has maintained fly-by-wire avionics on operational CF-18s for fourteen years. Sarah has been searching for a fly-by-wire avionics technician for four months. His resume has never survived her applicant-screening software because 'AVS Tech 4' does not match 'AME-M' or 'Avionics Technician — Fixed Wing.' A matching service that translates military trades into civilian terms puts him in front of her."
+  body: |
+    ## Act One: The Screen
 
+    **Sarah** is HR manager at a Winnipeg aerospace MRO, a maintenance, repair and overhaul shop, that maintains regional aircraft. Her applicant tracking system (ATS), the software that screens resumes before a person sees them, had rejected the resume in 0.3 seconds. It had scanned for the keywords her posting required — AME-M licence (the civilian aircraft maintenance engineer's licence), avionics technician, aircraft maintenance — and found none of them. "AVS Tech 4, CF-18 Block II, Hawk One Deployment, CF-188 Crew Chief" were not keywords the system recognized as relevant to aircraft maintenance.
 
-    The applicant tracking system had rejected the resume in 0.3 seconds. It had scanned
-    for the keywords Sarah''s posting required — AME-M licence, avionics technician,
-    aircraft maintenance — and found none of them. "AVS Tech 4, CF-18 Block II, Hawk
-    One Deployment, CF-188 Crew Chief" were not keywords the system recognized as
-    relevant to aircraft maintenance.
+    She had been searching for four months. The posting had received 47 applications. Thirty-one had been rejected by the ATS before she saw them. Of the sixteen she reviewed herself, three had gone on to interviews. None had the depth in fault isolation, tracing a failure to its source, that her shop needed on its regional fleet with glass cockpits, the all-electronic flight decks.
 
-
-    She had been searching for four months. The posting had received 47 applications.
-    Thirty-one had been rejected by the ATS before she saw them. Of the sixteen she
-    reviewed manually, three had proceeded to interviews, and none had the fault-isolation
-    depth her shop needed on its glass cockpit regional fleet.
-
-
-    The Warrant''s resume was in the rejected folder.
-
+    The Warrant's resume was in the rejected folder.
 
     ---
-
 
     ## Act Two: The Platform Profile
 
+    **The Warrant**, an Avionics Systems Technician releasing from the Canadian Armed Forces (CAF) after 14 years on CF-18 fighters, had built his profile on a matching service for releasing members with some reluctance. He was three months from release, attending SCAN, the forces' second-career seminar, and had been told by the transition centre to "civilianize" his resume. The advice had produced a document that described fourteen years of high-stakes avionics maintenance in language that sounded as if it could apply to a junior at an auto parts store.
 
-    The Warrant had built his platform profile with some reluctance. He was three
-    months from release, attending SCAN, and had been told by the transition centre
-    to "civilianize" his resume. The advice had produced a document that described
-    fourteen years of high-stakes avionics maintenance in language that sounded like
-    it could apply to a junior at an auto parts store.
+    The service's profile builder started differently. It asked for his MOC code, the military's code for his occupation. It loaded the crosswalk to civilian terms: AVS Tech 4 → Avionics Systems Technician, Fixed-Wing, Advanced; CF-18 → F/A-18 Hornet (Boeing), fly-by-wire flight control, MIL-STD-1553 data bus, AN/APG-65 radar system. It asked about his crew chief role: aircraft release authority, shift supervision, readiness reporting. It asked about his clearance: Top Secret (TS), still active, 14 months remaining before the next review.
 
-
-    The platform''s profile builder started differently. It asked him his MOC code.
-    It loaded the crosswalk: AVS Tech 4 → Avionics Systems Technician, Fixed-Wing,
-    Advanced; CF-18 → F/A-18 Hornet (Boeing), fly-by-wire flight control, MIL-STD-1553
-    data bus, AN/APG-65 radar system. It asked about his crew chief role: aircraft
-    release authority, shift supervision, readiness reporting. It asked about his
-    clearance: Top Secret, still active, 14 months remaining before the next review.
-
-
-    His completed profile was eleven structured data fields and a 200-word plain-language
-    competence summary. The summary said, in language Sarah''s ATS would accept: "14
-    years aircraft avionics maintenance, fly-by-wire flight control systems, advanced
-    fault isolation, aircraft release authority, active TS clearance."
-
+    His completed profile was eleven structured data fields and a 200-word plain-language summary of his competence. The summary said, in language Sarah's ATS would accept: "14 years aircraft avionics maintenance, fly-by-wire flight control systems, advanced fault isolation, aircraft release authority, active TS clearance."
 
     ---
 
-
     ## Act Three: The Callback
 
-
-    The platform matched his profile to Sarah''s posting on a Thursday. Her posting
-    criteria included fly-by-wire experience (matched), fault isolation (matched),
-    active clearance preferred (matched, exceeded). The platform surfaced his profile
-    with a match explanation: "Military equivalent of senior avionics technician (AME-M
-    equivalent competence); CF-18 avionics experience maps directly to modern glass
-    cockpit fault isolation."
-
+    The service matched his profile to Sarah's posting on a Thursday. Her posting criteria included fly-by-wire experience (matched), fault isolation (matched) and an active clearance preferred (matched, exceeded). The service sent her his profile with an explanation of the match: "Military equivalent of senior avionics technician (AME-M equivalent competence); CF-18 avionics experience maps directly to modern glass cockpit fault isolation."
 
     Sarah called him on Friday.
 
+    He started two weeks after his release date. The MRO sponsored his AME-M licence examination — six months of paperwork, no additional training required, because he already knew everything the licence certified.
 
-    He started two weeks after his release date. The MRO sponsored his AME-M licence
-    examination — six months of paperwork, no additional training required, because
-    he already knew everything the licence certified.
+    The TS clearance, which Sarah had not known to ask about, turned out to matter four months later, when the MRO bid on an avionics support subcontract for the Department of National Defence (DND) that required cleared personnel. They won it.
 
-
-    The TS clearance, which Sarah had not known to ask about, turned out to be relevant
-    four months later when the MRO bid on a DND avionics support subcontract that
-    required cleared personnel. They won it.
-
-
-    *Characters are fictional. CAF Military Occupational Classification codes, CF-18
-    avionics systems, Transport Canada AME licensing requirements, and Defence Construction
-    Canada clearance requirements are real. [DeeperPoint](../../marketforge.html)
-    is building the matching infrastructure this market requires.*
-
-    '
+    *Characters are fictional. CAF Military Occupational Classification codes, CF-18 avionics systems, Transport Canada AME licensing requirements, and Defence Construction Canada clearance requirements are real. [DeeperPoint](../../marketforge.html) is building the matching infrastructure this market requires.*
