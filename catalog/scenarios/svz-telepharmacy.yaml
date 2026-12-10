@@ -54,7 +54,7 @@ sponsor_opportunities:
 story:
   title: "The UTI That Didn't Need an ER"
   status: published
-  summary: "It's 10 PM on a Saturday. Jaya has a UTI. She knows the symptoms. Her family doctor is unavailable. The walk-in clinic closed at 8. The ER wait time is 4 hours. She doesn't know that the pharmacist at the Shoppers two blocks away can assess and treat her."
+  summary: "It's 10 PM on a Saturday. Jaya has a UTI. She knows the symptoms. Her family doctor is unavailable. The walk-in clinic closed at 8. The ER wait time is 4 hours. She doesn't know that the pharmacist at the Shoppers two blocks away can assess and treat her. A messaging service that matches minor ailments with available pharmacists tells her."
   characters:
     - "Jaya — 32, UTI symptoms, Saturday night, Toronto"
     - "Sandeep — pharmacist, community pharmacy, Toronto; Minor Ailments authorized, evening availability"
@@ -75,9 +75,9 @@ story:
 
     ## Act B — The Story
 
-    **Jaya** sends a WhatsApp message at 10:14 PM on a Saturday: "I think I have a UTI. Burning when I pee, started this afternoon, no fever. My doctor is closed. What are my options?"
+    **Jaya** sends a WhatsApp message at 10:14 PM on a Saturday, to a service that matches people who have minor ailments with pharmacists: "I think I have a UTI. Burning when I pee, started this afternoon, no fever. My doctor is closed. What are my options?"
 
-    The platform's triage layer processes the message. Uncomplicated UTI symptoms without fever, systemic signs, or pregnancy flags: qualifies as a minor ailment under MAIP Category 4 (Urinary Tract Infection — uncomplicated, non-pregnant adult female). The platform generates a response:
+    The service triages the message. The symptoms are those of an uncomplicated urinary tract infection (UTI), with no fever, no systemic signs and no pregnancy flags. That qualifies as a minor ailment under Category 4 of MAIP, Ontario's Minor Ailments and Injections Program: urinary tract infection, uncomplicated, non-pregnant adult female. The service replies:
 
     *"Your symptoms sound like an uncomplicated urinary tract infection, which a pharmacist can assess and treat in Ontario without a doctor's visit. We found a pharmacist near you with minor ailment authorization and availability tonight. Would you like us to connect you?"*
 
@@ -85,21 +85,21 @@ story:
 
     ---
 
-    **Sandeep** is a pharmacist at a community pharmacy two blocks from Jaya's apartment. He registered his minor ailment authorization status, available assessment hours, and preferred communication channel on the platform. On Saturday evenings, his pharmacy operates until 11 PM and he typically has two to three hours of low-traffic time that could accommodate minor ailment assessments.
+    **Sandeep** is a pharmacist at a community pharmacy two blocks from Jaya's apartment. He has registered with the service his minor ailment authorization, the hours he is available for assessments and the channel he prefers to be reached on. On Saturday evenings his pharmacy is open until 11 PM, and he typically has two to three hours of low traffic in which he could do minor ailment assessments.
 
-    The platform notifies Sandeep: a matched patient with UTI-qualifying symptoms is requesting a same-evening assessment. He confirms availability.
+    The service notifies Sandeep that a matched patient with symptoms qualifying as a UTI is asking for an assessment that evening. He confirms that he is available.
 
     Jaya receives a message: *"Sandeep, a pharmacist at [pharmacy name] 400 meters from you, can see you in the next 45 minutes for a minor ailment assessment. This is covered by OHIP under the Minor Ailments and Injections Program — you won't need to pay. Do you want directions?"*
 
     ---
 
-    The **Generative Match Story** is simple in this case — the match is two-sided and uncomplicated. What the platform generates for Jaya is a plain-language explanation of what to expect at the assessment: Sandeep will ask her three to five questions, check for red-flag symptoms that would require an ER referral, and if the assessment is consistent with uncomplicated UTI, will prescribe a 3-day antibiotic course under ODB coverage.
+    The match here is simple, with two sides and no complications. What the service writes for Jaya is a plain-language explanation of what to expect at the assessment. Sandeep will ask her three to five questions and check for red-flag symptoms that would require a referral to the ER. If the assessment is consistent with an uncomplicated UTI, he will prescribe a 3-day course of antibiotics, covered under the Ontario Drug Benefit (ODB).
 
     Jaya arrives at the pharmacy at 10:52 PM. Sandeep's assessment takes twelve minutes. He prescribes nitrofurantoin under his minor ailment prescribing authority. The ODB covers the assessment fee.
 
     Jaya is home by 11:15 PM.
 
-    The ER visit she would have taken — a four-hour wait to receive the same prescription — cost no one this time.
+    The ER visit she would have made, a four-hour wait to receive the same prescription, cost no one anything this time.
 
     ---
 
