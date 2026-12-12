@@ -5,9 +5,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Platform — DeeperPoint</title>
+    <title>What We&rsquo;re Building — DeeperPoint</title>
     <meta name="description"
-        content="DeeperPoint's open-source marketplace engine: Cosolvent is being built to apply the seven AI interventions generically (three are built today), from ingestion to the Deal Brief, on a reference library that CommonContext prepares from each market&rsquo;s own wiki — the handoff point where each market sponsor's own vertical takes over.">
+        content="One design, set up again for each thin market: seven AI interventions against fourteen resistances, how a deal progresses from a Content Match Story to a Deal Brief, the open-source headless engine underneath, the MarketForge recipe for building one, and the six tests that show how far it has got.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -33,7 +33,45 @@
         .build-total p:last-child { margin-bottom: 0; }
         .build-total strong { color: #fff; }
         .build-total a { color: var(--dp-cyan); }
-        @media (max-width: 768px) { .build-step { grid-template-columns: 1fr; gap: var(--space-sm); } }
+        /* the page's own pieces (restructure of 2026-12-12) */
+        .wb-block { background: var(--glass-bg); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--glass-border); margin-bottom: var(--space-xl); scroll-margin-top: 80px; }
+        .wb-kicker { display: block; font-size: 0.8125rem; color: var(--dp-emerald); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; margin-bottom: 0.5rem; }
+        .wb-h2 { font-family: var(--font-display); color: #fff; margin: 0 0 1rem; }
+        .wb-h3 { font-family: var(--font-display); color: #fff; font-size: 1.15rem; margin: 1.75rem 0 0.75rem; }
+        .wb-p { color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7; margin: 0 0 1rem; }
+        .wb-p strong, .wb-list strong { color: #fff; }
+        .wb-p a, .wb-note a, .wb-list a { color: var(--dp-cyan); }
+        .wb-note { color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.65; margin: 0.75rem 0 0; }
+        .wb-scroll { overflow-x: auto; }
+        .wb-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+        .wb-table th { text-align: left; color: #fff; font-weight: 600; padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--glass-border); white-space: nowrap; }
+        .wb-table td { color: var(--dp-silver); padding: 0.65rem 0.75rem; border-bottom: 1px solid rgba(148, 163, 184, 0.15); line-height: 1.5; vertical-align: top; }
+        .wb-table td:first-child { color: #fff; font-weight: 600; }
+        .wb-table tr:last-child td { border-bottom: none; }
+        .wb-table td:nth-child(2) { min-width: 12rem; }
+        .wb-table td:first-child .wb-status { display: block; width: fit-content; margin-top: 0.4rem; }
+        .wb-status { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 0.15rem 0.6rem; border-radius: 100px; }
+        .wb-status--built { color: var(--dp-emerald); border: 1px solid rgba(16, 185, 129, 0.45); }
+        .wb-status--demo { color: var(--dp-amber); border: 1px solid rgba(245, 158, 11, 0.45); }
+        .wb-status--none { color: var(--dp-silver); border: 1px solid var(--glass-border); }
+        .wb-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; margin-bottom: 1.25rem; }
+        .wb-tile { display: block; padding: 0.6rem 0.8rem; border: 1px solid var(--glass-border); border-left: 3px solid var(--dp-cyan); border-radius: var(--radius-md); background: rgba(0,0,0,0.15); text-decoration: none; }
+        .wb-tile--ex { border-left-color: var(--dp-amber); }
+        .wb-tile--sub { margin-left: 0.9rem; }
+        .wb-tile:hover { border-color: rgba(6, 182, 212, 0.5); }
+        .wb-tile strong { display: block; color: #fff; font-size: 0.9rem; }
+        .wb-tile span { color: var(--dp-silver); font-size: 0.78rem; }
+        .wb-group { font-family: var(--font-display); font-size: 0.95rem; margin: 0 0 0.6rem; }
+        .wb-list { color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7; padding-left: 1.5rem; margin: 0 0 1.25rem; }
+        .wb-list li { margin-bottom: 0.75rem; }
+        .wb-by { display: block; font-size: 0.8125rem; color: var(--dp-cyan); margin-top: 0.15rem; }
+        .wb-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+        .wb-card { display: block; padding: 1rem; border: 1px solid var(--glass-border); border-radius: var(--radius-md); background: rgba(0,0,0,0.15); text-decoration: none; }
+        .wb-card:hover { border-color: rgba(6, 182, 212, 0.5); }
+        .wb-card strong { display: block; color: #fff; font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.35rem; }
+        .wb-card span { display: block; color: var(--dp-silver); font-size: 0.875rem; line-height: 1.5; }
+        .wb-card em { display: block; color: var(--dp-emerald); font-size: 0.78rem; font-style: normal; margin-top: 0.5rem; }
+        @media (max-width: 768px) { .build-step { grid-template-columns: 1fr; gap: var(--space-sm); } .wb-block { padding: var(--space-lg); } }
     </style>
 </head>
 
@@ -69,31 +107,157 @@
         </div>
     </nav>
 
-    <!-- Spoke Page Hero -->
+    <!-- Restructured 2026-12-12 from docs/two-page-restructure-outline.md: design problem to design solution.
+         1 heading and status, 2 interventions and cards, 3 how a deal progresses, 4 the headless system,
+         5 the MarketForge recipe, 6 the six tests, 7 the ask.
+         The intervention table and the six tests repeat DeeperPointComms/library/decks-shared.yaml and
+         decks/development-logic/deck.yaml: change them there first, then here. -->
+
+    <!-- 1. Heading and status -->
     <header class="spoke-hero" style="padding-top: calc(var(--space-4xl) + 60px);">
         <div class="container container--narrow">
             <div class="text-center">
-                <span class="spoke-hero__badge spoke-hero__badge--science">⚙️ The Platform</span>
-                <h1 class="spoke-hero__headline">A Market Engine Built Once, For Any Thin Market</h1>
-                <div style="margin: 0.25rem 0 0.75rem;">
-                    <span style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.35rem 0.85rem; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 100px; color: var(--dp-emerald); font-size: 0.8125rem; font-weight: 600;">
-                        🔓 Open source &middot; $0 license cost
-                    </span>
-                </div>
+                <span class="spoke-hero__badge spoke-hero__badge--science">⚙️ What We&rsquo;re Building</span>
+                <h1 class="spoke-hero__headline">One Design, Set Up Again for Each Market</h1>
                 <p class="spoke-hero__desc" style="margin: 0 auto;">
-                    The frictions that keep markets thin are common across thousands of markets, so DeeperPoint is
-                    building the seven AI interventions into a generic, open-source marketplace engine &mdash; not tied
-                    to any vertical. Three are built today: matching, the trusted intermediary and input
-                    translation. A market sponsor adopts the engine, adds their market&rsquo;s knowledge and its
-                    front end, and skips a decade of rediscovering the same problems.
+                    The same fourteen resistances keep very different markets thin, so the answer to them can be
+                    built once and reused. DeeperPoint is building it as open-source software that a market&rsquo;s
+                    sponsor sets up with that market&rsquo;s own knowledge and front end.
+                </p>
+                <p style="margin: var(--space-md) auto 0; max-width: 640px; padding: 0.75rem 1rem; border: 1px solid rgba(245, 158, 11, 0.35); background: rgba(245, 158, 11, 0.06); border-radius: var(--radius-md); color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.6;">
+                    <strong style="color:#fff;">Where it stands:</strong> three of the seven interventions are built,
+                    one twin runs live and a second is close to ready. No marketplace with real participants has
+                    been run yet. <a href="#tests" style="color: var(--dp-cyan);">How far it has got &darr;</a>
                 </p>
                 <p style="margin: var(--space-md) 0 0;">
-                    <a href="#build" style="color: var(--dp-cyan); font-weight: 600; text-decoration: none;">Want to build a market on it? Start here &darr;</a>
+                    <a href="#build" style="color: var(--dp-cyan); font-weight: 600; text-decoration: none;">Want to build a market on it? Go to the recipe &darr;</a>
                 </p>
             </div>
+        </div>
+    </header>
 
-            <!-- Hero Diagram -->
-            <div class="reveal" style="margin-top: var(--space-xl); text-align: center;">
+    <section class="section" style="padding-top: var(--space-lg);">
+        <div class="container container--narrow">
+
+            <!-- 2. From the matrix to the cards -->
+            <div class="reveal wb-block" id="interventions">
+                <span class="wb-kicker">What the design must do</span>
+                <h2 class="wb-h2">Seven Interventions Against Fourteen Resistances</h2>
+                <p class="wb-p">
+                    Each <a href="market-physics.html">resistance</a> sets a requirement for the design. The older
+                    remedies are brokers, standards, insurance and contracts. They work, at a cost, and they are
+                    hard to carry from one sector to the next. DeeperPoint proposes seven ways of using AI against
+                    the same list, and calls them <strong>interventions</strong>.
+                </p>
+                <div class="wb-scroll">
+                    <table class="wb-table">
+                        <thead><tr><th>Intervention, and today</th><th>What it does</th><th>Rated strongest against</th></tr></thead>
+                        <tbody>
+                            <tr><td>AI Matching<span class="wb-status wb-status--built">Built</span></td><td>Matches a need to an offer on meaning, from each side&rsquo;s own words</td><td>Opacity, Offering Complexity, Cognitive Bandwidth</td></tr>
+                            <tr><td>AI Trusted Intermediary<span class="wb-status wb-status--built">Built</span></td><td>Hears both sides in confidence and introduces them only when they fit</td><td>Trust, Opacity</td></tr>
+                            <tr><td>AI Input Translation<span class="wb-status wb-status--built">Built</span></td><td>Turns speech, documents and photos, in any language, into a usable profile</td><td>Lowers several; strongest against none</td></tr>
+                            <tr><td>AI Memory<span class="wb-status wb-status--none">Not built</span></td><td>Holds an unmet need and reconnects when an offer appears</td><td>Trust, Temporal Distance, Cold Start</td></tr>
+                            <tr><td>AI-Enabled Aggregation<span class="wb-status wb-status--none">Not built</span></td><td>Pools many small providers to meet one large buyer&rsquo;s volume</td><td>Fulfillment, Participant Fragmentation</td></tr>
+                            <tr><td>AI Risk Insulation<span class="wb-status wb-status--none">Not built</span></td><td>Hedges a deal against tariffs, sanctions and currency swings</td><td>Risk, Regulatory Friction, Geopolitical &amp; Trade Volatility, Macro &amp; FX Exposure, Technological Obsolescence</td></tr>
+                            <tr><td>AI Synthetic Bootstrapping<span class="wb-status wb-status--demo">Demonstrations only</span></td><td>Fills a new market with invented participants, marked as invented, to test and show it</td><td>Cold Start</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="wb-note">
+                    The ratings are DeeperPoint&rsquo;s own judgments of fit. No live market has tested them. The
+                    table is a summary of the
+                    <a href="intervention-matrix.html">Intervention Matrix</a>, which rates every intervention
+                    against every resistance, beside the older remedies.
+                </p>
+
+                <h3 class="wb-h3">Pick a resistance to see what the design does against it</h3>
+                <p class="wb-p" style="font-size: 1rem;">
+                    Each card takes one resistance, a row of the matrix, and explains it: a scenario, what the
+                    interventions do, and how traditional markets have always coped.
+                </p>
+                <h4 class="wb-group" style="color: var(--dp-amber);">Existential: can stop a market altogether</h4>
+                <div class="wb-tiles">
+                    <a href="cards/index.html#trust" class="wb-tile wb-tile--ex"><strong>Trust</strong><span>No basis for trust</span></a>
+                    <a href="cards/index.html#risk" class="wb-tile wb-tile--ex"><strong>Risk</strong><span>Too much to lose</span></a>
+                    <a href="cards/index.html#regulatory-friction" class="wb-tile wb-tile--ex"><strong>Regulatory Friction</strong><span>Rules and paperwork</span></a>
+                    <a href="cards/index.html#geopolitical-trade-volatility" class="wb-tile wb-tile--ex"><strong>Geopolitical &amp; Trade Volatility</strong><span>Tariffs and sanctions</span></a>
+                    <a href="cards/index.html#macro-fx-exposure" class="wb-tile wb-tile--ex"><strong>Macro &amp; FX Exposure</strong><span>Currency and cost swings</span></a>
+                </div>
+                <h4 class="wb-group" style="color: var(--dp-cyan);">Operational: make a market work less well</h4>
+                <div class="wb-tiles">
+                    <a href="cards/index.html#opacity" class="wb-tile"><strong>Opacity</strong><span>Hidden needs and offers</span></a>
+                    <a href="cards/index.html#decision-process-opacity" class="wb-tile wb-tile--sub"><strong>6a Decision-Process Opacity</strong><span>Hidden decision-makers, a common form of Opacity</span></a>
+                    <a href="cards/index.html#geographic-distance" class="wb-tile"><strong>Geographic Distance</strong><span>Far apart</span></a>
+                    <a href="cards/index.html#temporal-distance" class="wb-tile"><strong>Temporal Distance</strong><span>Ready at different times</span></a>
+                    <a href="cards/index.html#offering-complexity" class="wb-tile"><strong>Offering Complexity</strong><span>Too many details to line up</span></a>
+                    <a href="cards/index.html#cold-start" class="wb-tile"><strong>Cold Start</strong><span>Nobody joins an empty market</span></a>
+                    <a href="cards/index.html#cognitive-bandwidth" class="wb-tile"><strong>Cognitive Bandwidth</strong><span>No time to search and compare</span></a>
+                    <a href="cards/index.html#fulfillment" class="wb-tile"><strong>Fulfillment</strong><span>Hard to deliver</span></a>
+                    <a href="cards/index.html#participant-fragmentation" class="wb-tile"><strong>Participant Fragmentation</strong><span>Each too small alone</span></a>
+                    <a href="cards/index.html#technological-obsolescence" class="wb-tile"><strong>Technological Obsolescence</strong><span>Technology going out of date</span></a>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:1rem;">
+                    <a href="cards/index.html" class="btn btn--outline">Open the card gallery &rarr;</a>
+                    <a href="intervention-matrix.html" class="btn btn--outline">See the full Intervention Matrix &rarr;</a>
+                </div>
+            </div>
+
+            <!-- 3. How a deal progresses -->
+            <div class="reveal wb-block" id="deal">
+                <span class="wb-kicker">How it does that</span>
+                <h2 class="wb-h2">How a Deal Progresses</h2>
+                <p class="wb-p">
+                    In use, the interventions run as one flow. A match is proposed as a story that both sides can
+                    read, each round of answers improves the story, and the finished story is the Deal Brief.
+                </p>
+                <ol class="wb-list">
+                    <li><strong>Take in what each side has.</strong> Documents, voice and photos, in any language,
+                        become a profile. The market&rsquo;s own background is already in place, in the reference
+                        library built from its wiki.
+                        <span class="wb-by">AI Input Translation &middot; built</span></li>
+                    <li><strong>Match.</strong> Needs and offers are matched on meaning, with each
+                        participant&rsquo;s secrets kept back.
+                        <span class="wb-by">AI Matching &middot; built</span></li>
+                    <li><strong>The Content Match Story.</strong> An anonymized account, grounded in what the
+                        participants said and in the reference library, shows both sides why the match could work
+                        before anyone&rsquo;s identity is revealed. It is the first draft of the Deal Brief.
+                        <span class="wb-by">AI Trusted Intermediary &middot; built</span></li>
+                    <li><strong>Step-by-step disclosure.</strong> Background is released as the parties&rsquo;
+                        confidence grows. Each round of dialogue produces a new version of the story, which every
+                        party reads and confirms or corrects.
+                        <span class="wb-by">AI Trusted Intermediary &middot; built</span></li>
+                    <li><strong>The Deal Brief.</strong> When the parties agree, the story, complete and confirmed
+                        by each of them, is the Deal Brief.</li>
+                </ol>
+                <p class="wb-p">
+                    The other four interventions work around this flow. AI Memory would hold an unmet need until
+                    an offer appears. AI-Enabled Aggregation would pool small providers so that together they can
+                    answer a large buyer. AI Risk Insulation would hedge a deal against tariffs and currency
+                    swings. Those three are not built. AI Synthetic Bootstrapping fills a market with invented
+                    participants before real ones arrive, and so far it has been used for demonstrations only.
+                </p>
+                <h3 class="wb-h3">The Deal Brief: a handoff to each party&rsquo;s own professionals</h3>
+                <p class="wb-p" style="margin-bottom: 1.25rem;">
+                    The Deal Brief is a structured, non-binding summary of what the parties have explored and
+                    agreed: who they are, what they propose to exchange, what remains open, and which professionals
+                    need to act next. It is never a contract. The parties hand it to their attorneys, bankers,
+                    insurers and carriers, who write the binding documents. DeeperPoint&rsquo;s part ends there,
+                    because the Deal Brief is the last step common to every market. Contracts, payments,
+                    fulfillment and services belong to each market&rsquo;s sponsor.
+                </p>
+                <a href="how-it-works.html" style="color: #818cf8; font-weight: 600; font-size: 0.875rem; text-decoration: none;">See the four stages in detail &rarr;</a>
+            </div>
+
+            <!-- 4. The headless system -->
+            <div class="reveal wb-block" id="open-source">
+                <span class="wb-kicker">What it is made of</span>
+                <h2 class="wb-h2">A Headless, Open-Source System</h2>
+                <p class="wb-p">
+                    <strong>Headless</strong> means the engine has no screens of its own. Each market puts its own
+                    front end on it, and underneath sits that market&rsquo;s own knowledge, held in a wiki that
+                    its sponsor writes and keeps. The software between the two is the same for every market.
+                </p>
+                <div style="text-align: center; margin: 1.25rem 0;">
                 <figure style="margin: 0; display: inline-block; max-width: 900px; width: 100%;">
                     <div class="path-fig__frame" style="text-align: left;">
                     <svg class="path-svg" width="100%" style="min-width: 600px;" font-family="Inter, sans-serif" viewBox="0 0 900 454" role="img" aria-label="One engine, many markets. Three markets, each with its own front end above and its own domain wiki below, share one open-source headless engine made of CommonContext, ClientSynth and Cosolvent.">
@@ -144,126 +308,46 @@
                         One engine, many markets: each market brings its own wiki and its own front end; the open-source core between them is the same
                     </figcaption>
                 </figure>
-            </div>
-        </div>
-    </header>
-
-    <section class="section" style="padding-top: 0;">
-        <div class="container container--narrow">
-
-            <div class="reveal" style="margin: var(--space-lg) 0 var(--space-lg); padding-bottom: 0.5rem; border-bottom: 1px solid var(--glass-border);">
-                <span style="font-size: 0.875rem; color: var(--dp-emerald); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;">What it does</span>
-            </div>
-
-            <!-- Resistance cards: the matrix's fourteen resistances plus Decision-Process Opacity as 6a (owner, 2026-12-04) (DeeperPointComms/library/resistance-cards, synced to cards/; moved here from Market Physics 2026-11-06) -->
-            <div class="reveal"
-                style="background: var(--glass-bg); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--glass-border); margin-bottom: var(--space-xl);">
-                <h2 style="font-family: var(--font-display); margin-bottom: 0.75rem; color: #fff;">Resistance Cards: Why Markets Stay Thin, and What the Engine Does</h2>
-                <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    One card per resistance, what the engine does about it, and how traditional markets have always coped. There are fourteen, as in the Intervention Matrix, plus a card for Decision-Process Opacity (6a), a common named form of Opacity.
-                </p>
-                <figure style="margin: 0 auto; max-width: 480px;">
-                    <a href="cards/index.html" style="text-decoration: none; display: block;">
-                        <img src="assets/myimages/cards-viewer-preview.jpg" alt="The resistance card viewer, open on Decision-Process Opacity" loading="lazy"
-                            style="width: 100%; height: auto; display: block; border-radius: var(--radius-md); border: 1px solid var(--glass-border);">
-                    </a>
-                    <figcaption style="color: var(--dp-silver); font-size: 0.875rem; margin-top: 0.6rem;">
-                        <a href="cards/index.html" style="color: var(--dp-blue-light); font-weight: 600; text-decoration: none;">Open the card gallery &rarr;</a>
-                        &mdash; step through the cards one at a time, each with its scenario, intervention, and how traditional markets cope
-                    </figcaption>
-                </figure>
-                <div style="text-align: center; margin-top: 1.75rem;">
-                    <a href="intervention-matrix.html" class="btn btn--outline">See the full Intervention Matrix &mdash; every resistance &times; every intervention &rarr;</a>
                 </div>
-            </div>
-
-            <!-- How a deal forms -->
-            <div class="reveal"
-                style="background: var(--glass-bg); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--glass-border); margin-bottom: var(--space-xl);">
-                <h2 style="font-family: var(--font-display); margin-bottom: 1rem; color: #fff;">How a Deal Forms</h2>
-                <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    The system runs the interventions as one continuous flow, from raw inputs to a deal that is
-                    ready to hand off:
-                </p>
-                <ol style="color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7; padding-left: 1.5rem; margin: 0 0 1.5rem;">
-                    <li style="margin-bottom: 0.85rem;"><strong style="color:#fff;">Ingest.</strong> AI takes in
-                        unstructured material from deal participants and deal facilitators: documents, voice, photos, any
-                        language. The market&rsquo;s own background is already in place, in the reference library
-                        built from its wiki.</li>
-                    <li style="margin-bottom: 0.85rem;"><strong style="color:#fff;">Match.</strong> A generalized
-                        semantic matching process runs over those inputs, with careful attention to privacy and the
-                        management of participant secrets.</li>
-                    <li style="margin-bottom: 0.85rem;"><strong style="color:#fff;">The Content Match Story.</strong> The
-                        key vehicle of the deal: an <em>anonymized</em> narrative, grounded in the participants' actual
-                        realities and in the market&rsquo;s reference library, showing both sides why the match works &mdash; before anyone's identity or secrets
-                        are exposed. It is the first draft of what will become the Deal Brief.</li>
-                    <li style="margin-bottom: 0.85rem;"><strong style="color:#fff;">Progressive revelation.</strong>
-                        Background material is disclosed step by step as the parties' confidence grows. Each round of
-                        dialogue produces a new version of the story for every party to read and confirm or correct
-                        &mdash; and each confirmed version becomes a milestone: the deal's current, shared account.</li>
-                    <li><strong style="color:#fff;">The Deal Brief.</strong> When a meeting of the minds is reached,
-                        the story &mdash; now complete and confirmed by every party &mdash; <em>is</em> the Deal Brief:
-                        a thorough summary of the facts and promises the parties are willing to agree on.</li>
-                </ol>
-                <a href="how-it-works.html" style="color: #818cf8; font-weight: 600; font-size: 0.875rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.25rem;">See the four stages in detail &rarr;</a>
-            </div>
-
-            <!-- The Deal Brief — where DeeperPoint stops -->
-            <div class="reveal" style="background: rgba(99, 102, 241, 0.04); border: 1px solid rgba(99, 102, 241, 0.18); border-radius: var(--radius-lg); padding: var(--space-xl); margin-bottom: var(--space-xl);">
-                <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
-                    <span style="font-size: 1.5rem;">📄</span>
-                    <h2 style="font-family: var(--font-display); font-size: 1.35rem; color: #fff; margin: 0;">The Deal Brief &mdash; Not a Contract, a Handoff</h2>
+                <div class="wb-cards">
+                    <a href="domain-wiki.html" class="wb-card"><strong>Wiki engine</strong><span>Builds a wiki: a reference site of what people in a market know, sourced and reviewed.</span><em>MIT licence</em></a>
+                    <a href="mf-commoncontext.html" class="wb-card"><strong>CommonContext</strong><span>Turns the wiki and documents into the marketplace&rsquo;s reference library.</span><em>MIT licence</em></a>
+                    <a href="mf-clientsynth.html" class="wb-card"><strong>ClientSynth</strong><span>Generates invented participants, marked as invented, for testing.</span><em>Apache 2.0 with one condition</em></a>
+                    <a href="cosolvent.html" class="wb-card"><strong>Cosolvent</strong><span>Runs the marketplace: matching, a confidential go-between, and the story of why two parties fit.</span><em>A first usable beta &middot; MIT licence</em></a>
                 </div>
-                <p style="color: var(--dp-silver); line-height: 1.7; margin-bottom: 1rem;">
-                    Most marketplace platforms aim to close deals. DeeperPoint aims to get deals <em>ready to
-                    close</em>. The platform&rsquo;s primary output is the <strong style="color: #fff;">Deal
-                    Brief</strong> &mdash; a structured, non-binding summary of everything two parties have explored
-                    and agreed. It captures who the parties are, what they propose to exchange, what remains open, and
-                    which professional intermediaries need to act next. It is the final milestone of the Content Match
-                    Story &mdash; the same document the parties have been reading and refining since the day they
-                    matched.
+                <p class="wb-p">
+                    All four work today. Temporary code joins some of them, to be replaced by stable links.
                 </p>
-                <p style="color: var(--dp-silver); line-height: 1.7; margin-bottom: 1rem;">
-                    The Deal Brief is <strong style="color:#fff;">not a contract and is never intended to become
-                    one</strong>. It is the compilation of deal notes that all parties hand to their attorneys,
-                    bankers, insurers, and freight carriers &mdash; to speed the production of the real, authoritative
-                    agreement documents.
-                </p>
-                <p style="color: var(--dp-silver); line-height: 1.7; margin-bottom: 0;">
-                    <strong style="color:#fff;">That is where DeeperPoint's deal-making function is complete.</strong>
-                    The Deal Brief is as far as friction reduction can go while staying generic &mdash; the last step
-                    common to every market. Everything after it &mdash; contracts, payments, fulfillment, analytics,
-                    advertising, fee-for-service &mdash; lies within each adopting sponsor&rsquo;s span of control and
-                    beyond DeeperPoint&rsquo;s purview.
+                <p class="wb-p" style="margin-bottom: 0;">
+                    The software is free, with no licence fee, because getting a new engine adopted is a thin
+                    market too: code that can be read and forked answers Trust, and a tool that costs nothing can
+                    be tried by one person without a purchase decision. A market&rsquo;s wiki, its front end and
+                    its operations are the sponsor&rsquo;s to build and fund.
+                    <a href="contribute.html#why-mit">Why MIT, in full &rarr;</a>
                 </p>
             </div>
 
-            <div class="reveal" id="build" style="margin: var(--space-2xl) 0 var(--space-lg); padding-bottom: 0.5rem; border-bottom: 1px solid var(--glass-border); scroll-margin-top: 80px;">
-                <span style="font-size: 0.875rem; color: var(--dp-emerald); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;">How to build a market on it</span>
-            </div>
-
-            <!-- MarketForge is the way in: the journey, with each tool at the step that uses it -->
-            <div class="reveal" style="margin-bottom: var(--space-xl);">
-                <h2 style="font-family: var(--font-display); margin-bottom: 1rem; color: #fff;">Start with MarketForge</h2>
-                <p style="margin-bottom: 1rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    MarketForge is the map and the method that put these tools to work: what to do, in what order,
-                    with which tool, and how far each step has got. A market&rsquo;s sponsor supplies two things the
-                    suite cannot: the market&rsquo;s knowledge, which only people in the market can write, and a front
-                    end of its own, with its branding, participant experience, legal templates, payment rails and
-                    services.
+            <!-- 5. The MarketForge recipe -->
+            <div class="reveal" id="build" style="margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
+                <span class="wb-kicker">How one is set up for a market</span>
+                <h2 class="wb-h2">The MarketForge Recipe</h2>
+                <p class="wb-p">
+                    MarketForge is the way in: the method and the guides that say what to do, in what order and
+                    with which tool. A sponsor supplies the two things the suite cannot: the market&rsquo;s
+                    knowledge, which only people in the market can write, and a front end of its own, with its
+                    branding, legal templates, payment rails and services.
                 </p>
-                <p style="margin-bottom: var(--space-lg); color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    With modern AI coding tools &mdash; Claude Code goes a long way &mdash; an adopter can produce a
-                    working <strong style="color:#fff;">digital twin</strong> of their market, and perhaps even a
-                    modest working marketplace site, in a fraction of the traditional effort. There is no template to
-                    copy: an AI coding agent follows the written method, and the result is then checked.
+                <p class="wb-p" style="margin-bottom: var(--space-lg);">
+                    There is no template to copy. An AI coding agent such as Claude Code follows the written
+                    method, and the result is then checked. The first working result is a
+                    <strong>twin</strong>: a marketplace filled with invented participants.
                 </p>
 
                 <div class="build-step">
                     <div><span class="build-step__num">Step 1</span><h3 class="build-step__title">Is this market worth building for?</h3>
                         <p class="build-step__work">Skilled work<strong>Not in the estimate</strong></p></div>
                     <div>
-                        <p class="build-step__text">Diagnose it before you build: which frictions keep it thin, and which interventions could release them.</p>
+                        <p class="build-step__text">Diagnose it before you build: which resistances keep it thin, and which interventions could lower them.</p>
                         <div class="build-step__tools">
                             <a href="intervention-matrix.html">Intervention matrix</a>
                             <a href="catalog/index.html">Opportunity catalog</a>
@@ -278,7 +362,7 @@
                     <div>
                         <p class="build-step__text">A wiki of sourced pages, drafted with an AI model and ruled on by a person. It comes first, and it is never finished.</p>
                         <div class="build-step__tools">
-                            <a href="domain-wiki.html">The domain wiki &middot; wiki engine, MIT</a>
+                            <a href="domain-wiki.html">The domain wiki &middot; wiki engine</a>
                             <a href="marketforge.html#ask">Ask &middot; optional</a>
                         </div>
                     </div>
@@ -290,16 +374,25 @@
                     <div>
                         <p class="build-step__text">The engine, configured for the market and filled with synthetic, marked participants, so a sponsor can watch it work before any real person joins. The written steps for assembling it are not finished yet.</p>
                         <div class="build-step__tools">
-                            <a href="mf-commoncontext.html">CommonContext &middot; MIT</a>
-                            <a href="mf-clientsynth.html">ClientSynth &middot; Apache 2.0 with one condition</a>
-                            <a href="cosolvent.html">Cosolvent &middot; MIT</a>
+                            <a href="mf-commoncontext.html">CommonContext</a>
+                            <a href="mf-clientsynth.html">ClientSynth</a>
+                            <a href="cosolvent.html">Cosolvent</a>
                             <a href="demos.html">See the demos &rarr;</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="build-step">
-                    <div><span class="build-step__num">Step 4</span><h3 class="build-step__title">Run the marketplace</h3>
+                    <div><span class="build-step__num">Step 4</span><h3 class="build-step__title">Show the twin to the people whose market it is</h3>
+                        <p class="build-step__work">Their time<strong>Not yet done</strong></p></div>
+                    <div>
+                        <p class="build-step__text">People who know the market say whether they recognise it in the twin, and whether they would commit time, data or money to the real thing. A costed plan for the marketplace comes out of this step.</p>
+                        <div class="build-step__tools"><span>The sponsor and its stakeholders</span></div>
+                    </div>
+                </div>
+
+                <div class="build-step">
+                    <div><span class="build-step__num">Step 5</span><h3 class="build-step__title">Run the marketplace</h3>
                         <p class="build-step__work">Skilled work<strong>Not yet measured</strong></p></div>
                     <div>
                         <p class="build-step__text">Real participants and a sponsor. Synthetic profiles never enter it, and contracts, payments and services are the sponsor&rsquo;s own. No sponsored marketplace exists yet.</p>
@@ -324,44 +417,49 @@
                 </div>
             </div>
 
-            <!-- What it is: free, open source, headless -->
-            <div class="reveal" id="open-source"
-                style="background: var(--glass-bg); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--glass-border); margin-bottom: var(--space-xl);">
-                <h2 style="font-family: var(--font-display); margin-bottom: 1rem; color: #fff;">Free, Open Source, Headless</h2>
-                <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    A market built this way runs on two things: its own knowledge, held in a domain wiki that
-                    the market&rsquo;s sponsor writes and keeps, and a shared engine. The engine is three components,
-                    offered as free, <em>headless</em> server functionality.
-                    <a href="marketforge.html#doors" style="color: var(--dp-cyan);">DeeperPoint&rsquo;s guides</a>
-                    say how to start the wiki.
+            <!-- 6. How far it has got: the six tests -->
+            <div class="reveal wb-block" id="tests">
+                <span class="wb-kicker">What has been checked</span>
+                <h2 class="wb-h2">How Far It Has Got: Six Tests</h2>
+                <p class="wb-p">
+                    The claim that one design can serve many markets is being put to six tests, each cheaper than
+                    the one after it. Each test screens for the next, so a failure comes where it costs least.
                 </p>
-                <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    Cosolvent, CommonContext and the wiki engine are under MIT; ClientSynth is under Apache 2.0
-                    with one condition. The suite is deliberately <strong style="color:#fff;">not a shrink-wrap product</strong> for
-                    any market vertical, and probably can't become one: everything vertical-specific, the wiki
-                    first of all, is exactly what the adopter must own.
+                <div class="wb-scroll">
+                    <table class="wb-table">
+                        <thead><tr><th>Test, and where it stands</th><th>What it asks</th><th>What is real in it</th><th>What it costs</th></tr></thead>
+                        <tbody>
+                            <tr><td>1. Matrix<span class="wb-status wb-status--built">Version 4.1; no outside review</span></td><td>Does each resistance have a strong remedy, and each intervention a use?</td><td>Research and today&rsquo;s AI</td><td>Reading and reasoning</td></tr>
+                            <tr><td>2. Maps<span class="wb-status wb-status--built">About twenty mapped</span></td><td>Do the fourteen resistances describe what blocks a real organization&rsquo;s market?</td><td>A real organization</td><td>One website, one AI run</td></tr>
+                            <tr><td>3. Stories<span class="wb-status wb-status--built">274 written; reading begun</span></td><td>Do the fourteen resistances and the one design make sense across unrelated markets?</td><td>Nothing. The markets are imagined</td><td>AI writes, people read</td></tr>
+                            <tr><td>4. Twins<span class="wb-status wb-status--built">One running, one nearly ready</span></td><td>Does the design hold when it carries one market&rsquo;s real rules and a realistic invented population?</td><td>Real knowledge, invented people</td><td>Hundreds of developer hours a market</td></tr>
+                            <tr><td>5. Stakeholders<span class="wb-status wb-status--none">Not started</span></td><td>Do the people whose market it is recognise it in the twin, and will they commit?</td><td>Real people judging</td><td>Their time, and a costed plan</td></tr>
+                            <tr><td>6. Marketplaces<span class="wb-status wb-status--none">Not started</span></td><td>Do deals happen with real participants, and does each build get easier?</td><td>Everything</td><td>A real marketplace each time</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="wb-note">
+                    What each test finds goes back into the resistance list, the theory and the tools. A
+                    sponsor&rsquo;s path for one market is the same climb that DeeperPoint is making for the whole
+                    design: a map, a story, a twin, the stakeholders, then a marketplace.
+                    <a href="decks/development-logic/">The reasoning and the six tests, as a slide deck &rarr;</a>
                 </p>
+            </div>
 
-                <h3 style="font-family: var(--font-display); color: var(--dp-emerald); font-size: 1.15rem; margin: 0 0 0.75rem;">Why MIT? Because adoption is a thin market too.</h3>
-                <p style="margin-bottom: 1rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    Getting a new market engine studied and adopted faces the very frictions this site catalogues, so the
-                    license was engineered like everything else here. <strong style="color:#fff;">Trust:</strong> the code
-                    is inspectable, and fork rights are exit rights &mdash; no vendor can raise the price after you have
-                    built on it. <strong style="color:#fff;">Opacity:</strong> there is no
-                    &ldquo;contact&nbsp;us&nbsp;for&nbsp;pricing,&rdquo; no sales process concealing the real terms.
-                    <strong style="color:#fff;">The hidden veto:</strong> inside an organization, spending money is what
-                    triggers procurement, legal, and budget review &mdash; a $0 MIT tool turns a purchase decision into an
-                    engineering experiment a single champion can run. <strong style="color:#fff;">Cold start:</strong>
-                    trying it costs nothing.
+            <!-- 7. Where you come in -->
+            <div class="reveal" id="ask" style="background: rgba(6, 182, 212, 0.08); border: 1px solid rgba(6, 182, 212, 0.35); border-radius: var(--radius-lg); padding: var(--space-xl); margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
+                <span class="wb-kicker">Where you come in</span>
+                <h2 class="wb-h2">Name One Thin Market in Your Sector</h2>
+                <p class="wb-p">
+                    The next test needs people who know a market. Name one where deals that should happen do not,
+                    and we will make a map and a story of it with you. That costs you a conversation, and it tells
+                    both of us whether a twin is worth building.
                 </p>
-                <p style="margin-bottom: 1.5rem; color: var(--dp-silver); font-size: 1.0625rem; line-height: 1.7;">
-                    To be precise about the boundaries: the <em>engine</em> is free; your wiki, your vertical build
-                    and your operations are yours to build and fund. ClientSynth&rsquo;s one condition is that synthetic participants stay
-                    marked as synthetic, are never presented as real, and never enter a market that serves real ones.
-                    And because
-                    Cosolvent&rsquo;s ingest schema is open, you can generate synthetic populations with
-                    <em>any</em> tool &mdash; ClientSynth is a convenience, not a dependency.
-                </p>
+                <div style="display:flex; flex-wrap:wrap; gap:1rem;">
+                    <a href="contribute.html" class="btn btn--primary">Get in touch &rarr;</a>
+                    <a href="demos.html" class="btn btn--outline">Try the demos &rarr;</a>
+                    <a href="catalog/index.html" class="btn btn--outline">Browse 274 market stories &rarr;</a>
+                </div>
             </div>
 
         </div>
