@@ -911,6 +911,19 @@
                         </select>
                     </div>
 
+                    <h3>6a Decision-Process Opacity</h3>
+                    <div class="diag-q">
+                        <label><strong>Hidden decision-makers:</strong> A named form of Opacity. Where a counterparty
+                            is an organization, is the person you deal with a front for approvers and influencers
+                            who can quietly veto and cannot be reached?</label>
+                        <select id="q-decision-process">
+                            <option value="">Select...</option>
+                            <option value="low">No — the person you deal with decides, or the deciders are known and reachable</option>
+                            <option value="moderate">Somewhat — approvals are needed, and the path is known</option>
+                            <option value="high">Yes — unseen approvers and influencers stall or veto deals</option>
+                        </select>
+                    </div>
+
                     <h3>Cognitive Bandwidth</h3>
                     <div class="diag-q">
                         <label><strong>Are participants experiencing choice overload?</strong></label>
@@ -1210,7 +1223,7 @@
         function assessComplexity() { return avgSev(['q-complexity', 'q-micro-markets', 'q-paradox'], [{ low: 'Low', moderate: 'Moderate', high: 'High' }, { no: 'Low', some: 'Moderate', yes: 'High' }, { no: 'Low', some: 'Moderate', yes: 'High' }]); }
         function assessGeo() { return { local: 'Low', regional: 'Low', national: 'Moderate', continental: 'High', global: 'High', virtual: 'Low' }[document.getElementById('q-geo-distance')?.value] || 'Not assessed'; }
         function assessTemporal() { return { minimal: 'None', short: 'Low', medium: 'Moderate', long: 'High' }[document.getElementById('q-temporal')?.value] || 'Not assessed'; }
-        function assessOpacity() { return avgSev(['q-search-friction', 'q-lemons', 'q-withholding', 'q-bargaining'], [{ low: 'Low', moderate: 'Moderate', high: 'High' }, { no: 'Low', some: 'Moderate', severe: 'High' }, { no: 'Low', some: 'Moderate', severe: 'Critical' }, { low: 'Low', moderate: 'Moderate', high: 'High' }]); }
+        function assessOpacity() { return avgSev(['q-search-friction', 'q-lemons', 'q-withholding', 'q-bargaining', 'q-decision-process'], [{ low: 'Low', moderate: 'Moderate', high: 'High' }, { no: 'Low', some: 'Moderate', severe: 'High' }, { no: 'Low', some: 'Moderate', severe: 'Critical' }, { low: 'Low', moderate: 'Moderate', high: 'High' }, { low: 'Low', moderate: 'Moderate', high: 'High' }]); }
         function assessCog() { const ids = ['q-cognitive', 'q-spiral']; const maps = [{ no: 'None', some: 'Moderate', severe: 'High' }, { no: 'None', some: 'Moderate', severe: 'High' }]; let t = 0, c = 0; ids.forEach((id, i) => { const v = document.getElementById(id)?.value; if (v && maps[i][v]) { t += sn(maps[i][v]); c++; } }); if (!c) return 'Not assessed'; const a = t / c; return a < 0.5 ? 'None' : a < 1.5 ? 'Low' : a < 2.5 ? 'Moderate' : 'High'; }
         function assessFull() { return { no: 'None', some: 'Moderate', severe: 'High' }[document.getElementById('q-fulfillment')?.value] || 'Not assessed'; }
         function assessFrag() { return { no: 'None', some: 'Moderate', severe: 'High' }[document.getElementById('q-fragmentation')?.value] || 'Not assessed'; }
@@ -1276,6 +1289,7 @@
                 { label: 'Geographic (Endo)', severity: geoSev, interventions: 'Digital delivery, AI cross-border matching, asynchronous brokerage' },
                 { label: 'Temporal (Endo)', severity: tempSev, interventions: 'Market makers, storage/futures, AI asynchronous brokerage, intent persistence' },
                 { label: 'Opacity (Endo)', severity: opacitySev, interventions: 'AI trusted intermediation, confidential information synthesis, standardized pricing' },
+                { label: '6a Decision-Process Opacity', severity: avgSev(['q-decision-process'], [{ low: 'Low', moderate: 'Moderate', high: 'High' }]), interventions: 'Counts under Opacity. AI trusted intermediary both sides accept; a match argument built for the visible champion to carry inside' },
                 { label: 'Cognitive load (Endo)', severity: cogSev, interventions: 'Curated matching, generative preference elicitation, personalized translation' },
                 { label: 'Fulfillment (Endo)', severity: fullSev, interventions: 'Cold chain infrastructure, settlement mechanisms, scheduling coordination' },
                 { label: 'Fragmentation (Endo)', severity: fragSev, interventions: 'Institutional aggregation, AI-enabled semantic grouping, virtual collectives' },
