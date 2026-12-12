@@ -71,6 +71,10 @@
         .wb-card strong { display: block; color: #fff; font-family: var(--font-display); font-size: 1.05rem; margin-bottom: 0.35rem; }
         .wb-card span { display: block; color: var(--dp-silver); font-size: 0.875rem; line-height: 1.5; }
         .wb-card em { display: block; color: var(--dp-emerald); font-size: 0.78rem; font-style: normal; margin-top: 0.5rem; }
+        .wb-toc { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem; margin: var(--space-md) auto 0; max-width: 760px; }
+        .wb-toc span { color: var(--dp-muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; width: 100%; }
+        .wb-toc a { font-size: 0.8125rem; padding: 0.35rem 0.8rem; border-radius: 100px; border: 1px solid var(--glass-border); color: var(--dp-cyan); text-decoration: none; }
+        .wb-toc a:hover { border-color: rgba(6, 182, 212, 0.5); }
         @media (max-width: 768px) { .build-step { grid-template-columns: 1fr; gap: var(--space-sm); } .wb-block { padding: var(--space-lg); } }
     </style>
 </head>
@@ -114,7 +118,7 @@
          decks/development-logic/deck.yaml: change them there first, then here. -->
 
     <!-- 1. Heading and status -->
-    <header class="spoke-hero" style="padding-top: calc(var(--space-4xl) + 60px);">
+    <header class="spoke-hero" style="padding-top: calc(var(--space-2xl) + 60px); padding-bottom: var(--space-lg);">
         <div class="container container--narrow">
             <div class="text-center">
                 <span class="spoke-hero__badge spoke-hero__badge--science">⚙️ What We&rsquo;re Building</span>
@@ -129,18 +133,24 @@
                     one twin runs live and a second is close to ready. No marketplace with real participants has
                     been run yet. <a href="#tests" style="color: var(--dp-cyan);">How far it has got &darr;</a>
                 </p>
-                <p style="margin: var(--space-md) 0 0;">
-                    <a href="#build" style="color: var(--dp-cyan); font-weight: 600; text-decoration: none;">Want to build a market on it? Go to the recipe &darr;</a>
-                </p>
+                <nav class="wb-toc" aria-label="On this page">
+                    <span>On this page</span>
+                    <a href="#interventions">1 &middot; What the design must do</a>
+                    <a href="#deal">2 &middot; How a deal progresses</a>
+                    <a href="#open-source">3 &middot; The headless system</a>
+                    <a href="#build">4 &middot; The MarketForge recipe</a>
+                    <a href="#tests">5 &middot; Six tests</a>
+                    <a href="#ask">6 &middot; Where you come in</a>
+                </nav>
             </div>
         </div>
     </header>
 
-    <section class="section" style="padding-top: var(--space-lg);">
+    <section class="section" style="padding-top: 0;">
         <div class="container container--narrow">
 
             <!-- 2. From the matrix to the cards -->
-            <div class="reveal wb-block" id="interventions">
+            <div class="wb-block" id="interventions">
                 <span class="wb-kicker">What the design must do</span>
                 <h2 class="wb-h2">Seven Interventions Against Fourteen Resistances</h2>
                 <p class="wb-p">
@@ -203,7 +213,7 @@
             </div>
 
             <!-- 3. How a deal progresses -->
-            <div class="reveal wb-block" id="deal">
+            <div class="wb-block" id="deal">
                 <span class="wb-kicker">How it does that</span>
                 <h2 class="wb-h2">How a Deal Progresses</h2>
                 <p class="wb-p">
@@ -249,7 +259,7 @@
             </div>
 
             <!-- 4. The headless system -->
-            <div class="reveal wb-block" id="open-source">
+            <div class="wb-block" id="open-source">
                 <span class="wb-kicker">What it is made of</span>
                 <h2 class="wb-h2">A Headless, Open-Source System</h2>
                 <p class="wb-p">
@@ -328,7 +338,7 @@
             </div>
 
             <!-- 5. The MarketForge recipe -->
-            <div class="reveal" id="build" style="margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
+            <div id="build" style="margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
                 <span class="wb-kicker">How one is set up for a market</span>
                 <h2 class="wb-h2">The MarketForge Recipe</h2>
                 <p class="wb-p">
@@ -418,7 +428,7 @@
             </div>
 
             <!-- 6. How far it has got: the six tests -->
-            <div class="reveal wb-block" id="tests">
+            <div class="wb-block" id="tests">
                 <span class="wb-kicker">What has been checked</span>
                 <h2 class="wb-h2">How Far It Has Got: Six Tests</h2>
                 <p class="wb-p">
@@ -447,7 +457,7 @@
             </div>
 
             <!-- 7. Where you come in -->
-            <div class="reveal" id="ask" style="background: rgba(6, 182, 212, 0.08); border: 1px solid rgba(6, 182, 212, 0.35); border-radius: var(--radius-lg); padding: var(--space-xl); margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
+            <div id="ask" style="background: rgba(6, 182, 212, 0.08); border: 1px solid rgba(6, 182, 212, 0.35); border-radius: var(--radius-lg); padding: var(--space-xl); margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
                 <span class="wb-kicker">Where you come in</span>
                 <h2 class="wb-h2">Name One Thin Market in Your Sector</h2>
                 <p class="wb-p">
