@@ -1,0 +1,519 @@
+<!-- Copyright (c) 2026 Mustafa Uzumeri. All rights reserved. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Succession: Matching Retiring Small-Business Owners with Buyers Outside the Family — DeeperPoint</title>
+  <meta name="description" content="An owner nearing retirement wants to sell a sound small company to someone who will keep its people. A capable buyer wants to own one. Neither can say so openly, because staff, customers and employers would react. This idea is a confidential marketplace that matches them on what each wants before either is named.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    /* --- Header --- */
+    .cat-header {
+      padding-top: calc(var(--space-2xl, 2rem) + 60px);
+      padding-bottom: var(--space-2xl, 2rem);
+      text-align: center;
+    }
+    .cat-label {
+      font-size: .68rem; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: #f59e0b; margin-bottom: .5rem;
+    }
+    .cat-title {
+      font-size: 2.2rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); margin-bottom: .75rem;
+    }
+    .cat-desc {
+      font-size: .95rem; color: var(--color-text-secondary, #cbd5e1);
+      max-width: 820px; margin: 0 auto 1.25rem; padding: 0 1.5rem; line-height: 1.65;
+    }
+
+    /* --- Search bar --- */
+    .cat-search-wrap {
+      position: relative; max-width: 580px; margin: 0 auto 1.25rem;
+    }
+    .cat-search-icon {
+      position: absolute; left: .85rem; top: 50%; transform: translateY(-50%);
+      color: #475569; font-size: 1rem; pointer-events: none;
+    }
+    .cat-search {
+      width: 100%; padding: .65rem 1rem .65rem 2.6rem;
+      background: rgba(15,23,42,.7); border: 1px solid rgba(99,102,241,.3);
+      border-radius: 8px; color: #f1f5f9; font-size: .9rem; font-family: inherit;
+      transition: border-color .15s, box-shadow .15s;
+      box-sizing: border-box;
+    }
+    .cat-search::placeholder { color: #475569; }
+    .cat-search:focus {
+      outline: none; border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99,102,241,.15);
+    }
+
+    /* --- Filter row --- */
+    .filter-row {
+      display: flex; flex-wrap: wrap; gap: .6rem;
+      justify-content: center; align-items: flex-start;
+      margin-bottom: .75rem;
+    }
+
+    /* --- Custom dropdown (fdd) --- */
+    .fdd { position: relative; }
+    .fdd__btn {
+      display: inline-flex; align-items: center; gap: .5rem;
+      padding: .45rem 1rem; border-radius: 8px;
+      border: 1px solid rgba(99,102,241,.35);
+      background: rgba(15,23,42,.6); color: #cbd5e1;
+      font-size: .8rem; font-weight: 500; cursor: pointer;
+      transition: background .15s, border-color .15s;
+      font-family: inherit; white-space: nowrap;
+    }
+    .fdd__btn:hover, .fdd--open .fdd__btn {
+      background: rgba(99,102,241,.15); border-color: #6366f1; color: #c7d2fe;
+    }
+    .fdd__arrow { font-size: .6rem; transition: transform .15s; }
+    .fdd--open .fdd__arrow { transform: rotate(180deg); }
+    .fdd__panel {
+      display: none; position: absolute; top: calc(100% + 6px); left: 0;
+      z-index: 200; min-width: 260px; max-width: 340px;
+      background: #1e293b; border: 1px solid rgba(99,102,241,.35);
+      border-radius: 10px; overflow: hidden;
+      box-shadow: 0 12px 40px rgba(0,0,0,.4);
+    }
+    .fdd--open .fdd__panel { display: block; }
+    .fdd__search-wrap { padding: .5rem .6rem; border-bottom: 1px solid rgba(99,102,241,.15); }
+    .fdd__search {
+      width: 100%; padding: .35rem .6rem;
+      background: rgba(15,23,42,.7); border: 1px solid rgba(99,102,241,.25);
+      border-radius: 6px; color: #f1f5f9; font-size: .78rem; font-family: inherit;
+      box-sizing: border-box;
+    }
+    .fdd__search:focus { outline: none; border-color: #6366f1; }
+    .fdd__list { max-height: 240px; overflow-y: auto; padding: .35rem 0; }
+    .fdd__item {
+      display: flex; align-items: center; gap: .6rem;
+      padding: .45rem .85rem; cursor: pointer;
+      font-size: .8rem; color: #cbd5e1; text-align: left;
+      transition: background .1s;
+    }
+    .fdd__item:hover { background: rgba(99,102,241,.12); }
+    .fdd__item input[type=checkbox] { accent-color: #6366f1; width: 14px; height: 14px; flex-shrink: 0; }
+    .fdd__count {
+      padding: .35rem .85rem .5rem;
+      font-size: .68rem; color: #64748b; border-top: 1px solid rgba(99,102,241,.1);
+    }
+
+    /* --- Tier buttons (in filter row) --- */
+    .tier-btns { display: inline-flex; border-radius: 8px; overflow: hidden; border: 1px solid rgba(245,158,11,.35); }
+    .tier-btn {
+      padding: .45rem .85rem; font-size: .78rem; font-weight: 600;
+      background: transparent; border: none; border-right: 1px solid rgba(245,158,11,.25);
+      color: #fcd34d; cursor: pointer; font-family: inherit;
+      transition: background .15s;
+    }
+    .tier-btn:last-child { border-right: none; }
+    .tier-btn:hover { background: rgba(245,158,11,.1); }
+    .tier-btn.active { background: rgba(245,158,11,.2); color: #f59e0b; }
+
+    /* --- Clear all button --- */
+    .btn-clear {
+      padding: .45rem 1rem; border-radius: 8px;
+      border: 1px solid rgba(239,68,68,.35);
+      background: transparent; color: #fca5a5;
+      font-size: .78rem; font-weight: 600; cursor: pointer;
+      font-family: inherit; transition: background .15s;
+      display: none;
+    }
+    .btn-clear:hover { background: rgba(239,68,68,.12); }
+
+    /* --- Active filter chips --- */
+    .filter-chips {
+      display: flex; flex-wrap: wrap; gap: .35rem;
+      justify-content: center; min-height: 0; margin-bottom: .75rem;
+    }
+    .filter-chip {
+      display: inline-flex; align-items: center; gap: .35rem;
+      padding: 3px 10px 3px 10px;
+      background: rgba(99,102,241,.18); border: 1px solid rgba(99,102,241,.35);
+      border-radius: 20px; font-size: .72rem; color: #c7d2fe; font-weight: 500;
+    }
+    .filter-chip__x {
+      background: none; border: none; color: #818cf8;
+      font-size: .85rem; cursor: pointer; padding: 0; line-height: 1;
+      font-family: inherit;
+    }
+    .filter-chip__x:hover { color: #fca5a5; }
+
+    /* --- Count --- */
+    .cat-count {
+      text-align: center; font-size: .82rem;
+      color: var(--color-text-muted, #94a3b8);
+      margin-bottom: 1.5rem;
+    }
+    #visible-count { font-weight: 700; color: #a5b4fc; }
+
+    /* --- Build complexity badge --- */
+    .scenario-card__tier {
+      font-size: .65rem; font-weight: 700; letter-spacing: .08em;
+      text-transform: uppercase; padding: 2px 8px; border-radius: 10px; white-space: nowrap;
+    }
+
+    /* --- Detail page --- */
+    .detail-label {
+      font-size: .68rem; font-weight: 700; letter-spacing: .14em;
+      text-transform: uppercase; color: #818cf8; margin-bottom: .4rem;
+    }
+    .detail-title {
+      font-size: 2rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9);
+      line-height: 1.25; margin-bottom: .75rem;
+    }
+    .detail-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 2rem; }
+
+    /* --- Panel sections --- */
+    .panel-section {
+      background: rgba(15,23,42,.5); border: 1px solid rgba(99,102,241,.15);
+      border-radius: 12px; padding: 1.5rem 1.75rem; margin-bottom: 1.25rem;
+    }
+    .panel-section__label {
+      font-size: .68rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: #818cf8; margin-bottom: .6rem;
+    }
+    .panel-section p {
+      font-size: .88rem; color: var(--color-text-secondary, #cbd5e1);
+      line-height: 1.65; margin-bottom: .75rem;
+    }
+    .panel-section p:last-child { margin-bottom: 0; }
+    .force-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: .4rem; }
+    .force-list li {
+      font-size: .85rem; color: var(--color-text-secondary, #cbd5e1);
+      line-height: 1.6; padding: .4rem .85rem;
+      border-left: 2px solid rgba(6,182,212,.35);
+      background: rgba(6,182,212,.03);
+      border-radius: 0 6px 6px 0;
+    }
+
+    /* --- Sponsor opportunity card --- */
+    .opp-card {
+      border: 1px solid rgba(99,102,241,.2); border-radius: 10px; padding: 1.1rem 1.25rem;
+      margin-bottom: .85rem; background: rgba(99,102,241,.05);
+    }
+    .opp-card__title {
+      font-size: .92rem; font-weight: 700; color: var(--color-text-primary, #f1f5f9); margin-bottom: .4rem;
+    }
+    .opp-card__type {
+      font-size: .65rem; font-weight: 700; letter-spacing: .1em;
+      text-transform: uppercase; color: #f59e0b; margin-bottom: .5rem;
+    }
+    .opp-card p { font-size: .83rem; color: var(--color-text-secondary, #cbd5e1); line-height: 1.55; margin-bottom: .4rem; }
+    .opp-card p:last-child { margin-bottom: 0; }
+    .opp-card__revenue { font-size: .8rem; font-weight: 600; color: #4ade80; margin-top: .5rem; }
+
+    /* --- Inline story body (rendered markdown) --- */
+    .story-body { font-size: .9rem; line-height: 1.7; color: var(--color-text-secondary, #cbd5e1); }
+    .story-body h2 {
+      font-size: 1.05rem; font-weight: 700; color: #a5b4fc;
+      margin: 2rem 0 .75rem; letter-spacing: .02em;
+    }
+    .story-body h2:first-child { margin-top: 0; }
+    .story-body p { margin-bottom: 1rem; }
+    .story-body p:last-child { margin-bottom: 0; }
+    .story-body strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
+    .story-body em { color: #c7d2fe; font-style: italic; }
+    .story-body hr {
+      border: none; border-top: 1px solid rgba(99,102,241,.2); margin: 1.75rem 0;
+    }
+    .story-body a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
+    .story-body a:hover { color: #a5b4fc; }
+    .story-body ul { padding-left: 1.25rem; margin-bottom: 1rem; }
+    .story-body li { margin-bottom: .4rem; }
+    .story-body blockquote {
+      border-left: 3px solid rgba(99,102,241,.4); padding-left: 1rem;
+      margin: 1rem 0; color: #94a3b8; font-style: italic;
+    }
+    /* A figure in a story: raw HTML in story.body, <figure class="story-figure"> with an
+       <img> under images/catalog/ and a <figcaption>. Illustrations say so in the caption. */
+    .story-figure { margin: 1.75rem 0; }
+    .story-figure img { display: block; width: 100%; height: auto; border-radius: 8px; }
+    .story-figure figcaption {
+      font-size: .8rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin-top: .55rem;
+    }
+    .idea-note {
+      border-left: 3px solid rgba(245,158,11,.55); background: rgba(245,158,11,.07);
+      padding: .7rem 1rem; margin: 0 0 1.5rem; border-radius: 0 8px 8px 0;
+      font-size: .85rem; line-height: 1.55; color: var(--color-text-secondary, #cbd5e1);
+    }
+    .idea-note strong { color: #fbbf24; font-weight: 600; }
+    .idea-note--why { max-width: 60rem; margin-left: auto; margin-right: auto; text-align: left; }
+    .idea-note--why p { margin: 0 0 .6rem; }
+    .idea-note--why p:last-child { margin-bottom: 0; }
+    .idea-note--why ol { padding-left: 1.25rem; margin: 0 0 .6rem; }
+    .idea-note--why li { margin-bottom: .2rem; }
+    .idea-note--why a { color: #818cf8; text-decoration: underline; text-decoration-color: rgba(129,140,248,.35); }
+
+    /* --- Lead number --- */
+    .cat-lead {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.15rem; font-weight: 500;
+      color: var(--color-text-secondary, #cbd5e1); margin: 0 auto 1.1rem; line-height: 1.4;
+    }
+    .cat-lead__num { font-weight: 700; color: #f59e0b; }
+    .cat-lead strong { color: var(--color-text-primary, #f1f5f9); font-weight: 600; }
+    .cat-wide { max-width: 1560px; }
+
+    /* --- Title list: each title opens its story --- */
+    .cat-layout { text-align: left; margin-bottom: 4rem; }
+    .idea-groups { columns: 270px; column-gap: 2rem; }
+    .idea-group { break-inside: avoid; margin: 0 0 1.1rem; }
+    .idea-group--hidden { display: none; }
+    .idea-group__head {
+      list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: .5rem;
+      font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+      color: #818cf8; padding: .3rem 0; margin-bottom: .3rem;
+      border-bottom: 1px solid rgba(99,102,241,.25);
+    }
+    .idea-group__head::-webkit-details-marker { display: none; }
+    .idea-group__name { flex: 1; }
+    .idea-group__count { color: #64748b; letter-spacing: .04em; white-space: nowrap; }
+    .idea-group__caret { display: none; color: #64748b; transition: transform .15s; }
+    .idea-group[open] .idea-group__caret { transform: rotate(90deg); }
+    .idea {
+      display: block; text-decoration: none; color: var(--color-text-secondary, #cbd5e1);
+      font-size: .84rem; line-height: 1.35; padding: .22rem .5rem;
+      border-radius: 6px; border-left: 2px solid transparent;
+    }
+    .idea:hover { background: rgba(99,102,241,.12); color: #f1f5f9; }
+    .idea:focus-visible { outline: 2px solid #6366f1; outline-offset: 1px; }
+    .idea--active, .idea--active:hover { background: rgba(99,102,241,.22); border-left-color: #6366f1; color: #fff; }
+    .idea--hidden { display: none; }
+    .idea__title { display: block; }
+    .idea__summary { display: none; }
+    .idea__hit { display: block; font-size: .72rem; line-height: 1.4; color: #94a3b8; margin-top: .1rem; }
+    .idea__hit:empty { display: none; }
+    .idea__hit b { color: #818cf8; font-weight: 600; }
+    .cat-layout mark { background: rgba(245,158,11,.3); color: #fde68a; border-radius: 2px; padding: 0 1px; }
+    .cat-empty { text-align: center; padding: 3rem 1rem; color: #64748b; display: none; }
+
+    /* --- Story page: the story first, analysis and funding folded below --- */
+    .story-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+      font-size: .82rem; font-weight: 600; margin-bottom: 1.5rem;
+    }
+    .story-bar a { color: #818cf8; text-decoration: none; }
+    .story-bar a:hover { color: #c7d2fe; }
+    .story-bar__pager { display: inline-flex; gap: 1.25rem; margin-left: auto; }
+    .story-title {
+      font-family: 'Outfit', 'Inter', sans-serif; font-size: 1.35rem; font-weight: 600;
+      color: #a5b4fc; margin: 1.75rem 0 .4rem;
+    }
+    .story-cast { list-style: none; padding: 0; margin: 0 0 1.4rem; font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8); }
+    .story-lead .story-body { font-size: 1.05rem; line-height: 1.75; }
+    .story-note {
+      font-size: .8rem; line-height: 1.55; color: var(--color-text-muted, #94a3b8);
+      border-top: 1px solid rgba(99,102,241,.2); margin-top: 1.75rem; padding-top: .9rem;
+    }
+    .story-note p { margin: 0; }
+    .story-note a { color: #818cf8; }
+    .more { border: 1px solid rgba(99,102,241,.25); border-radius: 12px; margin-top: 1rem; background: rgba(15,23,42,.35); scroll-margin-top: 100px; }
+    .more:first-of-type { margin-top: 2.5rem; }
+    .more > summary {
+      cursor: pointer; padding: 1rem 1.25rem; font-size: .95rem; font-weight: 700;
+      color: var(--color-text-primary, #f1f5f9); list-style: none; display: flex; align-items: center; gap: .6rem;
+    }
+    .more > summary::-webkit-details-marker { display: none; }
+    .more > summary::before { content: "▸"; color: #818cf8; transition: transform .15s; }
+    .more[open] > summary::before { transform: rotate(90deg); }
+    .more__count { margin-left: auto; font-size: .75rem; font-weight: 600; color: #64748b; }
+    .more__body { padding: 0 1rem 1rem; }
+    .more__full { font-size: .85rem; line-height: 1.5; color: var(--color-text-muted, #94a3b8); margin: 0 .25rem .75rem; }
+    .more__body .detail-meta { margin: 0 .25rem 1.25rem; }
+    .more__body .story-body { font-size: .88rem; line-height: 1.65; }
+    .story-bar--end { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid rgba(99,102,241,.2); }
+    .story-bar--end a { max-width: 45%; font-weight: 500; }
+    .story-bar--end [data-step="next"] { margin-left: auto; text-align: right; }
+
+    /* --- Phones and narrow windows: sectors fold --- */
+    @media (max-width: 900px) {
+      .cat-header { padding-top: calc(2rem + 80px); }
+      .cat-desc { padding: 0; }
+      .idea-groups { columns: auto; }
+      .idea-group { margin-bottom: .2rem; }
+      .idea-group__head { padding: .85rem 0; font-size: .74rem; margin-bottom: 0; }
+      .idea-group[open] .idea-group__head { margin-bottom: .4rem; }
+      .idea-group__caret { display: inline-block; }
+      .idea { padding: .6rem .5rem; font-size: .92rem; }
+      .story-lead .story-body { font-size: 1rem; }
+      #scenario-detail .detail-title { font-size: 1.45rem; }
+      #scenario-detail .idea-note { font-size: .78rem; padding: .5rem .75rem; margin-bottom: 0; }
+    }
+
+  </style>
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="bg-mesh__orb bg-mesh__orb--1"></div>
+    <div class="bg-mesh__orb bg-mesh__orb--2"></div>
+    <div class="bg-mesh__orb bg-mesh__orb--3"></div>
+  </div>
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">Deeper<span>Point</span></a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="../index.html" class="nav__link">Home</a></li>
+        <li><a href="../market-physics.html" class="nav__link">Why Markets Don&rsquo;t Form</a></li>
+        <li><a href="../platform.html" class="nav__link">What We&rsquo;re Building</a></li>
+        <li><a href="../catalog/index.html" class="nav__link nav__link--active">Catalog</a></li>
+        <li><a href="../demos.html" class="nav__link">Demos</a></li>
+        <li><a href="../blog/index.html" class="nav__link">Blog</a></li>
+        <li><a href="../library.html" class="nav__link">Library</a></li>
+        <li><a href="../about.html" class="nav__link">About</a></li>
+        <li><a href="../contribute.html" class="nav__link nav__link--cta">Contribute</a></li>
+        <li><a href="../search.html" class="nav__link nav__link--icon" aria-label="Search the site">&#x1f50d;</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
+    <div class="container container--narrow">
+      <nav class="story-bar" data-here="catalog/psvc-small-business-sale-outside-family.html"><a href="../catalog/index.html#psvc-small-business-sale-outside-family">← Catalog</a><span class="story-bar__pager"><a data-step="prev" href="../catalog/psvc-management-consulting-niche.html" title="Niche Management Consulting for SME Transformation">← Previous</a><a data-step="next" href="../catalog/psvc-specialty-actuarial.html" title="Subspecialty Actuaries for Niche Risks">Next →</a></span></nav>
+      <div class="detail-label">Professional Services &middot; Business Succession and Sale</div>
+      <h1 class="detail-title">Selling a Small Business Outside the Family</h1>
+      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built. An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: <a href="../catalog/index.html#how-made">how these were made</a>. Where the story speaks of &ldquo;the platform&rdquo;, it means a new matching service based on that design, not the forums, directories or brokers people use today.</p>
+      
+      <article class="story-lead">
+        <h2 class="story-title">Nobody at Work Knows</h2>
+        <ul class="story-cast"><li>Elaine - 64, owner of a commercial refrigeration company with nine employees, North Bay, Ontario</li><li>Dev - 38, refrigeration service manager for a grocery chain, Sudbury, Ontario</li></ul>
+        <div class="story-body"><p><strong>Elaine</strong> has owned a commercial refrigeration company in North Bay, Ontario, for twenty-seven years. Her nine employees keep the coolers running in grocery stores, restaurants and a hospital kitchen. She is 64, and neither of her children wants the business.</p>
+<p>She cannot say that it is for sale. Skilled refrigeration mechanics are easily hired away, and her customers would start to wonder who will answer the phone at two in the morning. So her search has been private. Her accountant knew of no one. A broker's listing, "Service business, Northern Ontario," brought curious callers and one national chain that planned to close the shop.</p>
+<p><strong>Dev</strong> lives 130 kilometres away in Sudbury. He is a licensed refrigeration mechanic who manages service crews for a grocery chain, and he wants a company of his own. He has savings for part of a price, not all of it. He cannot say so either, because his employer would begin looking for his replacement. The listings he reads at night never mention whether the mechanics would stay, or whether an owner would accept payment over time.</p>
+<p>Both join a new matching service for business sales. It publishes nothing. Each describes, in confidence and in ordinary words, what they have, what they want and what they would refuse, and the service compares the meaning of the two.</p>
+<p>Elaine writes that her people must be kept on and the shop must stay in North Bay. She would lend a good buyer part of the price and be repaid over several years. She will not sell to a chain. Dev writes that he holds the trade licence, has run a crew of twelve, and wants to keep a team that already works well together.</p>
+<p>The service sends both of them the same short account of why they might fit, with no names in it. It also lists what they would have to settle: what the company is worth, which Elaine does not know, and the fact that her largest customers deal only with her.</p>
+<p>They agree to go on, one step at a time. Dev first sees the region and the size of the company, and Elaine sees his experience and what he can put down. Then both agree to exchange names. Dev signs a confidentiality agreement, and Elaine releases the financial statements.</p>
+<p>They meet at the shop on a Sunday. An independent valuator sets a range that both accept. Over the next two months each new decision is added to the record: Dev will buy the company, Elaine will lend him a third of the price, and she will stay for a year to introduce him to every customer. The service writes up what they have agreed in principle, binding on no one, and their lawyers, accountants and lender work from that.</p>
+<p>Elaine tells her staff on a Monday morning, with Dev beside her. They learn that she is retiring, who is taking over and that their jobs are safe, all in the same ten minutes.</p></div>
+        <div class="story-note"><p><em>Elaine, Dev, the refrigeration company, the chains and the sale are fictional. The CFIB survey findings are real. The matching, the confidential profiles, the account of why the two fit, the release of details in stages and the record that ends in an agreed summary are in the engine today. No marketplace of this kind has been built with it.</em></p></div>
+      </article>
+      <details class="more" id="analysis">
+        <summary>Market analysis</summary>
+        <div class="more__body"><p class="more__full">Business Succession: Matching Retiring Small-Business Owners with Buyers Outside the Family. The market figures are estimates.</p><div class="detail-meta"><span class="scenario-card__tier" style="background:rgba(0,0,0,.25);color:#f59e0b;border:1px solid #f59e0b44;">Moderate</span><span class="blog-tag">business-succession</span><span class="blog-tag">small-business</span><span class="blog-tag">business-sale</span><span class="blog-tag">retirement</span><span class="blog-tag">acquisition</span><span class="blog-tag">entrepreneurship</span><span class="blog-tag">confidentiality</span><span class="blog-tag">vendor-financing</span><span class="blog-tag">professional-services</span></div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Thin Market Problem</div>
+        <p>Many Canadian small businesses will need new owners. In the Canadian Federation of Independent Business (CFIB) 2026 succession survey, 63 per cent of owners planned to leave their business within ten years, 54 per cent planned to sell to a buyer outside the family, and 13 per cent expected to close. Statistics Canada, asking all businesses in the third quarter of 2026, found 20.3 per cent intending to sell or transfer within ten years. The barrier owners named most often was finding a buyer or suitable successor, at 47 per cent, followed by having no time to plan and not knowing what the business is worth, at 37 per cent each. Price is only part of what they want. In the same survey 86 per cent said protecting current employees was important, and 83 per cent said the same of a buyer who would carry on their way of doing business. A public listing cannot state those terms without revealing who is selling, and news of a sale can unsettle staff, customers and suppliers. CFIB reports that there are only a handful of options in Canada for connecting owners who want to leave with people who want to buy. Quebec has a dedicated transfer organization with its own platform.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">The Market Structure</div>
+        <div class="story-body"><p>Many small-business owners expect to sell to someone outside the family. In the Canadian Federation of Independent Business (CFIB) 2026 survey, 54 per cent planned to do so, and 13 per cent expected to close. Finding a buyer or suitable successor was the barrier named most often.</p>
+<p>The owners know what they want. Most said it was important to protect their employees and to find a buyer who would carry on their way of doing business.</p>
+<p>An ordinary sale works against both aims. A listing that says enough to attract the right buyer also tells staff, customers and competitors who is selling. A listing that says little attracts buyers of every kind, and the owner has to sort them one call at a time.</p>
+<p>The likeliest buyers are hard to see as well. A manager who wants to own a company has the same reason to keep quiet.</p></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Dominant Forces</div>
+        <ul class="force-list"><li>Opacity: the owner hides that the company is for sale, and the buyer hides the wish to leave a job. Each is searching for someone who is hiding the same thing.</li><li>Trust: the owner is handing over employees, customers and a reputation, and often lends part of the price. The buyer is staking savings on accounts and customer relationships that cannot yet be checked.</li><li>Offering Complexity: no two small companies are alike. Trade licences, customer contracts, the owner&#x27;s personal role, the lease, the equipment and the terms of payment all decide whether a buyer fits, and a listing shows few of them.</li><li>Uncertain value: among owners who found valuation difficult, 66 per cent did not know what the business was worth and 43 per cent named the high cost of a professional valuation.</li></ul>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Resistances That Bind It</div>
+        <p style="margin-bottom:0.5rem;"><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#opacity" title="Information that is hidden, distorted, or costly to obtain.">Opacity</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#trust" title="Whether participants feel secure enough to engage at all.">Trust</a><a class="blog-tag" style="display:inline-block; margin:0 0.4rem 0.4rem 0; text-decoration:none;" href="../cards/index.html#offering-complexity" title="How many distinct details matter for each offering.">Offering Complexity</a></p>
+        <p style="font-size:0.875rem; color: var(--dp-silver);">Interventions the
+        <a href="../intervention-matrix.html" style="color:#818cf8;">matrix</a> rates against them:
+        AI Matching, AI Trusted Intermediary, AI Memory. Tagged by an AI model against the resistance cards; most binding first.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Why This Market Stays Broken Without Infrastructure</div>
+        <div class="story-body"><p>Brokers, accountants and listing sites each see part of this market. A broker knows the companies on the books and the buyers who call. An accountant knows which clients are tired, and few people who want to buy. CFIB reports only a handful of options in Canada for connecting the two sides, and Quebec has a dedicated transfer organization with its own platform.</p>
+<p>The missing piece is a place where an owner and a buyer can each say what they want in full, to no one but a <a href="../market-physics.html">trusted intermediary</a>, and learn that the other exists before either takes a risk. <a href="../marketforge.html">MarketForge</a> is the recipe for building a market of this kind.</p></div>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">How DeeperPoint Helps</div>
+        <p>The engine, Cosolvent, does four things today that bear on this market. It matches from descriptions in ordinary words, so an owner can say what the company does and what must not change, and a buyer can describe experience and means. It reads documents into profiles, such as financial statements, equipment lists and a buyer&#x27;s work history. Its trusted-intermediary pipeline keeps names and protected details hidden until each side agrees to release them, and it releases them in stages. It keeps a record of each version of the match as new facts and decisions come in, ending in a Deal Brief: a non-binding summary that both sides have agreed to, ready for their lawyers, accountants and lender. A match begins with a Content Match Story, one account of why the two might fit, given to both while they are anonymous. CommonContext prepares the reference library, and a domain wiki holds sourced knowledge on valuation, financing, tax rules and employee ownership. ClientSynth generates invented owners and buyers so the market can be tried before real ones join. The market would not give legal, tax or valuation advice, and the sale itself would be completed by the parties&#x27; own professionals.</p>
+      </div>
+      <div class="panel-section">
+        <div class="panel-section__label">Economic Upside</div>
+        <p>CFIB, using a Statistics Canada tabulation for 2024, puts the assets of incorporated small and medium-sized businesses with revenue up to $25 million at about $3.281 trillion, and estimates that more than $2 trillion could change hands within ten years if 63 per cent of owners leave. Recorded sales are far smaller. Kroll counts 1,405 sales of Canadian companies in 2025, most of them, among deals with a published value, under $50 million. Many sales of very small companies are never recorded. The gap between what owners intend and what is recorded shows how uncertain the size of this market is. No source gives the number of sound businesses that close for want of a buyer, and none is estimated here.</p>
+      </div></div>
+      </details>
+      <details class="more" id="funding">
+        <summary>Funding possibilities <span class="more__count">4</span></summary>
+        <div class="more__body">
+      <div class="opp-card">
+        <div class="opp-card__type">Saas</div>
+        <div class="opp-card__title">Confidential Succession Profiles for Accounting Firms</div>
+        <p>Accountants are the advisers owners turn to most often for succession, and many see the exit coming years ahead. A profile prepared early gives the client a wider search and keeps the firm in the sale.</p>
+        <div class="opp-card__revenue">&#128181; An accounting firm would pay an annual subscription to prepare confidential seller profiles for clients who are thinking of retiring, using the statements and records it already holds.</div>
+      </div>
+      <div class="opp-card">
+        <div class="opp-card__type">Managed Service</div>
+        <div class="opp-card__title">Operating Licence for a Regional Development Body</div>
+        <p>When a sound company closes for want of a buyer, its town loses the jobs and the service. Bodies that already pay to attract new businesses could keep existing ones open by helping them find new owners.</p>
+        <div class="opp-card__revenue">&#128181; A chamber of commerce, a regional development agency or a business association would pay an annual fee from its program budget to run the marketplace for its area.</div>
+      </div>
+      <div class="opp-card">
+        <div class="opp-card__type">Managed Service</div>
+        <div class="opp-card__title">Sale Readiness and Valuation Preparation</div>
+        <p>Not knowing what the business is worth is one of the barriers owners name most often, and cost is part of it. Preparing the file first would reduce the valuator&#x27;s work and bring the owner to the market ready to answer questions.</p>
+        <div class="opp-card__revenue">&#128181; An owner would pay a fixed fee to have the company&#x27;s records read into a profile, the gaps listed, and an independent business valuator engaged on a defined scope.</div>
+      </div>
+      <div class="opp-card">
+        <div class="opp-card__type">Commerce Extension</div>
+        <div class="opp-card__title">Acquisition Finance and Insurance Referral Extension</div>
+        <p>The summary of an agreed sale states what must be financed and insured, and by when. Providers would reach buyers with a defined need, and the parties would close sooner.</p>
+        <div class="opp-card__revenue">&#128181; Lenders, insurers and business law firms would pay a referral or listing fee to be offered to matched parties whose Deal Brief shows a specific need, such as a loan beside the seller&#x27;s own financing.</div>
+      </div></div>
+      </details>
+      <nav class="story-bar story-bar--end" data-here="catalog/psvc-small-business-sale-outside-family.html" data-names="1"><a data-step="prev" href="../catalog/psvc-management-consulting-niche.html" title="Niche Management Consulting for SME Transformation">← Niche Management Consulting for SME Transformation</a><a data-step="next" href="../catalog/psvc-specialty-actuarial.html" title="Subspecialty Actuaries for Niche Risks">Subspecialty Actuaries for Niche Risks →</a></nav>
+    </div>
+  </section>
+
+  <script>
+  (function () {
+    var trail = null;
+    try { trail = JSON.parse(sessionStorage.getItem('dp-catalog-trail')); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll('.story-bar[data-here]'), function (bar) {
+      if (!trail) return;
+      var i = -1;
+      for (var k = 0; k < trail.length; k++) { if (trail[k][0] === bar.dataset.here) i = k; }
+      if (i === -1) return;
+      [['prev', trail[i - 1], '\u2190 ', ''], ['next', trail[i + 1], '', ' \u2192']].forEach(function (d) {
+        var a = bar.querySelector('[data-step="' + d[0] + '"]'), t = d[1];
+        a.hidden = !t;
+        if (!t) return;
+        a.href = '../' + t[0];
+        a.title = t[1];
+        if (bar.dataset.names) a.textContent = d[2] + t[1] + d[3];
+      });
+      var pager = bar.querySelector('.story-bar__pager');
+      if (pager) pager.hidden = false;
+    });
+    function openAsked() {
+      var el = location.hash && document.getElementById(location.hash.slice(1));
+      if (!el) return;
+      if (el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+      if (el.classList.contains('story-start')) {   // a blog post opened at its story
+        el.hidden = false;
+        el.scrollIntoView({ behavior: 'instant' });
+      }
+    }
+    window.addEventListener('hashchange', openAsked);
+    openAsked();
+  })();
+  </script>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__copyright">
+          &copy; 2026 Mustafa Uzumeri / DeeperPoint. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../reveal.js"></script>
+  <script src="../nav-mobile.js"></script>
+  <script data-goatcounter="https://deeperpoint.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
