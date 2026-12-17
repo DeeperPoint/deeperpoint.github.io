@@ -182,9 +182,9 @@ These figures represent **incremental transaction value**: commerce that would c
 
 - **Total market size** — most of each market works through existing channels
 - **Revenue to a platform operator** — platform fees would be a small fraction of transaction value
-- **GDP contribution** — which would include multiplier effects, typically 2–3× direct transaction value
+- **GDP contribution** — which counts the effects on suppliers and wage spending as well. [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610059401) puts it at about $1.06 for each dollar of new output, averaged across all industries
 
-The GDP contribution from unlocking this value — accounting for employment, tax revenue, input purchases, and reduced waste — would be substantially larger than the direct transaction figures. If even a fraction of the $5.7–10.4 trillion were recovered, the second-order effects on economic growth, particularly in developing economies, would be transformative.
+The GDP contribution from unlocking this value — accounting for employment, tax revenue, input purchases, and reduced waste — would be roughly as large as the direct transaction figures. If even a fraction of the $5.7–10.4 trillion were recovered, the second-order effects on economic growth, particularly in developing economies, would be transformative.
 
 ---
 
