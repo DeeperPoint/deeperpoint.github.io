@@ -126,8 +126,9 @@
                 <h1 class="spoke-hero__headline">One Design, Set Up Again for Each Market</h1>
                 <p class="spoke-hero__desc" style="margin: 0 auto;">
                     The same fourteen resistances keep very different markets thin, so the answer to them can be
-                    built once and reused. DeeperPoint is building it as open-source software that a market&rsquo;s
-                    sponsor sets up with that market&rsquo;s own knowledge and front end.
+                    built once and reused. DeeperPoint is building it as open-source tools and a build recipe,
+                    MarketForge. From them a market&rsquo;s sponsor builds that market&rsquo;s own marketplace, with its own
+                    knowledge and front end.
                 </p>
                 <p style="margin: var(--space-md) auto 0; max-width: 640px; padding: 0.75rem 1rem; border: 1px solid rgba(245, 158, 11, 0.35); background: rgba(245, 158, 11, 0.06); border-radius: var(--radius-md); color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.6;">
                     <strong style="color:#fff;">Where it stands:</strong> three of the seven interventions are built
@@ -264,14 +265,15 @@
                 <span class="wb-kicker">What it is made of</span>
                 <h2 class="wb-h2">A Headless, Open-Source System</h2>
                 <p class="wb-p">
-                    <strong>Headless</strong> means the engine has no screens of its own. Each market puts its own
+                    <strong>Headless</strong> means the engine has no screens of its own. Each market builds its own
                     front end on it, and underneath sits that market&rsquo;s own knowledge, held in a wiki that
-                    its sponsor writes and keeps. The software between the two is the same for every market.
+                    its sponsor writes and keeps. DeeperPoint supplies the recipe and the tools; the sponsor
+                    supplies the knowledge and the front end.
                 </p>
                 <div style="text-align: center; margin: 1.25rem 0;">
                 <figure style="margin: 0; display: inline-block; max-width: 900px; width: 100%;">
                     <div class="path-fig__frame" style="text-align: left;">
-                    <svg class="path-svg" width="100%" style="min-width: 600px;" font-family="Inter, sans-serif" viewBox="0 0 900 454" role="img" aria-label="One engine, many markets. Three markets, each with its own front end above and its own domain wiki below, share one open-source headless engine made of CommonContext, ClientSynth and Cosolvent.">
+                    <svg class="path-svg" width="100%" style="min-width: 600px;" font-family="Inter, sans-serif" viewBox="0 0 900 454" role="img" aria-label="One engine, many markets. Three markets, each with its own front end above and its own domain wiki below, draw on the same open-source tools: CommonContext, ClientSynth and Cosolvent.">
                       <defs><marker id="h-g" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3 L0,6 Z" fill="#8595ac"/></marker><marker id="h-c" markerWidth="8" markerHeight="8" refX="6.5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L7,3 L0,6 Z" fill="#22d3ee"/></marker></defs>
                       <rect x="40" y="16" width="240" height="74" rx="14" fill="rgba(245,158,11,0.09)" stroke="#f59e0b" stroke-width="2"/>
                       <text x="160" y="42" text-anchor="middle" font-size="11" fill="#fcd34d" font-weight="700" letter-spacing="0.06em">BESPOKE FRONT END</text>
@@ -303,7 +305,7 @@
                       <rect x="40" y="112" width="820" height="24" rx="8" fill="#1b2438" stroke="rgba(148,163,184,0.5)" stroke-width="1"/>
                       <text x="450" y="129" text-anchor="middle" font-size="12.5" fill="#e2e8f0" font-weight="600">Deal Brief API</text>
                       <rect x="40" y="158" width="820" height="144" rx="16" fill="rgba(255,255,255,0.06)" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 3"/>
-                      <text x="450" y="184" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700" letter-spacing="0.06em">DEEPERPOINT HEADLESS ENGINE &middot; OPEN SOURCE, BUILT ONCE</text>
+                      <text x="450" y="184" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="700" letter-spacing="0.06em">DEEPERPOINT TOOLS &middot; PUT TOGETHER AS THE MARKETFORGE RECIPE DIRECTS</text>
                       <rect x="58" y="200" width="250" height="84" rx="10" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
                       <text x="183" y="236" text-anchor="middle" font-size="16" fill="#f8fafc" font-weight="600">CommonContext</text>
                       <text x="183" y="260" text-anchor="middle" font-size="12.5" fill="#cbd5e1">builds the library &middot; proposes schema</text>
@@ -316,18 +318,22 @@
                     </svg>
                     </div>
                     <figcaption style="color: var(--dp-muted); font-size: 0.8125rem; margin-top: var(--space-xs);">
-                        One engine, many markets: each market brings its own wiki and its own front end; the open-source core between them is the same
+                        Each market brings its own wiki and builds its own front end. Between them are DeeperPoint&rsquo;s tools, put together as the MarketForge recipe directs.
                     </figcaption>
                 </figure>
                 </div>
                 <div class="wb-cards">
+                    <a href="marketforge.html" class="wb-card"><strong>MarketForge build recipe</strong><span>Says what to do, in what order and with which part, for any new twin or installation.</span><em>CC BY 4.0 &middot; partly written</em></a>
                     <a href="domain-wiki.html" class="wb-card"><strong>Wiki engine</strong><span>Builds a wiki: a reference site of what people in a market know, sourced and reviewed.</span><em>MIT licence</em></a>
                     <a href="mf-commoncontext.html" class="wb-card"><strong>CommonContext</strong><span>Turns the wiki and documents into the marketplace&rsquo;s reference library.</span><em>MIT licence</em></a>
                     <a href="mf-clientsynth.html" class="wb-card"><strong>ClientSynth</strong><span>Generates invented participants, marked as invented, for testing.</span><em>Apache 2.0 with one condition</em></a>
                     <a href="cosolvent.html" class="wb-card"><strong>Cosolvent</strong><span>Runs the marketplace: matching, a confidential go-between, and the story of why two parties fit.</span><em>A first usable beta &middot; MIT licence</em></a>
+                    <div class="wb-card" style="border-style: dashed;"><strong>The market&rsquo;s front end</strong><span>The screens participants use, built for each market by the sponsor&rsquo;s developer, following the recipe.</span><em>Yours; not supplied by DeeperPoint</em></div>
                 </div>
                 <p class="wb-p">
-                    All four work today. Temporary code joins some of them, to be replaced by stable links.
+                    The four tools work today. Temporary code joins some of them, to be replaced by stable links. The
+                    recipe is written as far as the wiki and a twin&rsquo;s screens; for an installation, a marketplace
+                    with real participants, it has an outline only.
                 </p>
                 <p class="wb-p" style="margin-bottom: 0;">
                     The software is free, with no licence fee, because getting a new engine adopted is a thin
@@ -341,17 +347,20 @@
             <!-- 5. The MarketForge recipe -->
             <div id="build" style="margin-bottom: var(--space-xl); scroll-margin-top: 80px;">
                 <span class="wb-kicker">How one is set up for a market</span>
-                <h2 class="wb-h2">The MarketForge Recipe</h2>
+                <h2 class="wb-h2">The MarketForge Build Recipe</h2>
                 <p class="wb-p">
-                    MarketForge is the way in: the method and the guides that say what to do, in what order and
-                    with which tool. A sponsor supplies the two things the suite cannot: the market&rsquo;s
+                    MarketForge is the build recipe for any new twin or installation: the method and the guides
+                    that say what to do, in what order and with which tool. A sponsor supplies the two things the suite cannot: the market&rsquo;s
                     knowledge, which only people in the market can write, and a front end of its own, with its
                     branding, legal templates, payment rails and services.
                 </p>
                 <p class="wb-p" style="margin-bottom: var(--space-lg);">
                     There is no template to copy. An AI coding agent such as Claude Code follows the written
                     method, and the result is then checked. The first working result is a
-                    <strong>twin</strong>: a marketplace filled with invented participants.
+                    <strong>twin</strong>: a marketplace filled with invented participants. A twin is the recommended way to
+                    an installation, a marketplace with real participants. A sponsor may go straight to an
+                    installation; that is not recommended, though it may be reasonable for a small, contained
+                    community.
                 </p>
 
                 <div class="build-step">
@@ -383,7 +392,7 @@
                     <div><span class="build-step__num">Step 3</span><h3 class="build-step__title">Build the twin</h3>
                         <p class="build-step__work">Skilled work<strong>About 200 more hours</strong></p></div>
                     <div>
-                        <p class="build-step__text">The engine, configured for the market and filled with synthetic, marked participants, so a sponsor can watch it work before any real person joins. The written steps for assembling it are not finished yet.</p>
+                        <p class="build-step__text">A marketplace built for the market and filled with synthetic, marked participants, so a sponsor can watch it work before any real person joins. The written steps for assembling it are not finished yet.</p>
                         <div class="build-step__tools">
                             <a href="mf-commoncontext.html">CommonContext</a>
                             <a href="mf-clientsynth.html">ClientSynth</a>
@@ -406,7 +415,7 @@
                     <div><span class="build-step__num">Step 5</span><h3 class="build-step__title">Run the marketplace</h3>
                         <p class="build-step__work">Skilled work<strong>Not yet measured</strong></p></div>
                     <div>
-                        <p class="build-step__text">Real participants and a sponsor. Synthetic profiles never enter it, and contracts, payments and services are the sponsor&rsquo;s own. Services around a deal, such as inspection, freight, insurance and finance, can be sold beside the matching. Large, established marketplaces earn 2% to 9% of their trade from services of this kind, and a new market would earn less at first. No sponsored marketplace exists yet.</p>
+                        <p class="build-step__text">An installation: real participants and a sponsor. The recipe for this step is an outline so far. Synthetic profiles never enter it, and contracts, payments and services are the sponsor&rsquo;s own. Services around a deal, such as inspection, freight, insurance and finance, can be sold beside the matching. Large, established marketplaces earn 2% to 9% of their trade from services of this kind, and a new market would earn less at first. No sponsored marketplace exists yet.</p>
                         <div class="build-step__tools"><span>The sponsor&rsquo;s own work</span></div>
                     </div>
                 </div>
