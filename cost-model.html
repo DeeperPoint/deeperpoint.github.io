@@ -99,8 +99,9 @@
                 <h2>The short answer</h2>
                 <ul>
                     <li><strong>Nothing to license.</strong> The engines and the guides are open. There is no fee to DeeperPoint for using them.</li>
-                    <li><strong>A few hundred hours of skilled work.</strong> For a market of moderate complexity, a new knowledge base and a first demonstration come to roughly 200 to 400 hours.</li>
-                    <li><strong>Very little cash.</strong> AI fees and tools for that build run from about US$100 to US$1,200. The demonstration needs no server.</li>
+                    <li><strong>A demonstration takes a few hundred hours or less.</strong> For a market of moderate complexity, a demonstration wiki (50 to 100 hours) and a twin with the market&rsquo;s front end (100 to 200 hours) come to 150 to 300 hours.</li>
+                    <li><strong>A market that operates takes more.</strong> A first wiki fit to operate on takes 200 to 400 hours and a production market several hundred more. Maintenance and support then continue with no end date.</li>
+                    <li><strong>Very little cash.</strong> AI fees and tools for a demonstration run from about US$100 to US$1,000. It needs no server.</li>
                     <li><strong>The costly part cannot be handed off.</strong> A developer can stand up the software knowing nothing about your industry. Only someone who knows the market can say where its deals fail and why.</li>
                 </ul>
                 <p>
@@ -118,7 +119,7 @@
                     for the market and filled with invented, clearly marked participants. A build can stop after either.
                     An optional question page over the wiki, called Ask, is counted separately. The
                     <a href="marketforge.html">MarketForge build recipe</a> sets out how each is built. An installation,
-                    a marketplace with real participants, is not in these figures.
+                    a marketplace with real participants, is a further and larger job, sized only roughly below.
                 </p>
             </div>
 
@@ -194,10 +195,11 @@
                             <tr><th>What is built</th><th class="num">Hours</th><th class="num">Weeks at 20 hours a week</th><th class="num">Cash (US$)</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>The wiki alone</td><td class="num">About 100</td><td class="num">About 5</td><td class="num">Up to US$500</td></tr>
-                            <tr><td>The wiki and a question page</td><td class="num">100 to 200</td><td class="num">5 to 10</td><td class="num">Up to US$600</td></tr>
-                            <tr><td>A twin, where the industry already has a wiki</td><td class="num">About 200</td><td class="num">About 10</td><td class="num">US$100 to US$800</td></tr>
-                            <tr class="cm-key"><td>A new wiki and a first twin</td><td class="num">200 to 400</td><td class="num">10 to 20</td><td class="num">US$100 to US$1,200</td></tr>
+                            <tr><td>A demonstration wiki</td><td class="num">50 to 100</td><td class="num">3 to 5</td><td class="num">Up to US$500</td></tr>
+                            <tr><td>A twin with the market&rsquo;s front end, where a wiki exists</td><td class="num">100 to 200</td><td class="num">5 to 10</td><td class="num">US$100 to US$800</td></tr>
+                            <tr class="cm-key"><td>A demonstration wiki and a first twin</td><td class="num">150 to 300</td><td class="num">8 to 15</td><td class="num">US$100 to US$1,000</td></tr>
+                            <tr><td>A first wiki to operate on</td><td class="num">200 to 400</td><td class="num">10 to 20</td><td class="num">US$100 to US$1,100</td></tr>
+                            <tr><td>A production market, after that</td><td>Several hundred more</td><td>Not estimated</td><td>Not estimated</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -205,8 +207,8 @@
                     For a market of moderate complexity: three or four kinds of participant, two or three
                     jurisdictions, deals with five to eight negotiable terms. A simple market takes less than half
                     these hours. A complex one takes more than twice. The weeks are a floor; waiting for
-                    decisions and reviews adds to them. Cash is in US dollars. Hours and cash are rounded to
-                    the nearest 100.
+                    decisions and reviews adds to them. Cash is in US dollars. The hours are DeeperPoint&rsquo;s own
+                    estimates, and the cash follows from them.
                 </p>
             </div>
 
@@ -216,7 +218,8 @@
                     <div>
                         <label for="cm-wiki">The wiki</label>
                         <select id="cm-wiki">
-                            <option value="new">We would build a new one</option>
+                            <option value="demo">We would build a demonstration wiki</option>
+                            <option value="operational">We would build our first wiki to operate on</option>
                             <option value="exists">Our industry already has one</option>
                         </select>
                     </div>
@@ -233,13 +236,6 @@
                             <option value="simple">Simple</option>
                             <option value="moderate" selected>Moderate</option>
                             <option value="complex">Complex</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="cm-ui">The screens</label>
-                        <select id="cm-ui">
-                            <option value="inherited">Start from an earlier example</option>
-                            <option value="bespoke">Design our own</option>
                         </select>
                     </div>
                     <div>
@@ -266,8 +262,8 @@
                 </div>
                 <p class="cm-note" id="cm-o-note"></p>
                 <p class="cm-note">
-                    Hours and cash are rounded to the nearest 100, because the figures are no better than that.
-                    A small addition may not move them.
+                    Hours are rounded to the nearest 50 and cash to the nearest 100, because the figures are no
+                    better than that. A small addition may not move them. A production market is not in this estimator.
                     The rate is yours to supply, in whatever currency you work in. DeeperPoint does not quote one here, and
                     this is not an offer.
                 </p>
@@ -276,13 +272,14 @@
             <div class="reveal dw-card">
                 <h2>What moves the cost</h2>
                 <ol>
-                    <li><strong>Whether your industry already has a wiki.</strong> Knowledge that is true across an industry is built once and read by every market in it. If it exists, about 100 hours of the work are already done by someone else.</li>
+                    <li><strong>What the wiki is for.</strong> A demonstration wiki can be preliminary. One that a market operates on takes several times the hours, and active dialogue with people in the industry to find what it misses.</li>
+                    <li><strong>Whether your industry already has a wiki.</strong> Knowledge that is true across an industry is built once and read by every market in it. If it exists, much of the wiki work is already done by someone else.</li>
                     <li><strong>How complex the market is.</strong> Each kind of participant, each jurisdiction and each negotiable term adds vocabulary to define and requirements to research.</li>
                     <li><strong>How many hard requirements there are.</strong> The method works through the market&rsquo;s requirements one by one and records the ways through each. More requirements, more research. This is also what makes the work finite.</li>
                     <li><strong>The state of the sources.</strong> Public documents are cheap to work from. Paywalled standards can only be cited. Knowledge nobody wrote down has to come from the expert directly.</li>
                     <li><strong>How quickly the expert can answer.</strong> Every stage stops for a decision. This does not change the hours much, and it changes the calendar more than anything else.</li>
                     <li><strong>How much review the material needs.</strong> Sensitive content, outside reviewers and community rules about data each add a step.</li>
-                    <li><strong>Whether you design your own screens.</strong> The twin figure assumes screens that start from an earlier example. A custom design adds 100 to 200 hours.</li>
+                    <li><strong>How much front end the market needs.</strong> The twin figure includes a front end for the market. A richer or custom design takes more.</li>
                     <li><strong>Which mode the twin runs in.</strong> Showcase needs no hosting and costs nothing per visit. Live and Full need a server and pay AI fees on every session, as the table above shows.</li>
                 </ol>
                 <p>
@@ -299,11 +296,11 @@
                             <tr><th>Step</th><th>Who is needed</th><th class="num">Hours</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>Charter: the market, its tasks, who will ask</td><td>Expert and builder</td><td class="num" rowspan="4">About 100</td></tr>
+                            <tr><td>Charter: the market, its tasks, who will ask</td><td>Expert and builder</td><td class="num" rowspan="4">50 to 100</td></tr>
                             <tr><td>Rules: what may be cited, what is sensitive, what may be shared</td><td>Expert decides</td></tr>
                             <tr><td>Research in batches, each ruled on by the expert</td><td>Builder; expert on every batch</td></tr>
                             <tr><td>Publish for invited readers, then one full review</td><td>Builder and an independent reviewer</td></tr>
-                            <tr><td>Market description and an anchor story</td><td>Expert and builder</td><td class="num" rowspan="6">About 200</td></tr>
+                            <tr><td>Market description and an anchor story</td><td>Expert and builder</td><td class="num" rowspan="6">100 to 200</td></tr>
                             <tr><td>Market-specific knowledge: routes, vocabulary, reference library</td><td>Builder; expert on routes</td></tr>
                             <tr><td>Schema and configuration</td><td>Builder and expert</td></tr>
                             <tr><td>Synthetic participants, and a plausibility check</td><td>Builder; a domain expert checks</td></tr>
@@ -313,7 +310,7 @@
                     </table>
                 </div>
                 <p>
-                    Two points in this order are fixed. The wiki is reviewed and closed before anything is built on
+                    The hours are for a demonstration. Two points in this order are fixed. The wiki is reviewed and closed before anything is built on
                     it. And the schema is frozen before the participants are generated, because they are generated
                     once: a renamed field is free before that point and costly after it.
                 </p>
@@ -323,26 +320,26 @@
                 <h2>What these figures leave out</h2>
                 <ul>
                     <li><strong>Launching a real marketplace.</strong> Recruiting participants, legal review, support and operations belong to the sponsor and run for months. They depend on the sponsor&rsquo;s standing in the industry, not on anything measured here.</li>
-                    <li><strong>Keeping the wiki current.</strong> It is the sponsor&rsquo;s standing job once the market runs. No figure exists yet.</li>
+                    <li><strong>Maintenance and support.</strong> Once a market runs they continue with no end date, and keeping the wiki current is the sponsor&rsquo;s standing job. No figure exists.</li>
                     <li><strong>A live instance.</strong> The hosting requirement is known. The hours to stand one up are not yet measured.</li>
                     <li><strong>Reviewers&rsquo; and testers&rsquo; time.</strong></li>
                     <li><strong>Changes to the engines.</strong> The figures assume the engines as they stand can serve the market.</li>
-                    <li><strong>An installation.</strong> The recipe for a marketplace with real participants is an outline, and its build work, such as screens for daily use, accounts and terms, has no estimate.</li>
+                    <li><strong>The detail of a production market.</strong> Several hundred more hours is a rough size for screens for daily use, accounts, terms and the rest. The recipe for it is an outline.</li>
                 </ul>
             </div>
 
             <div class="reveal dw-card">
                 <h2>How good these numbers are</h2>
                 <p>
-                    Not very, yet, and it is better to say so. The wiki method has been used on two wikis. Two
-                    twins have been built, a manufacturing capacity exchange and a job matching market. No
-                    sponsored marketplace exists. Nobody logged hours on any of these builds.
+                    Not very, yet, and it is better to say so. They are DeeperPoint&rsquo;s own estimates, made
+                    after building two wikis and two twins, a manufacturing capacity exchange and a job matching
+                    market. No sponsored marketplace exists yet. Nobody logged hours on any of these builds.
                 </p>
                 <ul>
-                    <li>The wiki figure is inferred from the working record of only the first of those wikis: about 45 batches of research over five weeks, producing some 450 shared pages.</li>
-                    <li>The twin figure is the written plan for the job matching twin, step by step: a plan, not a record of time spent. That twin is built as a demo and is <a href="demos.html#job-matching-twin">live online</a>. It may keep improving.</li>
-                    <li>The multipliers for simple and complex markets are estimates. The twins so far are of moderate complexity.</li>
-                    <li>An earlier estimate expected a second build to cost about two-thirds of the first. The job matching twin was that second build, and its plan came out higher instead, for reasons it names. The saving from experience has not been seen yet.</li>
+                    <li>Both twins work, and both are limited. Each rests on a preliminary wiki of moderate depth. Making them more complete would take more hours on the wikis, and active dialogue with people in each industry to find what the wikis miss.</li>
+                    <li>That is enough for a demonstration that helps the people with a stake in a market see what is possible. Neither design is serious enough to carry real operations.</li>
+                    <li>The job matching twin is <a href="demos.html#job-matching-twin">live online</a>. It may keep improving.</li>
+                    <li>The multipliers for simple and complex markets are estimates.</li>
                 </ul>
                 <p>
                     This page will be revised as later builds record the time they take.
@@ -383,43 +380,41 @@
     </footer>
 
     <script>
-        // Figures: cost and planning model, version 0.2 (2026-11-21). Hours and cash are shown to the
-        // nearest 100 (owner, 2026-11-30); the figures are no better than that.
+        // Figures: cost and planning model, version 0.4 (2026-12-18), on the owner's hour estimates.
+        // Hours are shown to the nearest 50 and cash to the nearest 100; the figures are no better.
         (function () {
-            var BASE = { wiki: [55, 110], twin: [160, 245], ui: [80, 200], ask: [30, 50] };
+            var BASE = { demo: [50, 100], operational: [200, 400], twin: [100, 200], ask: [30, 50] };
             var CX = { simple: [0.4, 0.4], moderate: [1, 1], complex: [2.2, 2.5] };
             var CASH = { agent: [20, 200], api: [20, 100], precompute: [5, 50], ask: [4, 50] };
-            var ids = ['cm-wiki', 'cm-twin', 'cm-cx', 'cm-ui', 'cm-ask', 'cm-hpw', 'cm-rate'];
+            var ids = ['cm-wiki', 'cm-twin', 'cm-cx', 'cm-ask', 'cm-hpw', 'cm-rate'];
             function el(id) { return document.getElementById(id); }
             function n(x) { return Math.round(x).toLocaleString('en-US'); }
-            function hundreds(x) { return Math.round(x / 100) * 100; }
-            // An estimate in round hundreds: `pre` leads each figure, `unit` follows the last.
-            function coarse(lo, hi, pre, unit) {
-                pre = pre || ''; unit = unit || '';
-                var a = hundreds(lo), b = hundreds(hi);
-                if (hi < 100) { return 'Under ' + pre + '100' + unit; }
+            function near(x, step) { return Math.round(x / step) * step; }
+            // A rounded range: `pre` leads each figure, `unit` follows the last.
+            function coarse(lo, hi, step, pre, unit) {
+                unit = unit || '';
+                var a = near(lo, step), b = near(hi, step);
+                if (hi < step) { return 'Under ' + pre + step + unit; }
                 if (a === 0) { return 'Up to ' + pre + n(b) + unit; }
                 return a === b ? 'About ' + pre + n(a) + unit : pre + n(a) + ' to ' + pre + n(b) + unit;
             }
             // Calendar time follows the rounded hours, so it claims no more than they do.
             function calendar(h, hpw) {
                 function w(x) { var v = Math.max(1, Math.round(x)); return n(v) + (v === 1 ? ' week' : ' weeks'); }
-                var a = hundreds(h[0]) / hpw, b = hundreds(h[1]) / hpw;
-                if (h[1] < 100) { return 'Under ' + w(100 / hpw); }
+                var a = near(h[0], 50) / hpw, b = near(h[1], 50) / hpw;
+                if (h[1] < 50) { return 'Under ' + w(50 / hpw); }
                 if (a === 0) { return 'Up to ' + w(b); }
                 if (a === b) { return 'About ' + w(a); }
                 return n(Math.max(1, a)) + ' to ' + w(b);
             }
             function update() {
-                var wiki = el('cm-wiki').value === 'new';
+                var kind = el('cm-wiki').value;
                 var twin = el('cm-twin').value === 'yes';
                 var ask = el('cm-ask').value === 'yes';
-                var bespoke = twin && el('cm-ui').value === 'bespoke';
                 var cx = CX[el('cm-cx').value];
-                el('cm-ui').disabled = !twin;
                 var h = [0, 1].map(function (i) {
-                    var core = (wiki ? BASE.wiki[i] : 0) + (twin ? BASE.twin[i] : 0);
-                    return core * cx[i] + (bespoke ? BASE.ui[i] : 0) + (ask ? BASE.ask[i] : 0);
+                    var core = (kind === 'exists' ? 0 : BASE[kind][i]) + (twin ? BASE.twin[i] : 0);
+                    return core * cx[i] + (ask ? BASE.ask[i] : 0);
                 });
                 var hpw = Math.min(80, Math.max(1, parseFloat(el('cm-hpw').value) || 20));
                 var rate = parseFloat(el('cm-rate').value);
@@ -437,13 +432,13 @@
                 var cash = [0, 1].map(function (i) {
                     return CASH.agent[i] * m[i] + CASH.api[i] + (twin ? CASH.precompute[i] : 0) + (ask ? CASH.ask[i] : 0);
                 });
-                el('cm-o-hours').textContent = coarse(h[0], h[1], '', ' hours');
+                el('cm-o-hours').textContent = coarse(h[0], h[1], 50, '', ' hours');
                 el('cm-o-weeks').textContent = calendar(h, hpw);
-                el('cm-o-cash').textContent = coarse(cash[0], cash[1], 'US$');
+                el('cm-o-cash').textContent = coarse(cash[0], cash[1], 100, 'US$');
                 if (rate > 0) {
                     var lab = h.map(function (x) { return x * rate; });
-                    var shown = h.map(function (x) { return hundreds(x) * rate; });
-                    el('cm-o-labour').textContent = h[1] < 100 ? 'Under ' + n(100 * rate)
+                    var shown = h.map(function (x) { return near(x, 50) * rate; });
+                    el('cm-o-labour').textContent = h[1] < 50 ? 'Under ' + n(50 * rate)
                         : shown[0] === 0 ? 'Up to ' + n(shown[1])
                         : shown[0] === shown[1] ? 'About ' + n(shown[0])
                         : n(shown[0]) + ' to ' + n(shown[1]);
@@ -453,8 +448,8 @@
                 } else {
                     el('cm-o-labour').textContent = 'Enter a rate';
                 }
-                if (!wiki && twin) { note += 'The twin figure includes the knowledge work specific to your market, on top of the industry’s wiki. '; }
-                if (el('cm-cx').value !== 'moderate') { note += 'Simple and complex markets are extrapolated; the twins so far are moderate. '; }
+                if (kind === 'demo' || (kind === 'exists' && twin)) { note += 'These are demonstration figures; a twin is not built to carry real operations. '; }
+                if (el('cm-cx').value !== 'moderate') { note += 'Simple and complex markets are extrapolated from the moderate figures. '; }
                 el('cm-o-note').textContent = note;
             }
             ids.forEach(function (id) {
