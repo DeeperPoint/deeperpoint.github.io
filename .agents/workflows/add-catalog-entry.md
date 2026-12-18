@@ -14,10 +14,12 @@ tracked in git, so build locally and commit them with the YAML.)
 ## Critical Rules (learned from past mistakes)
 
 > [!CAUTION]
-> Run `build_catalog.py` locally, then `python update_nav.py`, and commit the
-> generated HTML with the YAML source. The builder writes its own navigation
-> into every catalog page; `update_nav.py` puts the site's current navigation
-> back. Skip it and about 250 existing pages show as modified.
+> Run `build_catalog.py` locally and commit the generated HTML with the YAML
+> source. Do not run `update_nav.py` after it. The builder already writes the
+> site's current navigation into every catalog page. `update_nav.py` writes the
+> search icon in another form, so every built catalog page shows as modified
+> (282 on 2026-12-18) though a reader sees no difference. If that has happened,
+> run `build_catalog.py` again and the pages return to what git holds.
 
 | Mistake | Consequence | Prevention |
 |---|---|---|
@@ -25,7 +27,7 @@ tracked in git, so build locally and commit them with the YAML.)
 | `status: draft` | File silently skipped; count stays the same | Use `status: published` |
 | Using `vertical:` instead of `sector:` | Entry appears in catalog but in sector "other" | Use `sector:` — see valid values below |
 | Not running `build_catalog.py` locally | Generated pages in git fall out of step with the YAML | Always run step 4 before committing |
-| Not running `update_nav.py` after the build | Every existing catalog page shows as modified, with the builder's older navigation | Run it straight after the build |
+| Running `update_nav.py` after `build_catalog.py` | Every built catalog page shows as modified, because the search icon is written in another form | Make the catalog build the last command. If it has happened, run `build_catalog.py` again |
 | The story starts in Act A but `act_a_is_story` is not set | Readers see Act B alone, from the middle | Keep Act A as analysis, or set `act_a_is_story: true` |
 | No `challenges:` line | The idea page has no "Challenges That Bind It" panel and the Home page box cannot match on it | Add two to four slugs from `cards/cards.json`, most binding first |
 | The story says "the platform" without introducing it | A reader takes it for the forum or directory the characters already tried | In the story itself, introduce it as a new system, distinct from what they used before, and show in a line or two what it does differently. It need not name DeeperPoint |
@@ -178,14 +180,28 @@ indentation or quoting issue before proceeding.
 
 ## Step 4 — Build the catalog locally
 
+Nearly every entry needs one command:
+
 ```powershell
 # From deeperpoint.github.io root:
-python scripts/build_blog.py       # only when an entry sets or changes blog_slug
 python scripts/build_catalog.py
-python update_nav.py
 ```
 
-**Expected output of the build ends with:**
+Only when an entry sets or changes `blog_slug`, run three, in this order:
+
+```powershell
+python scripts/build_blog.py
+python update_nav.py               # returns the blog pages' search icon to the form git holds
+python scripts/build_catalog.py    # always last
+```
+
+The catalog build goes last because `update_nav.py` rewrites the search icon on
+the catalog pages in a form the catalog builder does not use. Checked 2026-12-18
+on a clean copy of the site: a catalog build alone changes no existing page;
+`update_nav.py` run after it changes all 282 built catalog pages; the three
+commands in the order above leave only real changes.
+
+**Expected output of the catalog build ends with:**
 ```
 Catalog build complete. NNN scenarios published.
   Access at: https://deeperpoint.com/catalog/
@@ -194,6 +210,12 @@ Catalog build complete. NNN scenarios published.
 Verify that NNN increased by the number of entries you added.
 If any entries are skipped, the output will say `Skipped (draft): <file>`
 or `Skipped (hidden): <file>` — fix accordingly.
+
+Then run `git status --short`. One new entry changes about six files: its YAML,
+its page, `catalog/index.html`, `catalog/idea-index.json`, and the pages of the
+entries listed before and after it, whose previous and next links now point to
+it. Hundreds of modified catalog pages mean `update_nav.py` ran after the
+build: run `build_catalog.py` again.
 
 ---
 
@@ -205,6 +227,8 @@ Both the YAML source files AND the generated HTML files must be committed togeth
 git add catalog/scenarios/<your-new-entries>.yaml
 git add catalog/<your-new-entries>.html
 git add catalog/index.html
+git add catalog/idea-index.json
+git add catalog/<neighbouring-entries>.html    # the entries before and after each new one
 git add blog/<slug>.html                       # only when an entry sets blog_slug
 git commit -m "Add N new catalog entries: <brief description>"
 git push
