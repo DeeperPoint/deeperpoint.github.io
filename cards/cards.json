@@ -1,7 +1,7 @@
 {
  "title": "Thin-Market Resistances",
- "built": "2026-12-16",
- "source": "DeeperPointWiki/canonical/InterventionMatrix.md v4.0",
+ "built": "2026-12-19",
+ "source": "DeeperPointWiki/canonical/InterventionMatrix.md v4.2",
  "matrix_url": "https://deeperpoint.com/intervention-matrix.html",
  "deck": "resistance-cards.pptx",
  "cards": [
@@ -70,7 +70,7 @@
     "AI Risk Insulation",
     "AI Memory"
    ],
-   "mechanism": "With few comparable deals and no quick exit, a thin market prices every transaction as if it could be the bad one. **Risk insulation** writes the contract around that: a programmable escrow that releases on verified milestones, a performance holdback, and fallback clauses triggered by inspection results rather than by argument. **Memory** supplies the other half, a verified dossier of how each counterparty has actually performed, so the first installation is not the only evidence.",
+   "mechanism": "With few comparable deals and no quick exit, a thin market prices every transaction as if it could be the bad one. **Risk insulation** has the two sides agree beforehand what happens if it is: payment released on verified milestones, a performance holdback, and a fallback set off by an inspection result. The marketplace raises the questions and records the terms, and a licensed provider holds any money. **Memory** adds a verified record of how each counterparty has performed, so the first installation is not the only evidence.",
    "traditional": [
     {
      "tool": "Grades, brands and warranties",
@@ -109,10 +109,10 @@
     "url": "https://deeperpoint.com/blog/certification-bridge-thin-market.html"
    },
    "lead": [
-    "AI Risk Insulation",
-    "AI Input Translation"
+    "AI Input Translation",
+    "AI Risk Insulation"
    ],
-   "mechanism": "Regulation rarely says no outright. It says not in this form, not in that jurisdiction, not without this document. The interventions read the rulebook as data: **input translation** extracts the compliance attributes a deal needs from the parties' own documents, **semantic matching** applies only the rules that hold where each side sits, and **risk insulation** watches the registries so a contract can carry a compliant exit or fallback when a permit or standard changes mid-deal. The rule stays. The paralysis goes.",
+   "mechanism": "Regulation rarely says no outright. It says not in this form, or not without this document. The main remedy is the market's own wiki, which records each requirement and the lawful ways through it. The interventions draw on that: **input translation** extracts the compliance attributes a deal needs from the parties' own documents, **semantic matching** applies only the rules that hold where each side sits, and **risk insulation** lets the parties agree a compliant fallback or exit in case a permit or standard changes mid-deal.",
    "traditional": [
     {
      "tool": "Specialist who knows the code",
@@ -128,7 +128,12 @@
     }
    ],
    "matrix": {
-    "strongest": [
+    "lowers": [
+     "AI Matching",
+     "AI Trusted Intermediary",
+     "AI Input Translation",
+     "AI Memory",
+     "AI-Enabled Aggregation",
      "AI Risk Insulation"
     ]
    },
@@ -153,7 +158,7 @@
    "lead": [
     "AI Risk Insulation"
    ],
-   "mechanism": "The damage is not the shock itself but the option value of delay: when a corridor might close, holding cash beats committing it. **Risk insulation** makes the commitment survivable. The contract is written against live feeds from customs registries and freight indices, and carries formulas agreed in advance: who absorbs a tariff step, when cargo is re-routed, what triggers a clean exit. **Semantic matching** adds a quieter effect, steering new pairings away from corridors that are already volatile.",
+   "mechanism": "The damage comes from waiting: when a corridor might close, holding cash beats committing it. **Risk insulation** makes the commitment survivable. Before they sign, the two sides agree who absorbs a tariff step, when cargo is re-routed and what allows a clean exit, each tied to an official notice or a published figure. The market's wiki supplies the trade's customs; the marketplace raises the questions and records the answers. **Semantic matching** adds a quieter effect, steering new pairings away from corridors that are already volatile.",
    "traditional": [
     {
      "tool": "Futures and price hedges",
@@ -194,7 +199,7 @@
    "lead": [
     "AI Risk Insulation"
    ],
-   "mechanism": "Long fulfilment windows turn every quote into an unhedged bet. **Risk insulation** hedges inside the contract instead of around it. The AI acts as a semantic oracle for exchange rates and input prices and structures a dynamic contingent contract: price indexed to the inputs that matter, a currency collar that caps what either side can lose, and a programmatic escrow that settles on the formula rather than on a renegotiation. **Aggregation** also lets buyers pool volume to reach hedging terms a bank will not offer one small firm.",
+   "mechanism": "Long fulfilment windows turn every quote into an unhedged bet. **Risk insulation** settles in advance what a move will do: a published reference rate, a band within which nothing changes, a share of any move beyond it, and a limit past which either may withdraw. No forecast is needed. Such a clause shares the risk; a bank's forward contract, for a firm that can get one, swaps it for smaller ones. **Aggregation** lets buyers pool volume to reach hedging terms a bank will not offer one small firm.",
    "traditional": [
     {
      "tool": "Commodity futures",
@@ -648,7 +653,7 @@
     "AI Risk Insulation",
     "AI Memory"
    ],
-   "mechanism": "Fast technology cycles stop buyers making relationship-specific investments, which freezes long-horizon procurement. **Risk insulation** writes the obsolescence into the contract: options priced on salvage value and depreciation curves, buy-back or upgrade triggers, and terms that let a buyer commit without betting the whole cycle. **Memory** supplies the curves, tracking how assets of this class have actually depreciated and performed. And where the asset need not be owned at all, the matched market lets a shop buy hours on someone else's machine instead.",
+   "mechanism": "Fast technology cycles stop buyers making relationship-specific investments, which freezes long-horizon procurement. **Risk insulation** writes the obsolescence into the agreed terms: buy-back, upgrade and exit options set against expected salvage value, so a buyer can commit without betting the whole cycle. **Memory** supplies the curves, tracking how assets of this class have actually depreciated and performed. And where the asset need not be owned at all, the matched market lets a shop buy hours on someone else's machine instead.",
    "traditional": [
     {
      "tool": "Leasing and vendor financing",

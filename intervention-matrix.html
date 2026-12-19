@@ -676,7 +676,10 @@
         <h2><span class="badge badge-ai">AI-Enabled</span> AI-Powered Interventions</h2>
         <p class="table-subtitle">How the seven AI-native interventions — semantic matching, confidential intermediation, input
           translation, persistent memory, AI-enabled aggregation, risk insulation and synthetic bootstrapping — address the
-          same fourteen resistances, often more broadly. Effects follow the canonical Intervention Matrix v4.1.</p>
+          same fourteen resistances, often more broadly. Effects follow the canonical Intervention Matrix v4.2.</p>
+        <p class="table-subtitle">No AI intervention is rated strongest against Regulatory Friction or Geographic Distance. Against
+          Regulatory Friction the main remedy is the market&rsquo;s own wiki, which records each requirement and the lawful ways
+          through it. The wiki is knowledge gathered beforehand, so it is not one of the seven interventions and has no column here.</p>
       </div>
       <div class="table-wrap">
         <table id="ai-table">
@@ -723,7 +726,7 @@
               <td class="l" data-cell="input-reg">Lowers</td>
               <td class="l" data-cell="mem-reg">Lowers</td>
               <td class="l" data-cell="agg-reg">Lowers</td>
-              <td class="s" data-cell="risk-reg">Strongest</td>
+              <td class="l" data-cell="risk-reg">Lowers</td>
               <td class="n" data-cell="synth-reg">Neutral</td>
             </tr>
             <tr>
@@ -899,7 +902,7 @@
         "ai-input": { cat: "AI-Enabled", badge: "tt-ai", title: "AI Input Translation", body: "Accepts information however users naturally provide it — voice recordings, uploaded documents, photos, WhatsApp messages, video walkthroughs — in any language, and translates it into structured marketplace data guided by the platform's metadata schema. Three modes work together: conversational voice input eliminates digital literacy barriers; document upload with schema-guided extraction lets participants submit existing materials (manuals, certificates, spec sheets) and have the AI extract exactly the attributes the marketplace requires; and multilingual ingestion processes inputs in any language transparently. As the schema evolves, extraction adapts automatically — new fields trigger re-extraction from existing documents without participant effort." },
         "ai-memory": { cat: "AI-Enabled", badge: "tt-ai", title: "AI Memory", body: "Transforms market memory from a fragile, person-dependent asset into a persistent, scalable advantage. Unlike traditional databases, AI remembers why a past deal failed — the specific criteria, the concerns, the context — and pre-vets future matches accordingly. Memory enables evidence-based trust (the confidence of a 10-year relationship available to new participants) and moves from search to anticipation. When a broker retires, their knowledge is gone; AI memory persists indefinitely." },
         "ai-agg": { cat: "AI-Enabled", badge: "tt-ai", title: "AI-Enabled Aggregation", body: "Fluid, dynamic, and ad-hoc aggregation. AI identifies and groups sub-scale participants into virtual collective counterparties that meet minimum viable thresholds without requiring permanent institutional overhead. AI handles discovery, mediates group formation, and matches the collective to buyers." },
-        "ai-risk": { cat: "AI-Enabled", badge: "tt-ai", title: "AI Risk Insulation", body: "AI insulates B2B transactions from exogenous macro-environmental volatility. Acting as an oracle digesting real-time FX, tariff, commodity, and compliance registries, it programmatically writes Dynamic Contingent Contracts (with currency collars, price indexation, and force majeure compliance escapes) and manages smart escrows. This directly neutralizes the Option Value of Delay and shields transaction value." },
+        "ai-risk": { cat: "AI-Enabled", badge: "tt-ai", title: "AI Risk Insulation", body: "Helps the two sides of a deal agree, before they commit, what will happen if outside conditions move: an exchange rate, an input price, freight, a tariff, a regulation or the value of an asset. For each risk they name a published reference figure, a band within which nothing changes, a rule for sharing a move beyond it, and a limit past which either side may withdraw. The terms do not depend on forecasts. It is built in three places: the market's wiki records how the trade carries the risk, the marketplace engine raises the questions and records the terms, and the market's own application layer does any calculating, watching and connecting of licensed providers. The marketplace holds no money, sets no rate and executes no contract." },
         "ai-synth": { cat: "AI-Enabled", badge: "tt-ai", title: "AI Synthetic Bootstrapping", body: "Generates realistic artificial participants — buyers, sellers, and intermediaries — from public data, domain schemas, and behavioral models, in order to populate a new marketplace before any real users join. Unlike AI Memory, which accumulates genuine transaction history, synthetic bootstrapping manufactures plausible artificial liquidity to: (1) prove to early sponsors and investors that the market's matching physics work before real capital is committed; (2) stress-test the matching engine and pricing dynamics in a controlled environment; and (3) seed credible activity on one side of the market to attract the other, converting the cold-start coordination failure into a solvable engineering problem. Synthetic profiles must always be strictly segregated from real participants. ClientSynth is DeeperPoint's implementation." }
       };
 
@@ -998,7 +1001,7 @@
         "inst-fulfill": { title: "Institutional Aggregation → Fulfillment", body: "The primary historical driver of cooperatives: pooling enough volume to fill a truck, ship, or cold-storage facility." },
         "inst-frag": { title: "Institutional Aggregation → Participant Fragmentation", body: "The traditional, structural solution to fragmentation. Permanently binds participants together to achieve minimum commercial scale." },
 
-        // ═══ AI INTERVENTIONS (effects and mechanisms from the canonical Intervention Matrix v4.1) ═══
+        // ═══ AI INTERVENTIONS (effects and mechanisms from the canonical Intervention Matrix v4.2) ═══
 
         // AI Matching × Resistances
         "match-trust": { title: "AI Matching → Trust", body: "Lowers. Transparent matching criteria build trust in the platform." },
@@ -1081,20 +1084,20 @@
         "agg-tech": { title: "AI-Enabled Aggregation → Technological Obsolescence", body: "Neutral. Does not affect technology cycles." },
 
         // AI Risk Insulation × Resistances
-        "risk-trust": { title: "AI Risk Insulation → Trust", body: "Supporting. Programmatic escrow and clear dynamic contract triggers build structural transaction confidence." },
-        "risk-risk": { title: "AI Risk Insulation → Risk", body: "Strongest. Dynamically hedges and mitigates transaction loss through currency collars and pricing caps." },
-        "risk-reg": { title: "AI Risk Insulation → Regulatory Friction", body: "Strongest. Integrates with regulatory registries (oracles) to trigger automatic fallbacks or compliant exit clauses." },
-        "risk-geopol": { title: "AI Risk Insulation → Geopolitical & Trade Volatility", body: "Strongest. Programmatically shields margins from tariff hikes by dynamic cost-splitting or automated cargo re-routing." },
-        "risk-macro": { title: "AI Risk Insulation → Macro & FX Exposure", body: "Strongest. Employs real-time price indexing and FX collars within programmatic escrows to protect margins." },
+        "risk-trust": { title: "AI Risk Insulation → Trust", body: "Supporting. Terms agreed in advance, with clear triggers, give both sides structural confidence in the transaction." },
+        "risk-risk": { title: "AI Risk Insulation → Risk", body: "Strongest. Limits what either side can lose through terms agreed in advance: bands, sharing rules, limits with a right to withdraw, holdbacks and milestone releases, carried out through licensed providers." },
+        "risk-reg": { title: "AI Risk Insulation → Regulatory Friction", body: "Lowers. Records in advance a compliant fallback or exit if a rule is revised. The main remedy is the market's wiki, which records each requirement and the lawful ways through it." },
+        "risk-geopol": { title: "AI Risk Insulation → Geopolitical & Trade Volatility", body: "Strongest. Formulas agreed in advance say who absorbs a tariff step, when cargo is re-routed and what triggers a clean exit, so that committing is survivable." },
+        "risk-macro": { title: "AI Risk Insulation → Macro & FX Exposure", body: "Strongest. A price indexed to named inputs and a currency band with a sharing rule, read from published figures, protect both sides' margins." },
         "risk-opacity": { title: "AI Risk Insulation → Opacity", body: "Neutral. Deals with risk hedging, not information search or verification." },
         "risk-geo": { title: "AI Risk Insulation → Geographic Distance", body: "Supporting. Insulates long cross-border trade corridors from transit/corridor volatility." },
         "risk-temp": { title: "AI Risk Insulation → Temporal Distance", body: "Supporting. Protects long-lead-time contracts from macro shifts over the execution window." },
         "risk-complex": { title: "AI Risk Insulation → Offering Complexity", body: "Neutral. Does not change offering details." },
         "risk-cold": { title: "AI Risk Insulation → Cold Start", body: "Supporting. Lowering exogenous environmental risk reduces the entry barrier for early participants." },
         "risk-cog": { title: "AI Risk Insulation → Cognitive Bandwidth", body: "Neutral. Focuses on risk management, not choice curation." },
-        "risk-fulfill": { title: "AI Risk Insulation → Fulfillment", body: "Supporting. Factors transit risk and dynamic freight indices into contract options." },
+        "risk-fulfill": { title: "AI Risk Insulation → Fulfillment", body: "Supporting. Factors transit risk and freight costs into the agreed terms." },
         "risk-frag": { title: "AI Risk Insulation → Participant Fragmentation", body: "Supporting. Allows aggregated groups to pool and hedge their risk collectively." },
-        "risk-tech": { title: "AI Risk Insulation → Technological Obsolescence", body: "Strongest. Mitigates obsolescence risk by factoring asset salvage values and depreciation cycles into contract options." },
+        "risk-tech": { title: "AI Risk Insulation → Technological Obsolescence", body: "Strongest. Mitigates obsolescence risk by writing salvage values and depreciation into the agreed terms: buy-back, upgrade and exit options." },
 
         // AI Synthetic Bootstrapping × Resistances
         "synth-trust": { title: "AI Synthetic Bootstrapping → Trust", body: "Neutral. Artificial profiles cannot generate genuine trust signals." },

@@ -1284,7 +1284,7 @@
                 { label: 'Structural desire', severity: assessDesire(), interventions: 'If weak, reconsider whether this market is worth engineering. Transient techniques amplify but cannot create desire.' },
                 { label: 'Risk (Endo)', severity: riskSev, interventions: 'Clearinghouse/escrow, AI fair-value estimation, diversification support' },
                 { label: 'Trust deficit (Endo)', severity: trustSev, interventions: 'Progressive trust building, AI reputation inference, trusted intermediation, confidential computation' },
-                { label: 'Regulatory (EMU)', severity: regSev, interventions: 'Compliance translation, benign standards adoption, regulatory compliance escape clauses' },
+                { label: 'Regulatory (EMU)', severity: regSev, interventions: 'A market wiki that records each requirement and the lawful ways through it, compliance translation, agreed fallbacks if a rule changes' },
                 { label: 'Complexity (Endo)', severity: compSev, interventions: 'Semantic matching, vector embeddings, generative preference elicitation' },
                 { label: 'Geographic (Endo)', severity: geoSev, interventions: 'Digital delivery, AI cross-border matching, asynchronous brokerage' },
                 { label: 'Temporal (Endo)', severity: tempSev, interventions: 'Market makers, storage/futures, AI asynchronous brokerage, intent persistence' },
@@ -1294,9 +1294,9 @@
                 { label: 'Fulfillment (Endo)', severity: fullSev, interventions: 'Cold chain infrastructure, settlement mechanisms, scheduling coordination' },
                 { label: 'Fragmentation (Endo)', severity: fragSev, interventions: 'Institutional aggregation, AI-enabled semantic grouping, virtual collectives' },
                 { label: 'Cold start (Endo)', severity: coldSev, interventions: 'Synthetic bootstrapping (ClientSynth), pre-qualified match suggestions, seeded liquidity' },
-                { label: 'Geopolitical (EMU)', severity: geoPolSev, interventions: 'AI Risk Insulation, dynamic transit corridor routing, tariff cost splitting' },
-                { label: 'Macro & FX (EMU)', severity: macroSev, interventions: 'AI Risk Insulation, programmatic currency collars, dynamic price indexation' },
-                { label: 'Obsolescence (EMU)', severity: obsolescenceSev, interventions: 'AI Risk Insulation, automated depreciation adjustment options' }
+                { label: 'Geopolitical (EMU)', severity: geoPolSev, interventions: 'AI Risk Insulation: who absorbs a tariff step, when cargo is re-routed, what allows a clean exit, all agreed in advance' },
+                { label: 'Macro & FX (EMU)', severity: macroSev, interventions: 'AI Risk Insulation: a currency band with a sharing rule, and prices indexed to named inputs' },
+                { label: 'Obsolescence (EMU)', severity: obsolescenceSev, interventions: 'AI Risk Insulation: buy-back, upgrade and exit options agreed in advance' }
             ]; lastDims = dims;
             
             const dom = dims.filter(d => d.severity === 'High' || d.severity === 'Critical');
@@ -1359,10 +1359,10 @@
                         Your market shows high exposure to exogenous environmental volatility (Exogenous Volatility Index = ${iEmu}). Standard matching tools are insufficient because counterparties are paralyzed by the <strong>Option Value of Delay</strong>.
                     </p>
                     <p style="color:var(--dp-silver); font-size:.9375rem; margin-top:.75rem; line-height:1.6;">
-                        DeeperPoint recommends deploying the <strong>AI Risk Insulation</strong> module of the Cosolvent engine. By acting as an oracle to digest real-time compliance feeds, currency rates, and tariff indexes, it programmatically writes <strong>Dynamic Contingent Contracts</strong> with integrated currency collars and regulatory compliance escape triggers to insulate margins and unlock transaction flow.
+                        The intervention designed for this is <strong>AI Risk Insulation</strong>: the two sides agree before they commit what will happen if a rate, a tariff or a rule moves. Most of it is knowledge of how your trade already carries such risks, recorded in your market&rsquo;s wiki. Reading live figures and connecting banks or insurers is built for each market. It is not built yet.
                     </p>
                     <div style="margin-top:1rem;">
-                        <a href="cosolvent.html" class="btn btn--primary" style="padding:.375rem 1rem; font-size:.875rem;">Explore AI Risk Insulation Spec →</a>
+                        <a href="mf-cosolvent.html" class="btn btn--primary" style="padding:.375rem 1rem; font-size:.875rem;">See the design →</a>
                     </div>
                 </div>`;
             }

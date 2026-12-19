@@ -257,75 +257,51 @@
                     </div>
                 </details>
 
-                <!-- AI Risk Insulation & Dynamic Contracts -->
+                <!-- AI Risk Insulation: what the engine does, and what each market builds -->
                 <details style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-md); overflow: hidden;">
-                    <summary style="padding: 1rem 1.25rem; cursor: pointer; font-family: var(--font-display); font-weight: 600; color: var(--dp-cyan); font-size: 1.1rem;">AI Risk Insulation &amp; Contingency Structures</summary>
+                    <summary style="padding: 1rem 1.25rem; cursor: pointer; font-family: var(--font-display); font-weight: 600; color: var(--dp-cyan); font-size: 1.1rem;">AI Risk Insulation: Questions and Agreed Terms</summary>
                     <div style="padding: 0 1.25rem 1.25rem;">
                         <p style="color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Not built yet.</strong> This section describes the design. The <strong>AI Risk Insulation</strong> module addresses externally imposed market uncertainty (EMU). Monitoring real-time macro-economic feeds—central bank daily exchange rates, tariff registries, corridor shipping logs, commodity price indexes—it drafts recommended <strong>contingency structures</strong> for the deal: currency collars, tariff cost-splits, and regulatory escape triggers, carried as a structured section of the Deal Brief.
+                            <strong>Not built yet.</strong> This section describes the design. Some deals die after both sides agree on fit and price, because something outside the deal may move before it is carried out: an exchange rate, a freight rate, a tariff, a rule. <strong>AI Risk Insulation</strong> has the two sides agree beforehand what will happen if it does. The terms rest on published figures and agreed formulas. They do not depend on forecasts.
                         </p>
-                        <p style="color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1.25rem;">
-                            This counters the <em>Option Value of Delay</em> in volatile macro environments: instead of freezing while conditions shift, the parties arrive at their attorneys with pre-negotiated contingency terms ready to be adapted into the real agreement. Consistent with the platform's scope, Cosolvent <strong>drafts and monitors</strong>; executing any contract, escrow, or settlement mechanism belongs to the parties and their own professionals and providers.
+                        <p style="color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1rem;">
+                            <strong>It is built in three places.</strong> The market&rsquo;s wiki records how the trade carries each risk: who bears it by custom, the usual protections, the published figure the trade accepts. Cosolvent raises those questions while a deal is being assembled, citing the wiki, and records what the parties agree or decline in a contingency section of the Deal Brief. Anything that has to act on the deal, such as working out a price change, watching a rate or connecting a bank, belongs to the market application layer, which each sponsor builds if it wants one.
+                        </p>
+                        <p style="color: var(--dp-silver); font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1rem;">
+                            Cosolvent holds the terms. It contains no formula, reads no live figure and carries out none of the terms. The parties take the Deal Brief to their own attorneys, banks and insurers.
                         </p>
 
-                        <h4 style="color: #fff; font-family: var(--font-display); margin-bottom: 0.5rem; font-size: 1rem;">Structured Contingency Schema (a Deal Brief section)</h4>
+                        <h4 style="color: #fff; font-family: var(--font-display); margin-bottom: 0.5rem; font-size: 1rem;">The contingency section of a Deal Brief</h4>
                         <p style="color: var(--dp-muted); font-size: 0.8125rem; margin-bottom: 0.75rem;">
-                            Below is an example of the structured contingency section a Deal Brief would carry — a currency collar, tariff threshold split, and regulatory compliance escape trigger — ready for the parties' attorneys and settlement providers to adapt into the authoritative agreement.
+                            The same fields serve every risk in every market. This example is invented.
                         </p>
                         <pre style="background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 1rem; border-radius: var(--radius-md); font-family: monospace; font-size: 0.8125rem; color: #a78bfa; overflow-x: auto; line-height: 1.5; margin-bottom: 1.5rem;">{
-  "contingency_id": "dcc_8f3a9d2c_412e",
-  "principals": {
-    "buyer": "buyer_firm_109",
-    "seller": "seller_firm_304"
-  },
-  "financials": {
-    "base_amount": 125000.00,
-    "currency": "USD",
-    "settlement_type": "prog_escrow"
-  },
-  "ai_risk_insulation": {
-    "currency_collar": {
-      "reference_pair": "CAD_USD",
-      "oracle_source": "central_bank_feed",
-      "base_rate": 0.7350,
-      "lower_floor": 0.7100,
-      "upper_ceiling": 0.7600,
-      "contingency": {
-        "action": "adjust_pro_rata",
-        "formula": "price * (current_rate / base_rate)"
-      }
+  "contingencies": [
+    {
+      "risk": "Exchange rate between agreement and shipment",
+      "raised_from": "market wiki: currency risk in forward sales",
+      "reference": "the central bank's published daily rate",
+      "base_value": "0.7300 US dollars for one Canadian dollar",
+      "band": "3 percent either way, no change in price",
+      "sharing_rule": "half of any move beyond the band adjusts the price",
+      "limit_and_exit": "beyond 8 percent either side may withdraw until the goods are booked",
+      "reading_date": "the day the shipment is booked",
+      "read_by": "both parties, from the named source",
+      "status": "agreed"
     },
-    "tariff_indexation": {
-      "commodity_code": "1001.99.00",
-      "transit_corridor": "CA_US_border_windsor",
-      "base_tariff_pct": 0.05,
-      "max_tariff_cap": 0.15,
-      "escalation_contingency": {
-        "split_ratio": { "buyer": 0.5, "seller": 0.5 },
-        "action": "terminate_with_full_refund_above_cap"
-      }
-    },
-    "regulatory_escape": {
-      "required_registries": [
-        "fda_import_compliance",
-        "cfia_export_certification"
-      ],
-      "check_frequency_seconds": 3600,
-      "contingency": {
-        "trigger_on_revocation": true,
-        "action": "automatic_force_majeure_refund",
-        "escrow_resolution": "return_to_buyer"
-      }
+    {
+      "risk": "Import duty at destination",
+      "raised_from": "market wiki: duty changes before arrival",
+      "status": "declined by both parties"
     }
-  }
+  ]
 }</pre>
 
                         <table style="width: 100%; border-collapse: collapse; color: var(--dp-silver); font-size: 0.875rem;">
-                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; width: 2rem; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Macro Feed Ingestion Pipeline</td><td style="padding: 0.5rem;">Integrations for official central bank daily FX rates and tariff lookup APIs, feeding the contingency drafting.</td></tr>
-                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Currency Collar Structuring</td><td style="padding: 0.5rem;">Drafts recommended adjustment ranges to cushion buyer/seller margins from unexpected intraday or multi-day FX drops.</td></tr>
-                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Escrow-Ready Structures</td><td style="padding: 0.5rem;">Contingency terms formatted so the parties' own escrow or settlement providers can implement them directly.</td></tr>
-                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Tariff Cost-Splitting Recommendations</td><td style="padding: 0.5rem;">Recommends fair apportionment of border cost increases between transacting parties based on real-time customs database queries.</td></tr>
-                            <tr><td style="padding: 0.5rem 0; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Force Majeure Flagging</td><td style="padding: 0.5rem;">Flags force-majeure conditions in active deals — e.g., a crucial regulatory certificate revoked mid-transit — and recommends the corresponding escape terms for the parties to act on.</td></tr>
+                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; width: 2rem; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Risk Questions from the Wiki</td><td style="padding: 0.5rem;">Finds the protection pages that fit the deal and puts each page&rsquo;s own question to both sides, with its source.</td></tr>
+                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; width: 2rem; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Contingency Section</td><td style="padding: 0.5rem;">Records each agreed term in the same fields for every market, as part of the versioned, acknowledged match story.</td></tr>
+                            <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; width: 2rem; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Declined Terms</td><td style="padding: 0.5rem;">Records that a question was raised and set aside, so neither side can later say it never came up.</td></tr>
+                            <tr><td style="padding: 0.5rem 0; width: 2rem; text-align: center;">🔜</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Signal to a Market&rsquo;s Services</td><td style="padding: 0.5rem;">Tells a market&rsquo;s own services when a term is agreed or a deal reaches its brief.</td></tr>
                         </table>
                     </div>
                 </details>
