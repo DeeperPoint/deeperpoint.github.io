@@ -334,6 +334,8 @@ Redirects
 - **The Founder & the Journey.** (h1) Button "Why I'm building this →" to the mission.
 - **The Professional Journey Behind the Insight.** Timeline 1974–2026 in four phases: Origins, Academic (1987–2012), iPOV (2000–2014), Recent (2013–2026).
 
+**working-together.html** · *Working with DeeperPoint* · 27 Dec 2026 (new) · In: about, platform, contribute · Out: about, catalog, contribute, cost-model, demos · The public, short form of the terms of engagement (full form: DeeperPointComms `library/terms-of-engagement.md`)
+
 **contribute.html** · *Contribute* · Nov 2026 (new) · In: index (and every nav bar and footer) · Out: about, cards, catalog, marketmaps, mf-commoncontext, whitepaper, GitHub (three repos, issues, CONTRIBUTING)
 
 - **Open to Anyone Who Wants In.** (h1) Self-funded, no investors, no board; MIT engine.
