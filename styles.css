@@ -844,6 +844,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-xl);
 }
 
 .footer__copyright {
@@ -851,8 +852,20 @@ img {
   color: var(--dp-muted);
 }
 
+.footer__about {
+  margin: 0 0 0.35rem;
+  max-width: 44rem;
+  color: var(--dp-silver);
+}
+
+.footer__about-link {
+  color: var(--dp-cyan);
+  white-space: nowrap;
+}
+
 .footer__links {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-lg);
   list-style: none;
 }
@@ -1257,6 +1270,11 @@ img {
     flex-direction: column;
     gap: var(--space-md);
     text-align: center;
+  }
+
+  .footer__links {
+    justify-content: center;
+    gap: 0.35rem var(--space-lg);
   }
 }
 

@@ -32,7 +32,7 @@ NAV = [
     ("Library", "library.html",
      ["ebook.html", "precis.html", "pitch-deck.html", "testbeds.html", "marketmaps.html",
       "market-diagnostic.html", "examples.html"]),
-    ("About", "about.html", []),
+    ("About", "about.html", ["working-together.html"]),
 ]
 CTA = ("Contribute", "contribute.html", [])
 # Icon-only links at the far right of the nav, after CTA. (target, icon, aria-label).
