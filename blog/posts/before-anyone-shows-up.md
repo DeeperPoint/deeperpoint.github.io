@@ -41,7 +41,7 @@ Good parts don't tell you what to do on Monday morning. [MarketForge](https://gi
 
 This phase is a prototype. One twin, for job matching, is running ([you can try it from the demos page](../demos.html), after a sign-in by email), and a second, for spare manufacturing capacity, is close to ready. Building them taught us things that the written recipe doesn't yet say. Some of its stages have been proven once, and others are still outlines. It needs to be followed by somebody who didn't write it.
 
-## Phase 3: the tuning
+## Phase 3: the fitting
 
 Every market needs its own answers to questions like these:
 
