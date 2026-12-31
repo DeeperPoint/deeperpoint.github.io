@@ -5,9 +5,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CommonContext | DeeperPoint</title>
+    <title>Cosolvent&rsquo;s Reference Library | DeeperPoint</title>
     <meta name="description"
-        content="CommonContext turns a market&rsquo;s wiki pages and reference documents into the embedded reference library the Cosolvent engine loads, and can propose the market&rsquo;s schema. Open source, MIT.">
+        content="What Cosolvent knows about a trade, and how it is prepared from the market&rsquo;s wiki and reference documents. Open source, MIT.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -54,9 +54,9 @@
                 <span class="section__label"
                     style="background: rgba(245, 158, 11, 0.1); color: var(--dp-amber); border: 1px solid rgba(245, 158, 11, 0.3);">DeeperPoint
                     • Open Source</span>
-                <h1 class="section__title">CommonContext</h1>
+                <h1 class="section__title">Cosolvent&rsquo;s Reference Library</h1>
                 <p class="section__desc section__desc--centered">
-                    Prepares a market&rsquo;s sourced documents for the engine: an embedded reference library, and a proposed schema.
+                    What Cosolvent knows about a trade, and how it is prepared from the market&rsquo;s wiki.
                 </p>
             </div>
 
@@ -70,16 +70,16 @@
                     profile contains.
                 </p>
                 <p style="margin-bottom: 1rem; color: var(--dp-silver);">
-                    <strong>CommonContext</strong> (formerly KnowledgeSlot) is the open-source (MIT) tool that does
-                    that preparation. It reads a market&rsquo;s curated sources (wiki pages, contracts, standards,
+                    An open source (MIT) build step does that preparation. Its code is for now in a repository of its
+                    own, <a href="https://github.com/DeeperPoint/CommonContext" target="_blank" rel="noopener" style="color: var(--dp-cyan);">CommonContext</a>
+                    (formerly KnowledgeSlot), and a permanent link to Cosolvent is being built. It reads a market&rsquo;s curated sources (wiki pages, contracts, standards,
                     trade guides, PDFs and spreadsheets) and produces two things: an embedded <strong>reference
                     library</strong> that the Cosolvent engine loads and cites from, and a proposed <strong>domain
-                    schema</strong>, the participant roles and profile fields a marketplace is configured from.
+                    schema</strong>, the participant roles and profile fields a developer starts from.
                 </p>
                 <p style="margin-bottom: 1rem; color: var(--dp-silver);">
-                    It is a build tool, not a running service. It holds no knowledge of its own and does nothing at
-                    match time: searching the library, answering questions with citations and recording what the
-                    library could not answer are all done by Cosolvent.
+                    It runs before the marketplace does. Once the library is loaded, Cosolvent searches it, answers
+                    questions from it with citations, and records what it could not answer.
                 </p>
 
                 <h3
@@ -93,13 +93,13 @@
                         embedded.</li>
                     <li>✅ <strong>Schema proposal:</strong> an AI model drafts participant roles and profile fields
                         from the documents, for a person to review.</li>
-                    <li>✅ <strong>Feeding Cosolvent:</strong> the schema configures the marketplace; the reference
-                        library is exported as a file that Cosolvent loads.</li>
+                    <li>✅ <strong>Feeding Cosolvent:</strong> a developer can start the marketplace&rsquo;s schema from the draft; the
+                        reference library is exported as a file that Cosolvent loads.</li>
                 </ul>
 
                 <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
                     <a href="#features" class="btn btn--primary">View Feature Sheet ↓</a>
-                    <a href="cosolvent.html" class="btn btn--outline">← Back to Ecosystem</a>
+                    <a href="cosolvent.html" class="btn btn--outline">← Back to the Tools</a>
                 </div>
             </div>
         </div>
@@ -110,8 +110,8 @@
         <div class="container container--narrow">
             <div class="text-center reveal" style="margin-bottom: var(--space-xl);">
                 <span class="section__label" style="background: rgba(245, 158, 11, 0.1); color: var(--dp-amber); border: 1px solid rgba(245, 158, 11, 0.3);">Feature Sheet</span>
-                <h2 class="section__title">CommonContext Feature Overview</h2>
-                <p class="section__desc section__desc--centered">✅ Implemented &nbsp;&nbsp; 🔜 Planned &nbsp;&nbsp; ➡️ Done by Cosolvent</p>
+                <h2 class="section__title">Reference Library Feature Overview</h2>
+                <p class="section__desc section__desc--centered">✅ Implemented &nbsp;&nbsp; 🔜 Planned &nbsp;&nbsp; ➡️ Done while the marketplace runs</p>
             </div>
 
             <div class="reveal" style="display: flex; flex-direction: column; gap: var(--space-md);">
@@ -173,7 +173,7 @@
                 </details>
 
                 <details style="background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: var(--radius-md); overflow: hidden;">
-                    <summary style="padding: 1rem 1.25rem; cursor: pointer; font-family: var(--font-display); font-weight: 600; color: var(--dp-silver); font-size: 1.1rem;">Done by Cosolvent, Not Here</summary>
+                    <summary style="padding: 1rem 1.25rem; cursor: pointer; font-family: var(--font-display); font-weight: 600; color: var(--dp-silver); font-size: 1.1rem;">Done While the Marketplace Runs</summary>
                     <div style="padding: 0 1.25rem 1.25rem;">
                         <table style="width: 100%; border-collapse: collapse; color: var(--dp-silver); font-size: 0.875rem;">
                             <tr style="border-bottom: 1px solid var(--glass-border);"><td style="padding: 0.5rem 0; width: 2rem; text-align: center;">➡️</td><td style="padding: 0.5rem; font-weight: 600; white-space: nowrap;">Search</td><td style="padding: 0.5rem;">Cosolvent searches the loaded library at match time.</td></tr>
