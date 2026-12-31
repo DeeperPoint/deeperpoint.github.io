@@ -287,7 +287,7 @@
                     <li><a href="#part-ii">Part II: Market Physics and Resistances</a></li>
                     <li><a href="#part-iii">Part III: The Cold Start Problem</a></li>
                     <li><a href="#part-iv">Part IV: Traditional Market Engineering</a></li>
-                    <li><a href="#part-v">Part V: The AI Revolution in Market Engineering</a></li>
+                    <li><a href="#part-v">Part V: What AI May Change in Market Engineering</a></li>
                     <li><a href="#part-vi">Part VI: The Intervention Matrix</a></li>
                     <li><a href="#part-vii">Part VII: Trust in Thin Markets</a></li>
                     <li><a href="#part-viii">Part VIII: Implementation Strategy</a></li>
@@ -312,18 +312,24 @@
                     between <strong>market characteristics</strong> (the structural features that define a market's
                     identity), <strong>market resistances</strong> (the forces that prevent thickness),
                     <strong>traditional engineering interventions</strong> (pre-AI solutions), and <strong>AI-driven
-                        engineering interventions</strong> (capabilities that represent qualitative breaks from what was
-                    previously possible).
+                        engineering interventions</strong> (capabilities that may ease constraints the older
+                    interventions had to accept).
                 </p>
-                <p>The central thesis is transformative: <strong>AI and Large Language Models are fundamentally changing
-                        what is possible in market design</strong>, enabling markets that were previously impossible to
-                    build and allowing heterogeneous, complex markets to behave as if they were thick and liquid. AI
-                    dissolves the historical tradeoff between <strong>standardization</strong> (which creates thickness
-                    by destroying information) and <strong>relevance</strong> (which preserves uniqueness but fragments
-                    markets). It also unlocks two capabilities that have resisted solution for centuries:
-                    <strong>trusted intermediation</strong> that overcomes strategic information withholding, and
-                    <strong>multimodal input translation</strong> that eliminates digital literacy and data re-entry barriers to market
-                    participation — through conversational voice input, document upload with schema-guided extraction, and multilingual ingestion.
+                <p>The central thesis is that <strong>AI and Large Language Models may change what is possible in market
+                        design</strong>. If the thesis holds, some markets that could not be built before become
+                    practical, and complex, varied markets can work as though they were thick. AI may ease the
+                    historical tradeoff between <strong>standardization</strong> (which creates thickness by destroying
+                    information) and <strong>relevance</strong> (which preserves uniqueness but fragments markets). It
+                    may also supply two capabilities that have long been scarce: <strong>trusted
+                        intermediation</strong>, which lets each side disclose what it would otherwise withhold, and
+                    <strong>multimodal input translation</strong>, which lets people take part by speaking, or by
+                    sending documents they already have, in their own language.
+                </p>
+                <p>DeeperPoint is a research, development and prototyping initiative. Its aim is to reach the point
+                    where the feasibility of serving thin markets in a general way can be properly assessed. Many of
+                    the parts have precedents. DeeperPoint has looked for a comprehensive design that has already
+                    reached that point and has not found one. This paper sets out the reasoning behind the design being
+                    developed.
                 </p>
                 <p>The implications extend beyond individual marketplace construction to <strong>national economic
                         strategy</strong>. As the global trade landscape fragments under rising protectionism, a
@@ -331,11 +337,18 @@
                     Australia — is coalescing into a <strong>$37.7 trillion economic bloc</strong>. For nations like
                     Canada, AI-driven market engineering offers the tools to "thicken" company-level trade relationships
                     with these partners.</p>
-                <p>A companion document — <strong>DeeperPoint Strategy: Building the Thin Market Engineering
-                        Toolkit</strong> — details the specific tools and initiatives through which DeeperPoint plans to
-                    put this framework into practice, including the <strong>Cosolvent</strong> open-source headless marketplace engine,
-                    <strong>ClientSynth</strong> for synthetic user generation, <strong>CommonContext</strong> for
-                    preparing a market&rsquo;s curated documents for the engine, and <strong>MarketForge</strong>, the map and the method for putting them to work. Each market adds a part of its own, the <strong>market application layer</strong>: its screens and the services particular to it.
+                <p>DeeperPoint is putting this framework into practice in three phases. The first is <strong>the
+                        parts</strong>, a set of open source tools that every market shares:
+                    <strong>Cosolvent</strong>, a headless marketplace engine with a reference library about the trade;
+                    <strong>ClientSynth</strong>, which generates synthetic participants; and the <strong>wiki
+                        engine</strong>, which builds and keeps a market&rsquo;s knowledge. The second is <strong>the
+                        recipe</strong>: <strong>MarketForge</strong>, a recipe for building a marketplace using AI as a
+                    key assembly and refinement tool. Its first product is a digital twin, a working copy of the
+                    marketplace filled with invented participants. The third is <strong>the fitting</strong>:
+                    experimenting on the twin before anyone depends on it. Each market adds a part of its own, the
+                    <strong>market application layer</strong>: its screens and the services particular to it. The tools
+                    and the recipe are documented in the <a href="https://github.com/DeeperPoint/MarketForge#readme-ov-file"
+                        target="_blank" rel="noopener">MarketForge repository</a>.
                 </p>
             </div>
 
@@ -676,10 +689,11 @@
 
             <!-- Part V -->
             <div id="part-v" class="reveal">
-                <h2>Part V: The AI Revolution in Market Engineering</h2>
+                <h2>Part V: What AI May Change in Market Engineering</h2>
                 <p>The traditional interventions in Part IV represent the best responses available under constraints that the economic literature treated as given: bounded rationality is permanent, search costs are irreducible below a floor, quality uncertainty persists wherever inspection is expensive, and asset specificity forces bilateral lock-in. These are not wrong — they describe the world as it existed before large-scale AI became deployable.</p>
                 <p>The interventions in this section propose that AI may be able to relax or rescind several of these constraints. Semantic matching can reduce search costs toward zero. AI-curated domain knowledge can make quality signals credible without requiring every certification independently. AI-driven discovery can reduce effective asset specificity by expanding alternative partners. And conversational interfaces can extend market participation to populations excluded by the digital literacy barrier.</p>
-                <p>Whether these interventions <em>actually work</em> in real markets remains an empirical question. DeeperPoint is building an open-source software project (Cosolvent, CommonContext, ClientSynth, MarketForge) specifically to enable real-world testing of these propositions.</p>
+                <p>Whether these interventions <em>actually work</em> in real markets remains an empirical question. DeeperPoint is building open source tools (Cosolvent, ClientSynth and the wiki engine) and MarketForge, a recipe for building a marketplace with them, so that these propositions can be tested: first on digital twins with invented participants, and later in real markets if sponsors choose to go ahead.</p>
+                <p>The sections that follow describe what each intervention is designed to do. They are written in the present tense for ease of reading.</p>
 
                 <h3>AI Input Translation</h3>
                 <p>AI addresses two distinct participation barriers: the <strong>digital literacy barrier</strong> that
@@ -754,12 +768,16 @@
                     synthetic participants so that a sponsor can watch the market work, gathering public evidence that
                     real buyers and sellers exist, and pre-qualifying matches before either party has formally joined.
                     Synthetic profiles never enter a live marketplace. <strong>But it only works when structural desire genuinely exists.</strong></p>
+                <p>The twin is also where the design is tried and changed: a rule can be altered, the matching run again
+                    and the results compared, at no cost to any real participant. It cannot show that real people will
+                    join, trust the market or pay for it. That judgment belongs to the sponsor.</p>
             </div>
 
             <div id="part-vi" class="reveal">
                 <h2>Part VI: The Intervention Matrix</h2>
-                <p>The pattern: <strong>AI interventions address more resistances simultaneously than any single
-                        traditional intervention</strong>, and they do so at lower marginal cost and higher scale.</p>
+                <p>The pattern: by the ratings in the matrix, <strong>most AI interventions act on more resistances at once
+                        than a typical traditional intervention does</strong>, and they should do so at lower marginal
+                    cost. The ratings are reasoned judgments, open to challenge.</p>
                 <p>The full Intervention Matrix maps every market resistance against every engineering intervention —
                     7 traditional and 7 AI-powered. Each cell explains the mechanism by which the intervention
                     addresses (or fails to address) the resistance.</p>
@@ -818,47 +836,63 @@
                     agreed price change. The sponsor&rsquo;s developer builds that layer.</p>
                 <p>Against Regulatory Friction the strongest remedy is the market&rsquo;s wiki, on which the AI interventions
                     draw.</p>
+
+                <h3>Why a Recipe and Not One Product</h3>
+                <p>A familiar alternative would be one marketplace product with settings for every market. Its designers
+                    would have to foresee, in advance, all the ways thin markets differ. DeeperPoint&rsquo;s judgment is
+                    that such a product would fail in many or most of them. So the tools are shared, and each
+                    marketplace is assembled for its own market by following a recipe. AI is a key tool for the
+                    assembly. People decide what the market needs and check what the AI produces.</p>
+                <p>This path has costs. Each marketplace needs a developer able to work with AI tools, somebody who
+                    knows the trade to check the results, and its own upkeep.</p>
             </div>
 
             <!-- What Comes Next -->
             <div id="what-comes-next" class="reveal">
                 <h2>Part IX: What Comes Next</h2>
-                <p>DeeperPoint is developing four tools and a build recipe:</p>
+                <p>How do you build marketplaces that put these ideas into practice? DeeperPoint&rsquo;s answer falls into
+                    three phases. They overlap, and what is learned in the third sends work back to the first two.</p>
+
+                <h3>Phase 1: The Parts</h3>
+                <p>Open source tools that every market shares.</p>
                 <table>
                     <thead>
                         <tr>
-                            <th>Part</th>
+                            <th>Tool</th>
                             <th>Purpose</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td>Cosolvent</td>
-                            <td>Open-source framework providing composable modules for thin market automation</td>
+                            <td>A headless marketplace engine: profiles, semantic matching, trusted intermediation, the
+                                explanation of each match, and a reference library about the trade, drawn from the
+                                market&rsquo;s wiki</td>
                         </tr>
                         <tr>
                             <td>ClientSynth</td>
-                            <td>Generating populations of plausible synthetic users to overcome the cold start problem
-                                during testing</td>
-                        </tr>
-                        <tr>
-                            <td>CommonContext</td>
-                            <td>Turns a market&rsquo;s wiki pages and reference documents into the reference library the
-                                engine loads, and can propose the market&rsquo;s schema</td>
+                            <td>Generates populations of plausible synthetic participants, so that a marketplace can be
+                                tried before it has any real ones</td>
                         </tr>
                         <tr>
                             <td>Wiki engine</td>
                             <td>Builds and keeps a market&rsquo;s knowledge as a sourced wiki</td>
                         </tr>
-                        <tr>
-                            <td>MarketForge</td>
-                            <td>The build recipe, which says how to put these tools to work: from a market&rsquo;s wiki,
-                                through a twin, to a marketplace</td>
-                        </tr>
                     </tbody>
                 </table>
-                <p>Every market built with them adds a fifth part of its own, the <strong>market application layer</strong>,
-                    which its developer builds by following the MarketForge recipe.</p>
+
+                <h3>Phase 2: The Recipe</h3>
+                <p><strong>MarketForge</strong> is a recipe for building a marketplace using AI as a key assembly and
+                    refinement tool. A developer follows it to assemble the parts into a digital twin of one market: a
+                    working copy of the marketplace, filled with invented participants. The twin includes a part that
+                    belongs to that market alone, the <strong>market application layer</strong>.</p>
+
+                <h3>Phase 3: The Fitting</h3>
+                <p>Experimenting before anyone depends on it. Every market needs its own answers on what to ask in a
+                    profile, which rules to apply, and how much to leave to an AI&rsquo;s judgment. On a twin these can
+                    be tried and changed cheaply. Whether real people will join, trust the market and pay for it is for
+                    the sponsor to judge, with evidence from people in the trade. A sponsor who decides on good grounds
+                    not to go ahead has spent far less than a failed launch would cost.</p>
             </div>
 
             <!-- Part X -->
@@ -880,8 +914,8 @@
 
             <div class="reveal" style="text-align: center; padding: var(--space-xl) 0;">
                 <p style="color: var(--dp-muted); font-style: italic; margin-bottom: var(--space-lg);">This whitepaper
-                    is a living document. As DeeperPoint's tools mature through real-world deployment, the
-                    framework will be continuously refined with empirical evidence.</p>
+                    is a living document. It will be revised as experiments on digital twins, and any
+                    marketplaces that follow, produce evidence for or against the framework.</p>
                 <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center;">
                     <a href="market-physics.html" class="btn btn--outline">← Back to Summary</a>
                     <a href="catalog/index.html" class="btn btn--primary">Browse the Catalog →</a>
