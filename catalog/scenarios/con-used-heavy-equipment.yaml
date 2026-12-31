@@ -10,14 +10,14 @@ challenges: [opacity, offering-complexity, geographic-distance, fulfillment]
 tags: [construction, heavy-equipment, excavator, crane, ontario, thin-markets, ai, cosolvent, market-design]
 
 market_example:
-  summary: "A Northern Ontario civil contractor has a late-model Komatsu PC490 excavator sitting idle after a mine reclamation job completes early. A road construction contractor in the Maritimes has been trying to source the same model excavator for six weeks — new is $850,000 with a 5-month delivery window. Neither knows the other exists, and IronPlanet won't auction regionally scarce equipment at the values a direct sale would achieve."
-  problem: "The secondary market for heavy construction equipment shares the same structural failures as the CNC machine tools market but at larger scale and with additional complexity. Auction platforms (IronPlanet, Ritchie Bros.) clear large fleets but do not serve one-off transactions well — auction fees, reserve prices, and timeline constraints push sellers toward private sales. Private sales in heavy equipment rely almost entirely on dealer networks and word-of-mouth, which fail outside the seller's established trading region. Equipment specifications that determine fitness for purpose — undercarriage wear percentage, hydraulic hour meter, bucket size and configuration, cab option codes, telematics data — are dense technical data that no listing site can present in a form buyers can evaluate without extensive follow-up. A buyer in New Brunswick hunting a PC490 with a specific bucket configuration and undercarriage condition below 40% wear cannot determine this from a listing; they need a structured technical profile of the machine."
+  summary: "A Northern Ontario civil contractor has a late-model Komatsu PC490 excavator sitting idle after a mine reclamation job completes early. A road construction contractor in Peterborough has been trying to source the same model excavator for six weeks — new is $850,000 with a 5-month delivery window. Neither knows the other exists, and IronPlanet won't auction regionally scarce equipment at the values a direct sale would achieve."
+  problem: "The secondary market for heavy construction equipment shares the same structural failures as the CNC machine tools market but at larger scale and with additional complexity. Auction platforms (IronPlanet, Ritchie Bros.) clear large fleets but do not serve one-off transactions well — auction fees, reserve prices, and timeline constraints push sellers toward private sales. Private sales in heavy equipment rely almost entirely on dealer networks and word-of-mouth, which fail outside the seller's established trading region. Equipment specifications that determine fitness for purpose — undercarriage wear percentage, hydraulic hour meter, bucket size and configuration, cab option codes, telematics data — are dense technical data that no listing site can present in a form buyers can evaluate without extensive follow-up. A buyer in Peterborough hunting a PC490 with a specific bucket configuration and undercarriage condition below 40% wear cannot determine this from a listing; they need a structured technical profile of the machine."
   dominant_forces:
     - "Opacity — technical condition data (undercarriage wear, hydraulic hours, telematics history) is locked in owner records and not surfaced by listing platforms"
     - "Search friction — construction equipment fitness depends on a combination of specification, condition, and configuration that keyword search cannot resolve"
-    - "Geographic distance — Canada's construction markets are regionalized; direct seller-to-buyer transactions across regions require a matchmaker that personal networks don't provide"
+    - "Geographic distance — construction markets are regionalized, even within one province; direct seller-to-buyer transactions across regions require a matchmaker that personal networks don't provide"
     - "Volatility — heavy equipment values swing rapidly with commodity cycles, infrastructure program spending, and import costs; buyers and sellers lack a trusted reference for current private-sale values"
-    - "Deal complexity — moving a 47-tonne excavator requires lowbed transport, import compliance (cross-provincial licensing, tax documentation), and sometimes financing bridge"
+    - "Deal complexity — moving a 47-tonne excavator requires lowbed transport, oversize-load permits, tax documentation, and sometimes bridge financing"
   deeperpoint_fit: "CommonContext holds the technical specification taxonomy for major heavy equipment categories (excavators by weight class, crane configurations, graders, scrapers, paving equipment) — including OEM telematics data protocols, undercarriage wear measurement standards, and maintenance interval documentation requirements. Semantic matching aligns the buyer's requirement (operating weight, bucket capacity, undercarriage condition, cab options, transport feasibility) against the seller's documented technical profile — extracted from telematics data, dealer service records, and OEM maintenance logs. The Generative Match Story delivers a condition match report that explains, in accessible terms, why the specific machine's telematics data, undercarriage condition, and maintenance history match the buyer's operational requirements."
   economic_upside: "Canada's heavy construction equipment fleet is valued at an estimated $35–45B, with 8–12% turning over annually through sales, trades, and retirements. Even a 5% improvement in private sale realization over auction clearing prices — driven by better buyer-seller matching — represents $140–$225M in annual seller value recovery. At a 2% facilitation fee, a platform capturing $5B in annual heavy equipment transactions would generate $100M in platform revenue."
 
@@ -52,13 +52,13 @@ story:
   blog_slug: ""
   characters:
     - "Lena Fournier - equipment manager, civil contracting company, Timmins ON"
-    - "Ahmed Malik - operations director, road construction company, Moncton NB"
-  summary: "Lena's Komatsu PC490 excavator has sat in the yard for eight weeks since a mine reclamation job finished early. Her telematics show 3,200 hours, undercarriage at 32% wear, and three recent dealer service records. Ahmed has been trying to source a PC490-class excavator for a New Brunswick highway contract starting in seven weeks; a new one is $850,000 with a five-month delivery. Neither knows the other exists. A matching service sponsored by the Ontario Road Builders' Association (ORBA) matches on operating hours, undercarriage condition and delivery timeline, and gives both parties a condition brief backed by the telematics."
+    - "Ahmed Malik - operations director, road construction company, Peterborough ON"
+  summary: "Lena's Komatsu PC490 excavator has sat in the yard for eight weeks since a mine reclamation job finished early. Her telematics show 3,200 hours, undercarriage at 32% wear, and three recent dealer service records. Ahmed has been trying to source a PC490-class excavator for an eastern Ontario highway contract starting in seven weeks; a new one is $850,000 with a five-month delivery. Neither knows the other exists. A matching service sponsored by the Ontario Road Builders' Association (ORBA) matches on operating hours, undercarriage condition and delivery timeline, and gives both parties a condition brief backed by the telematics."
   act_a_is_story: true
   body: |
     ## Act A - The Machine Nobody Can Find
 
-    **Ahmed Malik**, operations director of a road construction company in Moncton, has been trying to source a Komatsu PC490-class excavator since July. His New Brunswick contract requires a machine of at least the 47-tonne class, and his existing fleet is committed through October. He has called three equipment dealers. A new machine from Komatsu means 5 months and $850,000. On the used market, the IronPlanet auction coming up doesn't have a PC490. His dealer contacts have one PC360 and two older PC400s, and none of them meets his minimum class.
+    **Ahmed Malik**, operations director of a road construction company in Peterborough, Ontario, has been trying to source a Komatsu PC490-class excavator since July. His highway contract in eastern Ontario requires a machine of at least the 47-tonne class, and his existing fleet is committed through October. He has called three equipment dealers. A new machine from Komatsu means 5 months and $850,000. On the used market, the IronPlanet auction coming up doesn't have a PC490. His dealer contacts have one PC360 and two older PC400s, and none of them meets his minimum class.
 
     He needs to be on-site in seven weeks.
 
@@ -68,13 +68,13 @@ story:
 
     **Lena Fournier** manages equipment for a civil contractor in Timmins, Ontario. A mine reclamation job finished eight weeks ahead of schedule, and the company's PC490 has sat in the yard since then. The machine reports through KOMTRAX, Komatsu's telematics system, which records a machine's hours and condition remotely. Her data shows 3,200 operating hours, track link wear on the undercarriage at 32% (well within the 40% threshold at which replacement is typically required), and hydraulic system pressure within the manufacturer's specification at the last dealer service three months ago. She has the full dealer service record going back to purchase.
 
-    She hasn't listed the machine anywhere. She prefers a private sale: the last time she sold through IronPlanet, the machine cleared $200,000 below her appraisal. But her network in Northern Ontario doesn't include Maritimes contractors.
+    She hasn't listed the machine anywhere. She prefers a private sale: the last time she sold through IronPlanet, the machine cleared $200,000 below her appraisal. But her network in Northern Ontario doesn't include road builders in the south of the province.
 
     Lena registers the PC490 on an equipment matching service sponsored by the Ontario Road Builders' Association (ORBA). The registration takes in her KOMTRAX data (hours, location history, fault codes, maintenance alerts) and her dealer service records, and builds a structured profile of the machine's condition: 3,200 hours, undercarriage at 32% wear, hydraulics within the manufacturer's specification, dealer service history complete.
 
-    **Ahmed** registers his need: a PC490-class excavator (47–50 tonne operating weight), 5,000 hours at most, undercarriage below 40% wear, dealer service history required for due diligence, available within six weeks, delivery to the Maritimes feasible.
+    **Ahmed** registers his need: a PC490-class excavator (47–50 tonne operating weight), 5,000 hours at most, undercarriage below 40% wear, dealer service history required for due diligence, available within six weeks, delivery to eastern Ontario feasible.
 
-    Lena's machine meets every parameter: 3,200 hours against the 5,000 limit, 32% undercarriage wear against the 40% threshold, a complete dealer service history, and immediate availability. Moving it from Timmins to Moncton on a lowbed trailer is estimated at 5 days, well within Ahmed's window.
+    Lena's machine meets every parameter: 3,200 hours against the 5,000 limit, 32% undercarriage wear against the 40% threshold, a complete dealer service history, and immediate availability. Moving it from Timmins to Peterborough on a lowbed trailer is estimated at two days, well within Ahmed's window.
 
     ---
 
@@ -82,7 +82,7 @@ story:
 
     Ahmed requests the telematics data export and the dealer service records. Lena sends them from the service's secure data room. The service arranges an independent appraisal by a certified appraiser in Timmins.
 
-    The appraisal confirms a fair market value of $595,000. Lena sells for $580,000, which is $185,000 more than IronPlanet's comparable auction clearing. Ahmed gets the machine on-site in Moncton five days before his contract start.
+    The appraisal confirms a fair market value of $595,000. Lena sells for $580,000, which is $185,000 more than IronPlanet's comparable auction clearing. Ahmed gets the machine on-site five days before his contract start.
 
     ---
 
@@ -90,7 +90,7 @@ story:
 
     Lena's machine exists. Its condition is documented. Its value is determinable. Ahmed's need is concrete and time-sensitive. The match is structurally perfect.
 
-    The bottleneck is that Canada's regional construction equipment markets are disconnected. Lena's network in Northern Ontario does not reach Moncton. Ahmed's dealer contacts in New Brunswick have no visibility into a PC490 sitting idle in a Timmins yard.
+    The bottleneck is that regional construction equipment markets are disconnected, even within Ontario. Lena's network in the north does not reach Peterborough. Ahmed's dealer contacts in the south have no visibility into a PC490 sitting idle in a Timmins yard.
 
     Without a platform that builds structured technical profiles from telematics data and dealer records — and matches them cross-regionally against buyer requirements in real time — Lena sells at auction for $200,000 below value and Ahmed buys a new machine he couldn't afford on a five-month lead time he couldn't accept.
 
