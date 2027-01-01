@@ -453,7 +453,7 @@ PAGE_FOOTER = """
     <div class="container">
       <div class="footer__inner">
         <div class="footer__copyright">
-          <p class="footer__about">DeeperPoint is a self-funded, open research and development initiative. No marketplace with real participants has run yet.
+          <p class="footer__about">DeeperPoint is a self-funded, open research and development initiative.
           <a href="__ROOT__working-together.html" class="footer__about-link">Working with DeeperPoint &rarr;</a></p>
           Text &copy; 2026 Mustafa Uzumeri / DeeperPoint. The tools are under their own open licences.
         </div>
