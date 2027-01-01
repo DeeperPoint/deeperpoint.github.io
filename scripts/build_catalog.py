@@ -963,24 +963,25 @@ def buildIndexPage(scenarios):
         <p>Much of what DeeperPoint is building is new. Our diagnosis is that many different thin
         markets, in unrelated sectors, are held back by the same set of
         <a href="../market-physics.html">resistances</a>. Our <a href="../platform.html">design</a>
-        uses today&rsquo;s AI to reduce those resistances with one standard system.</p>
-        <p>That is hard to prove in the real world. Every new market starts cold: it has to recruit
-        both sides before it can show any results, and one working market would say little about the
-        rest. Our strategy is to conceive, design and mock up the system first. Until real markets can
-        be built, this long catalog of plausible stories is the best evidence we can assemble that the
-        diagnosis is valid and the design feasible. It comes from repeating a simple process:</p>
+        uses today&rsquo;s AI to reduce those resistances in a general way.</p>
+        <p>A design this general is hard to judge from one market. Every new market starts cold: it
+        has to recruit both sides before it can show any results, and one working market would say
+        little about the rest. So we began by working the design through on paper, across as many
+        unlike markets as we could. The catalog is the result. It comes from repeating a simple
+        process:</p>
         <ol>
           <li>Pick a general setting where thin markets might be energized.</li>
           <li>Ask an AI model to write a plausible story of how the design might work in one market there.</li>
           <li>Repeat across many unrelated sectors, always with the same design.</li>
-          <li>Read the stories and judge how many are believable.</li>
+          <li>Have the stories read by people who know those markets.</li>
         </ol>
-        <p>If most of them ring true, the diagnosis and the design make sense across a wide range of
-        markets. That would not prove the design works, but it would give reason to hope that it might.</p>
-        <p>The stories are fiction. Their people and firms are invented, their market figures are
-        estimates, they assume the whole design including the parts not yet built, and none of these
-        marketplaces exists yet. The reading in step 4 has only begun, and people who know a market are
-        its best judges: if you know one of these,
+        <p>If a reasonable number of the stories hold up under that scrutiny, it is a plausible
+        reason to believe the design is general.</p>
+        <p>Each story is a proposal, with no forecast or promise in it. The people and firms are
+        invented, and the market figures are estimates. The stories assume the whole design,
+        including the parts that are planned and not yet built. They are examples chosen for
+        variety, and thin markets are far more numerous than any catalog. If you know one of these
+        markets, you are its best judge:
         <a href="../about.html#about-email">tell us where its story rings false</a>.</p>
       </div>
 
