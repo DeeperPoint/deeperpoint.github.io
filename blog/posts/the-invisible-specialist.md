@@ -166,6 +166,6 @@ The technology exists. The structural desire exists. The gap is the matching inf
 
 ---
 
-*The characters and organizations in this story are fictional. Any resemblance to real persons or entities is coincidental. The regulatory frameworks referenced — Health Canada GMP guidelines, ODSP employment supports, Ontario's Accessibility for Ontarians with Disabilities Act — are real and are accurately characterized above.*
+*The characters and organizations in this story are fictional. Any resemblance to real persons or entities is coincidental. The regulatory frameworks referenced — Health Canada GMP guidelines, ODSP employment supports, Ontario's Accessibility for Ontarians with Disabilities Act — are real, and are described as the author understood them.*
 
 *DeeperPoint is developing the open-source tools that underpin platforms like the one described here. Learn more about the [MarketForge platform](../marketforge.html), the [thin market problem](../thin-markets.html), and [who these tools are designed for](../who-should-care.html).*

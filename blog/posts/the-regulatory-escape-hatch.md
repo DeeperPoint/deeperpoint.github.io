@@ -124,7 +124,7 @@ Once validated, this rule is injected into the matching engine's active search v
 
 ## Bypassing the Blockers: Three Scenarios in Action
 
-How does this structured knowledge help naive market participants who do not even know what to ask for? Let us look at how the CommonContext resolves three real-world shadow capacity scenarios:
+How does this structured knowledge help naive market participants who do not even know what to ask for? Here is how the CommonContext would handle three scenarios from our fictional Market Scenario series:
 
 ### 1. The Tensile Test: Bypassing ISO 17025
 
@@ -132,7 +132,7 @@ In the metal fabrication vertical, Dave—a welding shop owner in Timmins—need
 
 *   **The Superficial Blocker:** The nearest commercial testing lab accredited to ISO 17025 is in Mississauga (700 km away), carrying a 4-week queue and a $2,500 cost. Dave is about to walk away from the contract.
 *   **The Physical Reality:** Cambrian College in Sudbury is only 3 hours away. They have a calibrated universal testing machine (UTM) and an idle metallurgy lab, but they lack commercial ISO 17025 accreditation.
-*   **The CommonContext Escape Hatch:** The CommonContext retrieves **CWB Bulletin W59-002** (Delegated Witnessing). The CWB permits a non-accredited laboratory to perform the testing *if* the process is physically witnessed and countersigned by a certified CWB welding inspector. Dave is a certified welding inspector.
+*   **The CommonContext Escape Hatch:** The CommonContext retrieves a bulletin on delegated witnessing, shown here as **CWB Bulletin W59-002**, an illustrative reference. In this example the CWB permits a non-accredited laboratory to perform the testing *if* the process is physically witnessed and countersigned by a certified CWB welding inspector. Dave is a certified welding inspector.
 *   **The Transaction:** Dave drives to Sudbury, witnesses the testing in Anil’s lab, and walks out with CWB-certified PQR reports the same day. **Total cost: $750. Total time: 1 day.**
 
 ### 2. The Certification Bridge: Bypassing UL 9540
@@ -204,7 +204,7 @@ The platform has no rake to maximize. It does not retire, it does not hide worka
 ---
 
 [^deeperpoint-whitepaper-2026]: Uzumeri, M., *The Middle Power Pivot: Recapturing Industrial Coordination in Ontario*, DeeperPoint Whitepaper, 2026, Chapters 4 & 5. <https://deeperpoint.com/whitepaper.html>
-[^cwb-bulletin-2024]: Canadian Welding Bureau, *Technical Advisory Bulletin W59-002: Requirements for Independent Materials Testing Laboratories*, CWB Group, March 2024. <https://www.cwbgroup.org/bulletins>
+[^cwb-bulletin-2024]: Illustrative. The bulletin number, title and date were made up for this example and have not been verified against the Canadian Welding Bureau's published rules. Check the CWB's own requirements before relying on any such route.
 [^tensile-test-scenario]: Uzumeri, M., *Market Scenario: The Tensile Test That Almost Didn't Happen*, The Thin Market Engineer, May 16, 2026. [manufacturing-scenarios-testing.html](manufacturing-scenarios-testing.html)
 [^certification-bridge-scenario]: Uzumeri, M., *Market Scenario: The Certification Bridge*, The Thin Market Engineer, May 15, 2026. [certification-bridge-thin-market.html](certification-bridge-thin-market.html)
 [^ul-9540a-2025]: Underwriters Laboratories, *Standard for Test Method for Evaluating Thermal Runaway Fire Propagation in Battery Energy Storage Systems*, UL 9540A, 4th Edition, September 2025. <https://standardscatalog.ul.com>

@@ -20,7 +20,7 @@ estimated-read: 13 min read
   <figcaption>A five-axis machining centre at the end of the day shift — capable, maintained, and idle.</figcaption>
 </figure>
 
-*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented. The market forces, the capability gaps, and the platform architecture are real.*
+*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented, and any real organization named plays an imagined part. The market forces and the capability gaps are real, and the platform is DeeperPoint's proposed design.*
 
 ---
 

@@ -14,7 +14,7 @@ estimated-read: 7 min read
 
 <div class="scenario-story" markdown="1">
 
-*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented. The market forces, the capability gaps, and the platform architecture are real.*
+*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented, and any real organization named plays an imagined part. The market forces and the capability gaps are real, and the platform is DeeperPoint's proposed design.*
 
 ---
 

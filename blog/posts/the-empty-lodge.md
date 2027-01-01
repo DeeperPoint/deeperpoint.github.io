@@ -78,6 +78,6 @@ The Elder supply problem is real and generational. Fewer young people are taking
 
 ---
 
-*Warden Carriere and Elder Margaret Kakegamic are fictional. The Indigenous overrepresentation crisis in Canadian corrections (32% of federal inmates, 5% of the population), the chronic shortage of Elder programming, and the unspent cultural programming budgets are extensively documented by the Correctional Investigator of Canada in annual reports spanning more than a decade.*
+*Warden Carriere and Elder Margaret Kakegamic are fictional. So are the platform and its sponsorship by the Assembly of First Nations and Correctional Service Canada; neither body is involved with DeeperPoint. The Indigenous overrepresentation crisis in Canadian corrections (32% of federal inmates, 5% of the population), the chronic shortage of Elder programming, and the unspent cultural programming budgets are extensively documented by the Correctional Investigator of Canada in annual reports spanning more than a decade.*
 
 *To learn more about how DeeperPoint approaches thin market design, visit [thin-markets.html](../thin-markets.html) or [marketforge.html](../marketforge.html).*

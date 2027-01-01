@@ -5,7 +5,7 @@ title: "How Big Is the Thin Market Problem? Trillions in Missing Commerce, Secto
 slug: thin-market-size
 date: 2026-03-10
 tags: [thin-markets, market-design, ai, explainer, marketforge, investors]
-summary: "We scanned the full economy — every NAICS sector, plus cross-border trade and labour markets — to estimate the value of commerce that doesn't happen because of thin market friction. The answer: $5.7–10.4 trillion globally. This isn't speculation; it's anchored in the academic transaction cost literature and validated sector by sector."
+summary: "We scanned the full economy — every NAICS sector, plus cross-border trade and labour markets — to estimate the value of commerce that doesn't happen because of thin market friction. The answer: $5.7–10.4 trillion globally. The estimate is bounded by the academic transaction cost literature and built up sector by sector. It is an early, coarse figure that has since been superseded; see the note at the top of the post."
 estimated-read: 12 min read
 ---
 
@@ -58,7 +58,7 @@ Sector GDP
 
 ## Anchoring to the Academic Literature
 
-This isn't speculation. It's bounded by decades of empirical work on transaction costs.
+The estimate is bounded by decades of empirical work on transaction costs.
 
 Wallis and North (1988) measured total transaction costs in the U.S. economy at approximately **55% of GDP** — all costs of using the price mechanism: search, negotiation, monitoring, enforcement. Similar studies found 60% in Australia (1991) and 35% in Argentina (1990). North (1990) showed that institutional quality is the primary determinant of where in that range a country falls.
 
@@ -128,7 +128,7 @@ Beyond the visible surplus equipment market, manufacturing harbours deep thin ma
 
 ### Construction — $4.8–8.8B
 
-General contractors in secondary cities struggle to find certified subcontractors for heritage masonry, geothermal drilling, passive house envelope work, or industrial heritage restoration. The Heritage Craft [story post](../blog/heritage-craft-thin-market.html) documents one instance — a $140–220K barn restoration — but the pattern extends across every construction specialization that is low-frequency and high-skill.
+General contractors in secondary cities struggle to find certified subcontractors for heritage masonry, geothermal drilling, passive house envelope work, or industrial heritage restoration. The Heritage Craft [story post](../blog/heritage-craft-thin-market.html) illustrates one such case — a fictional $140–220K barn restoration — but the pattern extends across every construction specialization that is low-frequency and high-skill.
 
 The 65% transaction intensity reflects that construction is fundamentally a matching business: every project assembles a unique team. The 10–15% thin fraction reflects that most subcontractor matching (drywall, electrical, plumbing) is thick, but the specialty tail is long.
 
@@ -154,7 +154,7 @@ The Canadian model provides the framework, but two critical adjustments drive th
 In developing economies — roughly 40% of global GDP — thin market friction is structurally 1.5–2.5× higher than in advanced economies. The reasons compound:
 
 - **Weaker information infrastructure.** No MLS, no SEDAR, no standardised industry databases. Discovery depends on personal networks, which are geographically bounded.
-- **More severe regulatory fragmentation.** In the Ethiopia produce [story](../blog/ethiopia-produce-thin-market.html), a 16-farmer corridor demonstrates the pattern: smallholders face 30% post-harvest loss and 50%+ information asymmetry margin capture by middlemen — not because middlemen are predatory, but because there is no alternative discovery mechanism.
+- **More severe regulatory fragmentation.** The fictional Ethiopia produce [story](../blog/ethiopia-produce-thin-market.html) illustrates the pattern with a 16-farmer corridor: smallholders face 30% post-harvest loss and 50%+ information asymmetry margin capture by middlemen — not because middlemen are predatory, but because there is no alternative discovery mechanism.
 - **Greater geographic dispersion.** Rural producers and urban consumers are separated by poor transport infrastructure, making the matching problem physical as well as informational.
 - **Less developed trust institutions.** No credit bureaus, no contract enforcement courts, limited insurance markets. Trust deficit — one of the five thin market forces — is structurally higher.
 
@@ -164,7 +164,7 @@ North (1990) demonstrated empirically that institutional quality is the primary 
 
 With approximately 195 countries, the number of potential bilateral trade corridors (~19,000) vastly exceeds any single country's internal market. Most of these corridors carry zero or negligible trade *specifically because* of thin market conditions — neither side has the information infrastructure to discover or evaluate counterparties.
 
-This is not hypothetical. The malting barley [story](../blog/malting-barley-thin-market.html) — Saskatchewan to Cebu — involves a corridor that carries real trade ($0) in the specific variety. The demand exists. The supply exists. The transaction doesn't, because the corridor is invisible.
+The malting barley [story](../blog/malting-barley-thin-market.html) imagines such a corridor, Saskatchewan to Cebu, which carries no trade in the specific variety. Supply and demand could both exist there, and the transaction does not happen, because the corridor is invisible.
 
 ### The Global Table
 
@@ -196,7 +196,7 @@ The GDP contribution from unlocking this value — accounting for employment, ta
 
 Five assumptions deserve explicit scrutiny:
 
-1. **Thin fraction is the hardest number.** It is calibrated against: the transaction cost literature (bounding total friction at ~55% of GDP), DeeperPoint's per-transaction story post evidence (showing 50–300% value capture improvements), and the internal consistency check (our estimate should be 5–10% of total transaction costs). Small changes in this assumption produce large swings.
+1. **Thin fraction is the hardest number.** It is calibrated against: the transaction cost literature (bounding total friction at ~55% of GDP), DeeperPoint's illustrative story posts (which assume 50–300% value capture improvements), and the internal consistency check (our estimate should be 5–10% of total transaction costs). Small changes in this assumption produce large swings.
 
 2. **Addressability is conservative.** Some thin market friction requires physical infrastructure (cold storage), institutional reform (credential recognition treaties), or regulatory change (telehealth licensing). The platform provides the matching layer; structural friction is excluded.
 
@@ -212,7 +212,7 @@ Five assumptions deserve explicit scrutiny:
 
 **For policymakers**, thin markets are not a niche phenomenon or a curiosity of exotic commodities. They are a structural feature of every economy — representing 2.7–5.0% of Canadian GDP and 5.2–9.5% of global GDP in missing commerce. They intensify in developing countries and across borders, which is precisely where the economic and social returns to solving them are highest. Any trade strategy, workforce development program, or economic development initiative that ignores thin market friction is leaving trillions unrealised.
 
-**For sponsors and investors**, the sector table identifies *where* to look. Professional services, cross-border trade, manufacturing, construction, and labour markets are the five highest-value concentration points. A sponsor building a MarketForge deployment in one of these sectors can point to a specific, bounded opportunity within a rigorously estimated total.
+**For sponsors and investors**, the sector table identifies *where* to look. Professional services, cross-border trade, manufacturing, construction, and labour markets are the five highest-value concentration points. A sponsor building a MarketForge deployment in one of these sectors can point to a specific, bounded opportunity within a coarse, sector-by-sector estimate.
 
 **For the discipline of market engineering**, the wide estimate — $5.7–10.4 trillion globally — defines the field. It says that across the entire global economy, transactions worth 5–10% of GDP are not happening because the matching infrastructure doesn't exist. This is not a market to be *captured* by a single platform. It is a *landscape* to be addressed by an ecosystem of sponsor-configured, AI-driven matching platforms, each solving a specific vertical's thin market problem.
 

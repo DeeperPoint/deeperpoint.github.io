@@ -77,7 +77,7 @@ There was no shared version. No platform that held it. No intake system that cou
 
 ### The Platform
 
-The Reintegration Pathways pilot — a joint initiative of the Ontario Ministry of Community Safety and Correctional Services, the Elizabeth Fry Society of Ontario, and a federal community reintegration grant administered through Public Safety Canada — had been running for eight months when Leticia was released.
+The Reintegration Pathways pilot — in this story, a joint initiative of the Ontario Ministry of Community Safety and Correctional Services, the Elizabeth Fry Society of Ontario, and a federal community reintegration grant administered through Public Safety Canada — had been running for eight months when Leticia was released.
 
 It was not a case management system. The distinction had been fought over hard during the design process, and the Elizabeth Fry Society had held the line: a case management system monitors and tracks a person. This was a referral sequencing tool. It held no ongoing information about any individual beyond what they consented to share for the purposes of generating a plan. Once the plan was generated and accepted, the data was not retained by the platform.
 
@@ -171,6 +171,6 @@ The technology is not the hard part. The map is.
 
 ---
 
-*The characters and organizations in this story are fictional. Grand Valley Institution for Women, the Elizabeth Fry Society, the John Howard Society, ODSP, Ontario Works, ServiceOntario, Correctional Service Canada, and Public Safety Canada are real institutions. Their programs, eligibility rules, and timelines are accurately characterized as of the date of publication.*
+*The characters and organizations in this story are fictional. Grand Valley Institution for Women, the Elizabeth Fry Society, the John Howard Society, ODSP, Ontario Works, ServiceOntario, Correctional Service Canada, and Public Safety Canada are real institutions. Their programs, eligibility rules, and timelines are described as the author understood them at the date of publication. The part these institutions play in the story is imagined, and none is involved with DeeperPoint.*
 
 *DeeperPoint is developing the open-source tools that underpin platforms like the one described here. Learn more about the [thin market problem](../thin-markets.html), the [MarketForge platform](../marketforge.html), and [who these tools are designed to serve](../who-should-care.html).*

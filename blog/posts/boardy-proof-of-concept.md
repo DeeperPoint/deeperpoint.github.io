@@ -5,7 +5,7 @@ title: "Boardy.ai and the Proof of Concept for Thin Market Engineering"
 slug: boardy-proof-of-concept
 date: 2026-03-10
 tags: [thin-markets, market-design, ai, explainer, marketforge, cosolvent, commoncontext]
-summary: "Boardy.ai is an AI superconnector that matches founders to investors through voice conversations. Whether its team knows it or not, Boardy has built a working implementation of several core thin market engineering principles. If it can thicken the market for startup capital, the framework works everywhere."
+summary: "Boardy.ai is an AI superconnector that matches founders to investors through voice conversations. Whether its team knows it or not, Boardy has built a working implementation of several core thin market engineering principles. If it can thicken the market for startup capital, that is encouraging evidence for the approach elsewhere."
 estimated-read: 12 min read
 ---
 
@@ -22,7 +22,7 @@ That detail is interesting but peripheral. What matters is what Boardy actually 
 
 I have no relationship with Boardy and no inside knowledge of how it works. But from the outside, watching it operate, I see something that the DeeperPoint framework would recognize immediately: **Boardy is a thin market engineering tool that has independently converged on several of the core principles we've been developing.**
 
-This is not a competitor analysis. DeeperPoint is not competing with Boardy — we are not competing with anyone. The thin market opportunity is measured in [trillions of dollars of missing commerce](thin-market-size.html), and fighting over niches would be absurd. What Boardy represents is something more valuable than a rival: **a proof of concept.** If a voice-first AI agent can thicken the notoriously thin market of founders and funders, the underlying principles work. And if they work there, they work everywhere.
+This is not a competitor analysis. DeeperPoint is not competing with Boardy — we are not competing with anyone. The thin market opportunity is measured in [trillions of dollars of missing commerce](thin-market-size.html), and fighting over niches would be absurd. What Boardy represents is something more valuable than a rival: **a proof of concept.** If a voice-first AI agent can thicken the notoriously thin market of founders and funders, the underlying principles look sound, and they could carry to other markets.
 
 ---
 
@@ -146,11 +146,11 @@ Here is the argument, distilled:
 
 **Boardy works.** It raised $11 million. It has thousands of users. It produces introductions that lead to real meetings, real investments, real hires. The tools produce results.
 
-**Therefore the tools work.** Not just in theory, not just in a whitepaper, but in a funded, operational, growing application.
+**So tools of this kind can work.** Boardy is one funded, operating application, and that makes the harder cases more plausible.
 
-**And if they work for founders and investors — one of the most culturally homogeneous, English-speaking, digitally literate thin markets on earth — they certainly work for the harder cases.** For the Ethiopian farmer who speaks Amharic and has a feature phone. For the Ontario widow who needs a family lawyer with agricultural expertise. For the heritage timber framer in rural Quebec who has never heard of Cosolvent.
+**And if they work for founders and investors — one of the most culturally homogeneous, English-speaking, digitally literate thin markets on earth — they could work for the harder cases too.** For the Ethiopian farmer who speaks Amharic and has a feature phone. For the Ontario widow who needs a family lawyer with agricultural expertise. For the heritage timber framer in rural Quebec who has never heard of Cosolvent.
 
-The thin market opportunity is not small enough to fight over. Boardy has demonstrated that the core principles are sound. DeeperPoint's contribution is the framework that generalizes those principles to *every* thin market — not just the one that VCs happen to care about.
+The thin market opportunity is not small enough to fight over. Boardy suggests that the core principles are sound. DeeperPoint's proposal is a framework that could carry those principles to many thin markets — not just the one that VCs happen to care about.
 
 ---
 
@@ -162,9 +162,9 @@ But the framing is wrong, for three reasons:
 
 1. **DeeperPoint is an ecosystem, not a product.** Cosolvent is open source. MarketForge is a deployment architecture for sponsors. DeeperPoint does not compete with anyone because it does not operate marketplaces — it builds tools for organizations that want to operate them.
 
-2. **The market is measured in trillions.** Our recent analysis estimates [thin market friction at $5.7–10.4 trillion globally](thin-market-size.html). Startup networking is one vertical among thousands. There is no scarcity of problems to solve.
+2. **The market is measured in trillions.** Our estimate is that [US$1 to 2 trillion a year could move through markets like these worldwide](../market-physics.html#how-large). Startup networking is one vertical among thousands. There is no scarcity of problems to solve.
 
-3. **Every successful thin market application validates every other one.** When Boardy proves that voice onboarding works for founders, that is evidence that voice onboarding works for grain farmers. When DeeperPoint proves that the CommonContext works for legal matching, that is evidence that curated domain knowledge works for agricultural trade. We are exploring adjacent regions of the same landscape.
+3. **Every successful thin market application makes the others more plausible.** If voice onboarding works for founders, that is evidence it could work for grain farmers. If curated domain knowledge works for legal matching, that would be evidence for agricultural trade. We are exploring adjacent regions of the same landscape.
 
 If Boardy can thicken the thin market of founders and funders, anything seems possible.
 

@@ -64,7 +64,7 @@ He had not heard of Kelpotek.
 
 ### The Platform
 
-The Sustainable Materials Exchange was a sector-specific MarketForge deployment, operated as a public-private partnership between NGen Canada — the Advanced Manufacturing supercluster — and the Canada Green Building Council. Its CommonContext contained a curated database of certified sustainable building materials, maintained against current NBC and OBC versions, including performance characteristics beyond what appeared on standard product data sheets.
+The Sustainable Materials Exchange was, in this story, a sector-specific MarketForge deployment, operated as an imagined public-private partnership between NGen Canada — the Advanced Manufacturing supercluster — and the Canada Green Building Council. Its CommonContext contained a curated database of certified sustainable building materials, maintained against current NBC and OBC versions, including performance characteristics beyond what appeared on standard product data sheets.
 
 The matching profiles on the supply side included not just R-values and certifications, but the specific application conditions under which each material conferred a performance advantage over conventional alternatives. Kelpotek's profile — entered by Aveline's team — included a flag: *Heritage masonry applications with vapour-open requirement and R-18+ at 140mm constraint*.
 
@@ -124,6 +124,6 @@ The first wall is always the hardest. The platform exists to make the first wall
 
 ---
 
-*The characters, companies, and specific project details in this story are fictional. NGen Canada, the Canada Green Building Council, the National Research Council of Canada, Heritage Hamilton, the Ontario Building Code, and the LEED v4 certification system are real institutions and programs. Their standards, requirements, and general procedures are accurately characterized as of the date of publication.*
+*The characters, companies, and specific project details in this story are fictional. NGen Canada, the Canada Green Building Council, the National Research Council of Canada, Heritage Hamilton, the Ontario Building Code, and the LEED v4 certification system are real institutions and programs. Their standards, requirements, and general procedures are described as the author understood them at the date of publication. The part these institutions play in the story is imagined, and none is involved with DeeperPoint.*
 
 *DeeperPoint is developing the open-source tools that underpin platforms like the one described here. Learn more about the [thin market problem](../thin-markets.html), the [MarketForge platform](../marketforge.html), and [who these tools are designed to serve](../who-should-care.html).*

@@ -31,7 +31,7 @@ But what if it didn't have to be?
 
 What if the aesthetic compatibility that my wife's friend recognized — the shared botanical vocabulary between an Anatolian textile and an American ceramic surface — could be detected *computationally*, across hundreds of kilometers, between artisans who have never met? What if a platform could find those aesthetic correspondences, support the creative conversation, structure the deal, and connect the resulting set with the buyers who would recognize its value?
 
-That's the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. The two artisans you're about to meet are fictional — but the craft traditions, the market forces, and the platform architecture are real. This is a scenario, not a case study: a detailed illustration of what thin market automation could look like if the infrastructure existed.
+That's the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. The two artisans you're about to meet are fictional — but the craft traditions and the market forces are real, and the platform is DeeperPoint's proposed design. This is a scenario, not a case study: a detailed illustration of how such a market could work.
 
 ## 1. Luisa's Morning
 
@@ -130,7 +130,7 @@ The deal structure — principals, facilitators, role assignments, pricing, time
 
 ## 7. The Buyer Side
 
-The platform's buyer side is configured differently. High-end retailers — Roche Bobois, ABC Carpet & Home, The Conran Shop, Artémide — register as **demand participants**. Their profiles capture not product categories ("ceramics," "textiles") but aesthetic preferences: color palettes, material sensibilities, scale ranges, style vocabularies, provenance requirements, price points.
+The platform's buyer side is configured differently. High-end furnishing and design retailers register as **demand participants**. Their profiles capture not product categories ("ceramics," "textiles") but aesthetic preferences: color palettes, material sensibilities, scale ranges, style vocabularies, provenance requirements, price points.
 
 A buyer at Roche Bobois has configured her profile to surface: large-format artisanal pieces, natural materials, botanical and geometric motifs, provenance-documented collaborative work, price range €800–€3,000 per set.
 
@@ -169,7 +169,7 @@ The platform provides the matching infrastructure, the communication channels, t
 
 ## 10. After Jardín de Dos Valles
 
-Luisa and Rodrigo make three sets. Each is unique — same aesthetic conversation, different pieces, different compositions. The first sells through Roche Bobois in Paris. The second through a design gallery in Copenhagen. The third is commissioned directly by an interior design firm in New York for a residential project.
+Luisa and Rodrigo make three sets. Each is unique — same aesthetic conversation, different pieces, different compositions. The first sells through a furnishings retailer in Paris. The second through a design gallery in Copenhagen. The third is commissioned directly by an interior design firm in New York for a residential project.
 
 The total revenue to the two artisans, after platform fees, facilitation costs, and logistics, is approximately $12,000 USD — more than either would earn in three months of market and distributor sales.
 
@@ -183,6 +183,6 @@ My wife's friend made a vase that belonged with a Turkish table runner. It was b
 
 ---
 
-*The story of Luisa and Rodrigo is fictional — an imagined scenario, not a description of an existing platform or real participants. But the craft traditions described are real, the market forces are documented, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of application a sponsor organization like FONART could build using those tools. The operational details — which craft traditions to include, how to structure artisan agreements, how to verify quality, how to navigate cultural protocols — are rightly the work of a sponsor embedded in the specific context. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
+*The story of Luisa and Rodrigo is fictional — an imagined scenario. Any real organization named in it plays an imagined part. But the craft traditions described are real, the market forces are documented, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of application a sponsor organization like FONART could build using those tools. The operational details — which craft traditions to include, how to structure artisan agreements, how to verify quality, how to navigate cultural protocols — are rightly the work of a sponsor embedded in the specific context. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
 
 *[What makes a thin market tick? →](../thin-markets.html) · [The MarketForge platform →](../marketforge.html) · [Who should build this? →](../who-should-care.html)*

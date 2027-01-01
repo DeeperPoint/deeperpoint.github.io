@@ -72,7 +72,7 @@ Neither of them could find the other.
 
 ### The Platform
 
-The Northern Ontario Brownfields Exchange was a sector-specific deployment of the MarketForge platform, operated by a partnership between the Greater Sudbury Economic Development Corporation, the Ontario Ministry of Municipal Affairs and Housing, and the Federation of Northern Ontario Municipalities. Its mandate was to activate brownfield sites across the region by matching three-way transactions: sites, development proponents, and qualified remediation services.
+In this story, the Northern Ontario Brownfields Exchange was a sector-specific deployment of the MarketForge platform, operated by an imagined partnership between the Greater Sudbury Economic Development Corporation, the Ontario Ministry of Municipal Affairs and Housing, and the Federation of Northern Ontario Municipalities. Its mandate was to activate brownfield sites across the region by matching three-way transactions: sites, development proponents, and qualified remediation services.
 
 The platform's CommonContext had been curated by the provincial brownfields team with a particular focus on the regulatory and funding sequencing that had historically blocked deals from forming. It contained the complete text and administrative guidance for O. Reg. 153/04, the BFTIP program criteria and application timeline, the City of Greater Sudbury's brownfield development charge exemption by-law, the federal contaminated sites program eligibility matrix, and — critically — a framework for understanding which funding programs could be layered and in what sequence.
 
@@ -144,6 +144,6 @@ The contaminated lot on Elm Street was not a failure of will or a failure of fun
 
 ---
 
-*The characters, companies, and specific project details in this story are fictional. The City of Greater Sudbury, the Ontario Ministry of Municipal Affairs and Housing, the Federation of Northern Ontario Municipalities, the Brownfields Financial Tax Incentive Program, Ontario Regulation 153/04, the Canada Mortgage and Housing Corporation's National Housing Co-Investment Fund, and the City of Greater Sudbury's brownfield development charge exemption are real institutions and programs. Their general mandate, eligibility criteria, and regulatory structure are accurately characterized as of the date of publication.*
+*The characters, companies, and specific project details in this story are fictional. The City of Greater Sudbury, the Ontario Ministry of Municipal Affairs and Housing, the Federation of Northern Ontario Municipalities, the Brownfields Financial Tax Incentive Program, Ontario Regulation 153/04, the Canada Mortgage and Housing Corporation's National Housing Co-Investment Fund, and the City of Greater Sudbury's brownfield development charge exemption are real institutions and programs. Their general mandate, eligibility criteria, and regulatory structure are described as the author understood them at the date of publication. The part these institutions play in the story is imagined, and none is involved with DeeperPoint.*
 
 *DeeperPoint is developing the open-source tools that underpin platforms like the one described here. Learn more about the [thin market problem](../thin-markets.html), the [MarketForge platform](../marketforge.html), and [who these tools are designed to serve](../who-should-care.html).*

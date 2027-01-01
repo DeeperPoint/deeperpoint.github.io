@@ -17,7 +17,7 @@ estimated-read: 10 min read
   <figcaption>Before and after — a CNC machining center under a tarp in Stratford, then clean and operational on a factory floor in Windsor.</figcaption>
 </figure>
 
-*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented. The market forces, the capability gaps, and the platform architecture are real.*
+*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented, and any real organization named plays an imagined part. The market forces and the capability gaps are real, and the platform is DeeperPoint's proposed design.*
 
 ---
 
@@ -47,7 +47,7 @@ He's tried. He listed it on Machinio eight months ago. He got three inquiries �
 
 The machine sits under a tarp near the loading dock. Frank's operations team walks past it every day. It bothers him.
 
-This morning, Frank gets a call from a representative of AMT — the Association for Manufacturing Technology — about a new initiative. AMT has partnered with a regional manufacturing extension partnership to launch a platform for secondary equipment matching. The representative explains that the platform uses AI to analyze technical documentation and match equipment capabilities to buyer requirements. Frank is skeptical, but the machine is still under the tarp. He agrees to try.
+This morning, Frank gets a call from a representative of AMT — the Association for Manufacturing Technology — about a new initiative. In this scenario, AMT has partnered with a regional manufacturing extension partnership to launch a platform for secondary equipment matching. The representative explains that the platform uses AI to analyze technical documentation and match equipment capabilities to buyer requirements. Frank is skeptical, but the machine is still under the tarp. He agrees to try.
 
 The onboarding takes twenty minutes. Frank starts with the obvious uploads: the machine's technical manual — all 184 pages — the maintenance log, and three photos taken on his phone. But then the platform asks a question that no used equipment listing has ever asked him: *What has this machine actually made?*
 
@@ -73,7 +73,7 @@ For most listings, she can't determine this. The listings say "five-axis CNC cen
 
 She doesn't have that hour, fourteen times over. And she doesn't trust that the listings are accurate — condition reports from sellers are self-reported, and she's heard enough stories about machines that arrive with undisclosed wear on the spindle bearings or outdated control software.
 
-Sofía's company joined the same platform two weeks ago, through a regional manufacturing competitiveness program run by the Ontario Centre for Innovation. Her onboarding was different from Frank's: instead of uploading a machine, she described a *need*. The platform asked her what she's producing, what tolerances she requires, what materials she's cutting, what her production volume looks like, and what her budget and timeline are. It built a **requirements profile** that captures not "five-axis CNC" but the actual production parameters: spindle speed ≥ 20,000 RPM, work envelope ≥ 650 mm, tool capacity ≥ 30, control system compatible with Mazatrol or Siemens, tolerance capability ± 0.02 mm, condition: operational with documented service history.
+Sofía's company joined the same platform two weeks ago, through a regional manufacturing competitiveness program which, in this scenario, is run by the Ontario Centre for Innovation. Her onboarding was different from Frank's: instead of uploading a machine, she described a *need*. The platform asked her what she's producing, what tolerances she requires, what materials she's cutting, what her production volume looks like, and what her budget and timeline are. It built a **requirements profile** that captures not "five-axis CNC" but the actual production parameters: spindle speed ≥ 20,000 RPM, work envelope ≥ 650 mm, tool capacity ≥ 30, control system compatible with Mazatrol or Siemens, tolerance capability ± 0.02 mm, condition: operational with documented service history.
 
 ---
 

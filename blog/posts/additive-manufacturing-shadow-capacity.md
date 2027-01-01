@@ -15,7 +15,7 @@ series-position: 6
 
 ## The Machine Between Shifts
 
-*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-assisted thin market coordination. The characters, companies, and events are invented. The technical specifications, certification frameworks, process parameters, and market dynamics are grounded in practice.*
+*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-assisted thin market coordination. The characters, companies, and events are invented, and any real organization named plays an imagined part. The technical specifications, certification frameworks, process parameters, and market dynamics are grounded in practice.*
 
 ---
 

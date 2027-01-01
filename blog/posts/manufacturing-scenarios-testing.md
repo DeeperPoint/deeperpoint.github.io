@@ -15,7 +15,7 @@ series-position: 4
 
 ## The Tensile Test That Almost Didn't Happen
 
-*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented. The market forces, the capability gaps, and the platform architecture are grounded in practice.*
+*Disclaimer: This is a fictional market scenario designed to illustrate the structural dynamics of AI-brokered consortium assembly. The characters, companies, and events are invented, and any real organization named plays an imagined part. The market forces, the capability gaps, and the platform architecture are grounded in practice. The CWB bulletin and the provision quoted from it are illustrative; they have not been verified against the Canadian Welding Bureau's published rules.*
 
 ---
 
@@ -145,7 +145,7 @@ Both parties receive match notifications. Dave sees a lab three hours south with
 
 When the Ontario Manufacturing Coalition configured the platform, they populated the **CommonContext** with domain-specific reference material curated by the CWB and the Ontario College of Trades:
 
-- **CWB Bulletin W59-002**: the alternative supervision provisions for non-accredited laboratories — the conditions under which a CWB inspector can witness testing at a non-17025 lab, and the documentation requirements. This is the regulatory workaround that makes the entire match viable.
+- **CWB Bulletin W59-002** (an illustrative reference): the alternative supervision provisions for non-accredited laboratories — the conditions under which a CWB inspector can witness testing at a non-17025 lab, and the documentation requirements. This is the regulatory workaround that makes the entire match viable.
 - **Liability and insurance guidance**: the Coalition's group professional liability insurance policy, covering participant labs performing testing within the platform's documented scope — addressing the specific insurance gap that had previously prevented college and university labs from accepting external work.
 
 The insurance detail solves Anil's second problem. Under the Coalition's umbrella policy, his lab is covered for testing performed within the platform's documented procedure. The college's risk management office has approved the arrangement.
@@ -162,7 +162,7 @@ Twenty minutes later, they are looking at a polished and etched cross-section un
 
 "Your procedure says interpass temperature max 250°C," Anil observes. "This microstructure looks like your welder was running closer to 300. It passed this time — but in cold weather service, you might want to tighten that up."
 
-This is the value that no commercial lab in Toronto provides. Element Materials Technology would have reported "Pass" and moved on. Anil offers interpretive insight because this is one test set, not a thousand, and because he is a metallurgist who teaches welding students, not a technician running a production line.
+This is the value that no commercial lab in Toronto provides. A high-volume commercial lab would most likely have reported "Pass" and moved on. Anil offers interpretive insight because this is one test set, not a thousand, and because he is a metallurgist who teaches welding students, not a technician running a production line.
 
 By 2:00 PM, Dave has his completed test reports and drives back to Timmins with the PQR documentation that secures the Domtar contract. Total cost: $750 for the testing, $80 in fuel, and a day of his time. He would not have the documentation for another three weeks if he had used Toronto.
 

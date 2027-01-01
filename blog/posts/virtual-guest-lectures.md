@@ -22,7 +22,7 @@ The problem isn't a lack of willingness. The structural desire is clearly there 
 
 What if the friction of physical presence was removed entirely? What if a professional could drop into a classroom virtually for precisely one hour, treating it like just another block on their calendar? And what if a "dating service" existed to seamlessly match the specific curricular needs of an instructor with the precise domain expertise of a willing professional? 
 
-That's the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. I have purposely picked a scenario with great distance and language differences to highlight the value of the concept. The characters you're about to meet are fictional—but the educational needs, the market forces, and the platform architecture are real. This is a scenario, not a case study: a detailed illustration of what thin market automation could look like if the infrastructure existed.
+That's the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. I have purposely picked a scenario with great distance and language differences to highlight the value of the concept. The characters you're about to meet are fictional—but the educational needs and the market forces are real, and the platform is DeeperPoint's proposed design. This is a scenario, not a case study: a detailed illustration of how such a market could work.
 
 ---
 
@@ -92,6 +92,6 @@ We started by noting the frustration of industry professionals who want to teach
 
 ---
 
-*The story of Mateo Vivas and Dr. Elena Rostova is fictional—an imagined scenario, not a description of an existing platform or real participants. But the educational barriers described are real, the market forces are documented, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of application a sponsor organization like an industry association could build using those tools. The operational details—vetting speakers, providing specific case literature, and enforcing presentation standards—are rightly the work of a sponsor embedded in the specific context. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
+*The story of Mateo Vivas and Dr. Elena Rostova is fictional—an imagined scenario. Any real organization named in it plays an imagined part. But the educational barriers described are real, the market forces are documented, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of application a sponsor organization like an industry association could build using those tools. The operational details—vetting speakers, providing specific case literature, and enforcing presentation standards—are rightly the work of a sponsor embedded in the specific context. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
 
 [What makes a thin market tick? →](https://deeperpoint.com/thin-markets.html) · [The MarketForge platform →](https://deeperpoint.com/marketforge.html) · [Who should build this? →](https://deeperpoint.com/who-should-care.html)

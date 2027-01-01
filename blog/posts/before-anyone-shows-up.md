@@ -55,9 +55,9 @@ The association in the opening got one of these wrong. Some of them are very exp
 
 On a twin, mistakes are cheap. We can change a rule, run the matching again and see who disappeared. We can plant good matches among the invented participants and count how many are found. If the design is wrong, no real member is lost. That is one of the main reasons for building a twin first.
 
-I should be plain about how early this is. We have questions and a draft method, and we have not run an experiment yet. This series is where the work starts.
+We have questions and a draft method. This series is where the experiments start.
 
-A twin also has limits. It shows how a design behaves. It can't show that real people will join, trust the market or pay for it. That judgment belongs to the sponsor, the organization that wants the market to exist and pays for it. No sponsor has signed on yet, and no marketplace built this way has opened to real people.
+A twin also has limits. It shows how a design behaves. It can't show that real people will join, trust the market or pay for it. That judgment belongs to the sponsor, the organization that wants the market to exist and pays for it.
 
 ## What the series will cover
 

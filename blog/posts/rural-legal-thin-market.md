@@ -25,7 +25,7 @@ That's the thin market engineering problem. There are willing clients with real 
 
 What if the Law Society itself could build a matching infrastructure — not a generic directory, but a semantic engine that understands what a client actually needs and which attorneys actually deliver it?
 
-That's the thin market engineering problem. And to show what a platform like [MarketForge](../marketforge.html) could make possible, let me tell you a story. The people you're about to meet are fictional — but the legal landscape, the market forces, and the platform architecture are real. This is a scenario, not a case study: a detailed illustration of what thin market automation could look like if the infrastructure existed.
+That's the thin market engineering problem. And to show what a platform like [MarketForge](../marketforge.html) could make possible, let me tell you a story. The people you're about to meet are fictional — but the legal landscape and the market forces are real, and the platform is DeeperPoint's proposed design. This is a scenario, not a case study: a detailed illustration of how such a market could work.
 
 ---
 
@@ -143,6 +143,6 @@ The local practitioner in Kapuskasing — the one who told Claire honestly that 
 
 ---
 
-*The story of Claire and Nadia is fictional — an imagined scenario, not a description of an existing platform or real participants. But the legal landscape described is real: the FOLA "greying of the bar" findings are documented, Ontario's access-to-justice gap in northern communities is well-established, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of portal a regulatory body like the Law Society of Ontario could build using those tools. The operational details — the attorney certification data, the francophone court provisions, the agricultural property valuation process — are rightly the work of a sponsor embedded in Ontario's legal profession. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
+*The story of Claire and Nadia is fictional — an imagined scenario. Any real organization named in it plays an imagined part. But the legal landscape described is real: the FOLA "greying of the bar" findings are documented, Ontario's access-to-justice gap in northern communities is well-established, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of portal a regulatory body like the Law Society of Ontario could build using those tools. The operational details — the attorney certification data, the francophone court provisions, the agricultural property valuation process — are rightly the work of a sponsor embedded in Ontario's legal profession. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
 
 *[What makes a thin market tick? →](../thin-markets.html) · [The MarketForge platform →](../marketforge.html) · [Who should build this? →](../who-should-care.html)*

@@ -23,7 +23,7 @@ The problem isn't talent. The problem isn't interest. The problem is that nobody
 
 What if a platform could match the specific artistic profile and availability of an Irish traditional musician in Clare with the specific engagement needs of a cultural festival director in Buenos Aires — not by keyword search, but by understanding the actual qualities of the music, the teaching, and the cultural context?
 
-That's the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. The characters you're about to meet are fictional — but the traditions, the market forces, and the platform architecture are real. This is a scenario, not a case study: a detailed illustration of what thin market automation could look like if the infrastructure existed.
+That's the thin market engineering problem. And to show what a platform like MarketForge could make possible, let me tell you a story. The characters you're about to meet are fictional — but the traditions and the market forces are real, and the platform is DeeperPoint's proposed design. This is a scenario, not a case study: a detailed illustration of how such a market could work.
 
 ---
 
@@ -37,7 +37,7 @@ She is a high-value supply-side participant who is invisible to the vast majorit
 
 Caitlín does not have an international profile. She has deep skill, regional stylistic specificity, and formal pedagogical training — exactly the combination that cultural organizations worldwide are looking for. She just has no way to signal it beyond West Clare.
 
-She opens an app piloted by a partnership between the Irish Traditional Music Archive (ITMA) and Ealaín na Gaeltachta (the arts body serving Ireland's Irish-speaking regions). The platform is called *Ceol Ceangal* — "Music Connection".
+She opens an app which, in this scenario, is piloted by a partnership between the Irish Traditional Music Archive (ITMA) and Ealaín na Gaeltachta (the arts body serving Ireland's Irish-speaking regions). The platform is called *Ceol Ceangal* — "Music Connection".
 
 The app asks her to describe herself. She talks for a few minutes about what she plays, her regional style, her teaching approach, and the kinds of engagements she's open to. She uploads three short audio recordings and a CV.
 
@@ -160,7 +160,7 @@ The thin market begins to thicken. Not because there are suddenly more concertin
 
 ---
 
-*The stories of Caitlín and Martín are fictional — imagined scenarios, not descriptions of an existing platform or real participants. But the traditions described are real, the market forces are documented, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of application a sponsor coalition like ITMA and Ealaín na Gaeltachta could build using those tools. The operational details — which musicians to include, how to verify stylistic credentials, how to navigate the cultural sensitivities of tradition-bearing communities, how to structure residency agreements across jurisdictions — are rightly the work of sponsors embedded in the specific context. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
+*The stories of Caitlín and Martín are fictional — imagined scenarios. Any real organization named in them plays an imagined part. But the traditions described are real, the market forces are documented, and the engine architecture (Cosolvent, CommonContext) is under active development. This post illustrates the kind of application a sponsor coalition like ITMA and Ealaín na Gaeltachta could build using those tools. The operational details — which musicians to include, how to verify stylistic credentials, how to navigate the cultural sensitivities of tradition-bearing communities, how to structure residency agreements across jurisdictions — are rightly the work of sponsors embedded in the specific context. The platform provides the matching infrastructure and the domain knowledge layer; the context is always local.*
 
 *A note on timing: Irish traditional music is a niche cultural market — beautiful, global, and genuinely thin, but unlikely to be the first thin market that a platform like MarketForge would serve. The more probable path is that larger, more commercially urgent thin markets — agricultural commodities, cross-border professional services, industrial procurement — prove the infrastructure first. Once the open-source tools are mature and the development path is well-trodden, that is when a market this specialised becomes practical. The plumbing has to exist before you can run water through it.*
 

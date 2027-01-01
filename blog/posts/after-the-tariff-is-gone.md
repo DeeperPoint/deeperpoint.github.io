@@ -60,7 +60,7 @@ people's time can reach only so many firms.
 ## What AI might add
 
 DeeperPoint is a research and development initiative. It is trying to reach the point where the feasibility of
-serving thin markets in a general way can be properly assessed. Three things it has built bear on
+serving thin markets in a general way can be properly assessed. Three things it has built and runs in demonstrations bear on
 trade at a distance:
 
 1. **Plain descriptions.** A firm says what it makes in its own words, and AI turns that into an organized
@@ -69,7 +69,7 @@ trade at a distance:
    into a standard grade.
 3. **A trusted intermediary.** It hears each side's confidential limits and discloses them only when both agree.
 
-All three have been used only in demonstrations with invented participants. A fourth idea, combining
+A fourth idea, combining
 the orders of firms too small to ship alone, bears more directly on the cost of moving goods. It is not built.
 None of this replaces a freight service, an export insurer or a trade commissioner.
 
