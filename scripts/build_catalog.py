@@ -1304,17 +1304,18 @@ def buildDetailPage(s, prev=None, nxt=None, listed=True):
     )
     here = storyPath(s)
     # Said of every catalog idea; unlisted pages are not part of the catalog.
-    made_note = "" if not listed else (' An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: '
+    made_note = "" if not listed else (' It is written for readers who know this market to judge.'
+                                 ' An AI model wrote the story from DeeperPoint&rsquo;s analysis and design: '
                                  '<a href="../catalog/index.html#how-made">how these were made</a>.'
                                  ' Where the story speaks of &ldquo;the platform&rdquo;, it means a new matching service'
-                                 ' based on that design, not the forums, directories or brokers people use today.')
+                                 ' that would be based on that design, not the forums, directories or brokers people use today.')
     content = f"""
   <section class="section" id="scenario-detail" style="padding-top:calc(var(--space-4xl,4rem) + 60px);">
     <div class="container container--narrow">
       {storyBar(sid, here, prev, nxt)}
       <div class="detail-label">{escHtml(sector)} &middot; {sub_sector}</div>
       <h1 class="detail-title">{escHtml(shortTitle(s))}</h1>
-      <p class="idea-note"><strong>Fiction about an idea.</strong> The people are invented, and no such marketplace has been built.{made_note}</p>
+      <p class="idea-note"><strong>A story of how the design might work in this market.</strong> The people are invented.{made_note}</p>
       {story_html}
       <details class="more" id="analysis">
         <summary>Market analysis</summary>
