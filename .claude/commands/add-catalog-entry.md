@@ -36,6 +36,8 @@ tracked in git, so build locally and commit them with the YAML.)
 
 ---
 
+**Stance (owner's ruling, 2027-01-01).** In the story and the analysis, what is written is a proposal: serious, practical and plausible, detailed enough for someone who knows the market to judge, with no forecast or promise in it. Do not write defensively: do not attach "not proven", "not validated" or DeeperPoint's status to individual claims, figures or examples, and let "would" and "could" carry the uncertainty. Keep what is a matter of accuracy: invented people are marked as invented, real figures carry their source, and no income is forecast for a real market. Each catalog page already opens by saying it is a story of how the design might work in this market and that the people are invented; the entry does not repeat it.
+
 ## Step 1 — Write the YAML file
 
 **File location:** `catalog/scenarios/<id>.yaml`
